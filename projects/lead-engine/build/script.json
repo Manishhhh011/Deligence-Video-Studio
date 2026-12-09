@@ -1,0 +1,55 @@
+{
+  "voice": "am_fenrir",
+  "speed": 1.0,
+  "lang": "en-us",
+  "lead_in": 0.4,
+  "tail": 2.5,
+  "note": "caption = the approved script, shown on screen. tts = what the voice is given; it differs only where Kokoro mispronounces a name (Deligence -> Delligence, Airtable -> Air-table).",
+  "sentences": [
+    {
+      "caption": "What if your lead list refilled itself?",
+      "tts": "What if your lead list refilled itself?",
+      "gap_after": 0.5
+    },
+    {
+      "caption": "The Deligence Lead Engine runs every three days.",
+      "tts": "The Delligence Lead Engine runs every three days.",
+      "gap_after": 0.45
+    },
+    {
+      "caption": "It finds businesses that need help: hiring posts on Indeed, and local businesses on Google Maps.",
+      "tts": "It finds businesses that need help: hiring posts on Indeed, and local businesses on Google Maps.",
+      "gap_after": 0.45
+    },
+    {
+      "caption": "It removes duplicates, and saves new leads to Airtable.",
+      "tts": "It removes duplicates, and saves new leads to Air-table.",
+      "gap_after": 0.45
+    },
+    {
+      "caption": "AI scores every lead, and rejects bad fits, like recruiters and agencies.",
+      "tts": "AI scores every lead, and rejects bad fits, like recruiters and agencies.",
+      "gap_after": 0.5
+    },
+    {
+      "caption": "Then it finds the business email: website first, then the contact page, then Hunter.",
+      "tts": "Then it finds the business email: website first, then the contact page, then Hunter.",
+      "gap_after": 0.5
+    },
+    {
+      "caption": "I review the leads, approve the good ones, and they go into Smartlead.",
+      "tts": "I review the leads, approve the good ones, and they go into Smartlead.",
+      "gap_after": 0.5
+    },
+    {
+      "caption": "Deligence Technologies. AI automation and voice agents.",
+      "tts": "Delligence Technologies. AI automation and voice agents.",
+      "gap_after": 0.4
+    },
+    {
+      "caption": "Book a call, and we'll build yours.",
+      "tts": "Book a call, and we'll build yours.",
+      "gap_after": 0
+    }
+  ]
+}

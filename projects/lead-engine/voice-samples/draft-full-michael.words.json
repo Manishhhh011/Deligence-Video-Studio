@@ -1,0 +1,566 @@
+[
+  {
+    "id": "w0",
+    "text": "What",
+    "start": 0.0,
+    "end": 0.14
+  },
+  {
+    "id": "w1",
+    "text": "if",
+    "start": 0.14,
+    "end": 0.28
+  },
+  {
+    "id": "w2",
+    "text": "your",
+    "start": 0.28,
+    "end": 0.4
+  },
+  {
+    "id": "w3",
+    "text": "lead",
+    "start": 0.4,
+    "end": 0.64
+  },
+  {
+    "id": "w4",
+    "text": "list",
+    "start": 0.64,
+    "end": 0.9
+  },
+  {
+    "id": "w5",
+    "text": "refilled",
+    "start": 0.9,
+    "end": 1.32
+  },
+  {
+    "id": "w6",
+    "text": "itself?",
+    "start": 1.32,
+    "end": 1.76
+  },
+  {
+    "id": "w7",
+    "text": "The",
+    "start": 2.42,
+    "end": 2.52
+  },
+  {
+    "id": "w8",
+    "text": "Deligence",
+    "start": 2.52,
+    "end": 2.98
+  },
+  {
+    "id": "w9",
+    "text": "Lead",
+    "start": 2.98,
+    "end": 3.34
+  },
+  {
+    "id": "w10",
+    "text": "Engine",
+    "start": 3.34,
+    "end": 3.76
+  },
+  {
+    "id": "w11",
+    "text": "runs",
+    "start": 3.76,
+    "end": 4.12
+  },
+  {
+    "id": "w12",
+    "text": "every",
+    "start": 4.12,
+    "end": 4.54
+  },
+  {
+    "id": "w13",
+    "text": "three",
+    "start": 4.54,
+    "end": 4.8
+  },
+  {
+    "id": "w14",
+    "text": "days.",
+    "start": 4.8,
+    "end": 5.18
+  },
+  {
+    "id": "w15",
+    "text": "It",
+    "start": 5.78,
+    "end": 5.9
+  },
+  {
+    "id": "w16",
+    "text": "finds",
+    "start": 5.9,
+    "end": 6.18
+  },
+  {
+    "id": "w17",
+    "text": "businesses",
+    "start": 6.18,
+    "end": 6.64
+  },
+  {
+    "id": "w18",
+    "text": "that",
+    "start": 6.64,
+    "end": 7.06
+  },
+  {
+    "id": "w19",
+    "text": "need",
+    "start": 7.06,
+    "end": 7.3
+  },
+  {
+    "id": "w20",
+    "text": "help,",
+    "start": 7.3,
+    "end": 7.72
+  },
+  {
+    "id": "w21",
+    "text": "hiring",
+    "start": 8.04,
+    "end": 8.46
+  },
+  {
+    "id": "w22",
+    "text": "posts",
+    "start": 8.46,
+    "end": 8.98
+  },
+  {
+    "id": "w23",
+    "text": "on",
+    "start": 8.98,
+    "end": 9.26
+  },
+  {
+    "id": "w24",
+    "text": "Indeed",
+    "start": 9.26,
+    "end": 9.62
+  },
+  {
+    "id": "w25",
+    "text": "and",
+    "start": 9.62,
+    "end": 9.94
+  },
+  {
+    "id": "w26",
+    "text": "local",
+    "start": 9.94,
+    "end": 10.24
+  },
+  {
+    "id": "w27",
+    "text": "businesses",
+    "start": 10.24,
+    "end": 10.78
+  },
+  {
+    "id": "w28",
+    "text": "on",
+    "start": 10.78,
+    "end": 11.12
+  },
+  {
+    "id": "w29",
+    "text": "Google",
+    "start": 11.12,
+    "end": 11.4
+  },
+  {
+    "id": "w30",
+    "text": "Maps.",
+    "start": 11.4,
+    "end": 11.8
+  },
+  {
+    "id": "w31",
+    "text": "It",
+    "start": 12.42,
+    "end": 12.58
+  },
+  {
+    "id": "w32",
+    "text": "removes",
+    "start": 12.58,
+    "end": 12.96
+  },
+  {
+    "id": "w33",
+    "text": "duplicates",
+    "start": 12.96,
+    "end": 13.74
+  },
+  {
+    "id": "w34",
+    "text": "and",
+    "start": 13.74,
+    "end": 13.96
+  },
+  {
+    "id": "w35",
+    "text": "saves",
+    "start": 13.96,
+    "end": 14.34
+  },
+  {
+    "id": "w36",
+    "text": "new",
+    "start": 14.34,
+    "end": 14.64
+  },
+  {
+    "id": "w37",
+    "text": "leads",
+    "start": 14.64,
+    "end": 15.06
+  },
+  {
+    "id": "w38",
+    "text": "to",
+    "start": 15.06,
+    "end": 15.26
+  },
+  {
+    "id": "w39",
+    "text": "Airtable.",
+    "start": 15.26,
+    "end": 15.74
+  },
+  {
+    "id": "w40",
+    "text": "AI",
+    "start": 16.44,
+    "end": 16.74
+  },
+  {
+    "id": "w41",
+    "text": "scores",
+    "start": 16.74,
+    "end": 17.32
+  },
+  {
+    "id": "w42",
+    "text": "every",
+    "start": 17.32,
+    "end": 17.74
+  },
+  {
+    "id": "w43",
+    "text": "lead",
+    "start": 17.74,
+    "end": 18.14
+  },
+  {
+    "id": "w44",
+    "text": "and",
+    "start": 18.14,
+    "end": 18.4
+  },
+  {
+    "id": "w45",
+    "text": "rejects",
+    "start": 18.4,
+    "end": 18.94
+  },
+  {
+    "id": "w46",
+    "text": "bad",
+    "start": 18.94,
+    "end": 19.2
+  },
+  {
+    "id": "w47",
+    "text": "fits",
+    "start": 19.2,
+    "end": 19.58
+  },
+  {
+    "id": "w48",
+    "text": "like",
+    "start": 19.58,
+    "end": 20.24
+  },
+  {
+    "id": "w49",
+    "text": "recruiters",
+    "start": 20.24,
+    "end": 20.92
+  },
+  {
+    "id": "w50",
+    "text": "and",
+    "start": 20.92,
+    "end": 21.04
+  },
+  {
+    "id": "w51",
+    "text": "agencies.",
+    "start": 21.04,
+    "end": 21.56
+  },
+  {
+    "id": "w52",
+    "text": "Then",
+    "start": 22.14,
+    "end": 22.34
+  },
+  {
+    "id": "w53",
+    "text": "it",
+    "start": 22.34,
+    "end": 22.46
+  },
+  {
+    "id": "w54",
+    "text": "finds",
+    "start": 22.46,
+    "end": 22.78
+  },
+  {
+    "id": "w55",
+    "text": "the",
+    "start": 22.78,
+    "end": 23.04
+  },
+  {
+    "id": "w56",
+    "text": "business",
+    "start": 23.04,
+    "end": 23.3
+  },
+  {
+    "id": "w57",
+    "text": "email,",
+    "start": 23.3,
+    "end": 23.82
+  },
+  {
+    "id": "w58",
+    "text": "website",
+    "start": 24.26,
+    "end": 24.64
+  },
+  {
+    "id": "w59",
+    "text": "first,",
+    "start": 24.64,
+    "end": 25.12
+  },
+  {
+    "id": "w60",
+    "text": "then",
+    "start": 25.32,
+    "end": 25.42
+  },
+  {
+    "id": "w61",
+    "text": "the",
+    "start": 25.42,
+    "end": 25.58
+  },
+  {
+    "id": "w62",
+    "text": "contact",
+    "start": 25.58,
+    "end": 25.92
+  },
+  {
+    "id": "w63",
+    "text": "page,",
+    "start": 25.92,
+    "end": 26.46
+  },
+  {
+    "id": "w64",
+    "text": "then",
+    "start": 26.66,
+    "end": 26.78
+  },
+  {
+    "id": "w65",
+    "text": "Hunter.",
+    "start": 26.78,
+    "end": 27.1
+  },
+  {
+    "id": "w66",
+    "text": "I",
+    "start": 27.72,
+    "end": 28.0
+  },
+  {
+    "id": "w67",
+    "text": "review",
+    "start": 28.0,
+    "end": 28.32
+  },
+  {
+    "id": "w68",
+    "text": "the",
+    "start": 28.32,
+    "end": 28.5
+  },
+  {
+    "id": "w69",
+    "text": "leads,",
+    "start": 28.5,
+    "end": 28.96
+  },
+  {
+    "id": "w70",
+    "text": "approve",
+    "start": 29.1,
+    "end": 29.38
+  },
+  {
+    "id": "w71",
+    "text": "the",
+    "start": 29.38,
+    "end": 29.66
+  },
+  {
+    "id": "w72",
+    "text": "good",
+    "start": 29.66,
+    "end": 29.88
+  },
+  {
+    "id": "w73",
+    "text": "ones,",
+    "start": 29.88,
+    "end": 30.14
+  },
+  {
+    "id": "w74",
+    "text": "and",
+    "start": 30.3,
+    "end": 30.34
+  },
+  {
+    "id": "w75",
+    "text": "they",
+    "start": 30.34,
+    "end": 30.48
+  },
+  {
+    "id": "w76",
+    "text": "go",
+    "start": 30.48,
+    "end": 30.68
+  },
+  {
+    "id": "w77",
+    "text": "into",
+    "start": 30.68,
+    "end": 30.84
+  },
+  {
+    "id": "w78",
+    "text": "Smart",
+    "start": 30.84,
+    "end": 31.18
+  },
+  {
+    "id": "w79",
+    "text": "Lead.",
+    "start": 31.18,
+    "end": 31.54
+  },
+  {
+    "id": "w80",
+    "text": "Deligence",
+    "start": 32.02,
+    "end": 32.56
+  },
+  {
+    "id": "w81",
+    "text": "Technologies,",
+    "start": 32.56,
+    "end": 33.32
+  },
+  {
+    "id": "w82",
+    "text": "AI",
+    "start": 33.9,
+    "end": 34.42
+  },
+  {
+    "id": "w83",
+    "text": "Automation",
+    "start": 34.42,
+    "end": 35.4
+  },
+  {
+    "id": "w84",
+    "text": "and",
+    "start": 35.4,
+    "end": 35.6
+  },
+  {
+    "id": "w85",
+    "text": "Voice",
+    "start": 35.6,
+    "end": 35.86
+  },
+  {
+    "id": "w86",
+    "text": "Agents.",
+    "start": 35.86,
+    "end": 36.48
+  },
+  {
+    "id": "w87",
+    "text": "Book",
+    "start": 36.84,
+    "end": 37.06
+  },
+  {
+    "id": "w88",
+    "text": "a",
+    "start": 37.06,
+    "end": 37.2
+  },
+  {
+    "id": "w89",
+    "text": "call",
+    "start": 37.2,
+    "end": 37.5
+  },
+  {
+    "id": "w90",
+    "text": "and",
+    "start": 37.5,
+    "end": 37.74
+  },
+  {
+    "id": "w91",
+    "text": "we'll",
+    "start": 37.74,
+    "end": 37.94
+  },
+  {
+    "id": "w92",
+    "text": "build",
+    "start": 37.94,
+    "end": 38.18
+  },
+  {
+    "id": "w93",
+    "text": "yours.",
+    "start": 38.18,
+    "end": 38.58
+  }
+]

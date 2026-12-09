@@ -1,0 +1,68 @@
+[
+  {
+    "id": "w0",
+    "text": "This",
+    "start": 0.0,
+    "end": 0.2
+  },
+  {
+    "id": "w1",
+    "text": "is",
+    "start": 0.2,
+    "end": 0.38
+  },
+  {
+    "id": "w2",
+    "text": "a",
+    "start": 0.38,
+    "end": 0.48
+  },
+  {
+    "id": "w3",
+    "text": "5",
+    "start": 0.48,
+    "end": 0.82
+  },
+  {
+    "id": "w4",
+    "text": "-second",
+    "start": 0.82,
+    "end": 1.16
+  },
+  {
+    "id": "w5",
+    "text": "test",
+    "start": 1.16,
+    "end": 1.56
+  },
+  {
+    "id": "w6",
+    "text": "of",
+    "start": 1.56,
+    "end": 2.0
+  },
+  {
+    "id": "w7",
+    "text": "the",
+    "start": 2.0,
+    "end": 2.1
+  },
+  {
+    "id": "w8",
+    "text": "Dilligence",
+    "start": 2.1,
+    "end": 2.6
+  },
+  {
+    "id": "w9",
+    "text": "Video",
+    "start": 2.6,
+    "end": 2.9
+  },
+  {
+    "id": "w10",
+    "text": "Studio.",
+    "start": 2.9,
+    "end": 3.34
+  }
+]

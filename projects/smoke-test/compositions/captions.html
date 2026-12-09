@@ -1,0 +1,93 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: Inter, sans-serif;
+    }
+    /* Bottom edge rests at y 1224: 24 px above 1248, the lowest line every 9:16 safe area
+       leaves clear, so the 18 px rise on entry never dips below it. */
+    .cap {
+      position: absolute;
+      left: 120px;
+      top: 1128px;
+      width: 768px;
+      height: 96px;
+      text-align: center;
+      overflow: visible;
+    }
+    .cap-in {
+      display: inline-block;
+      font-size: 76px;
+      line-height: 96px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      color: #f2f7ff;
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.55);
+    }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <!-- Text is the script; timings are faster-whisper's word times plus the voice's 0.3 s offset. -->
+    <div id="cap-g0" class="clip cap" data-start="0.3" data-duration="0.48">
+      <span id="cap-g0-in" class="cap-in"
+        ><span id="cap-w0">This</span> <span id="cap-w1">is</span> <span id="cap-w2">a</span></span
+      >
+    </div>
+    <div id="cap-g1" class="clip cap" data-start="0.78" data-duration="1.08">
+      <span id="cap-g1-in" class="cap-in"
+        ><span id="cap-w3">five</span> <span id="cap-w4">second</span>
+        <span id="cap-w5">test</span></span
+      >
+    </div>
+    <div id="cap-g2" class="clip cap" data-start="1.86" data-duration="1.04">
+      <span id="cap-g2-in" class="cap-in"
+        ><span id="cap-w6">of</span> <span id="cap-w7">the</span>
+        <span id="cap-w8">Deligence</span></span
+      >
+    </div>
+    <div id="cap-g3" class="clip cap" data-start="2.9" data-duration="1">
+      <span id="cap-g3-in" class="cap-in"
+        ><span id="cap-w9">Video</span> <span id="cap-w10">Studio.</span></span
+      >
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const INK = "#f2f7ff";
+    const ACCENT = "#22d3ee";
+    const groups = [
+      ["#cap-g0-in", 0.3],
+      ["#cap-g1-in", 0.78],
+      ["#cap-g2-in", 1.86],
+      ["#cap-g3-in", 2.9],
+    ];
+    groups.forEach(([sel, at]) => {
+      tl.fromTo(
+        sel,
+        { opacity: 0, y: 18, scale: 0.96 },
+        { opacity: 1, y: 0, scale: 1, duration: 0.12, ease: "power3.out" },
+        at,
+      );
+    });
+    // [word id, start, end] in composition seconds
+    const words = [
+      ["#cap-w0", 0.3, 0.5],
+      ["#cap-w1", 0.5, 0.68],
+      ["#cap-w2", 0.68, 0.78],
+      ["#cap-w3", 0.78, 1.12],
+      ["#cap-w4", 1.12, 1.46],
+      ["#cap-w5", 1.46, 1.86],
+      ["#cap-w6", 1.86, 2.3],
+      ["#cap-w7", 2.3, 2.4],
+      ["#cap-w8", 2.4, 2.9],
+      ["#cap-w9", 2.9, 3.2],
+      ["#cap-w10", 3.2, 3.64],
+    ];
+    words.forEach(([sel, start, end]) => {
+      tl.fromTo(sel, { color: INK }, { color: ACCENT, duration: 0.05, ease: "none" }, start);
+      tl.to(sel, { color: INK, duration: 0.05, ease: "none" }, end - 0.05);
+    });
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

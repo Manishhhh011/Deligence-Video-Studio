@@ -1,0 +1,533 @@
+{
+  "voice_duration": 34.261,
+  "sentences": [
+    {
+      "caption": "What if your lead list refilled itself?",
+      "start": 0.04,
+      "end": 1.68,
+      "words": [
+        {
+          "text": "What",
+          "start": 0.04,
+          "end": 0.14
+        },
+        {
+          "text": "if",
+          "start": 0.14,
+          "end": 0.26
+        },
+        {
+          "text": "your",
+          "start": 0.26,
+          "end": 0.4
+        },
+        {
+          "text": "lead",
+          "start": 0.4,
+          "end": 0.62
+        },
+        {
+          "text": "list",
+          "start": 0.62,
+          "end": 0.92
+        },
+        {
+          "text": "refilled",
+          "start": 0.93,
+          "end": 1.32
+        },
+        {
+          "text": "itself?",
+          "start": 1.32,
+          "end": 1.68
+        }
+      ]
+    },
+    {
+      "caption": "The Deligence Lead Engine runs every three days.",
+      "start": 2.11,
+      "end": 4.62,
+      "words": [
+        {
+          "text": "The",
+          "start": 2.11,
+          "end": 2.18
+        },
+        {
+          "text": "Deligence",
+          "start": 2.19,
+          "end": 2.58
+        },
+        {
+          "text": "Lead",
+          "start": 2.58,
+          "end": 2.84
+        },
+        {
+          "text": "Engine",
+          "start": 2.84,
+          "end": 3.24
+        },
+        {
+          "text": "runs",
+          "start": 3.24,
+          "end": 3.6
+        },
+        {
+          "text": "every",
+          "start": 3.6,
+          "end": 4.04
+        },
+        {
+          "text": "three",
+          "start": 4.04,
+          "end": 4.3
+        },
+        {
+          "text": "days.",
+          "start": 4.3,
+          "end": 4.62
+        }
+      ]
+    },
+    {
+      "caption": "It finds businesses that need help: hiring posts on Indeed, and local businesses on Google Maps.",
+      "start": 5.2,
+      "end": 10.29,
+      "words": [
+        {
+          "text": "It",
+          "start": 5.2,
+          "end": 5.29
+        },
+        {
+          "text": "finds",
+          "start": 5.34,
+          "end": 5.53
+        },
+        {
+          "text": "businesses",
+          "start": 5.53,
+          "end": 5.97
+        },
+        {
+          "text": "that",
+          "start": 5.97,
+          "end": 6.31
+        },
+        {
+          "text": "need",
+          "start": 6.33,
+          "end": 6.49
+        },
+        {
+          "text": "help:",
+          "start": 6.49,
+          "end": 6.81
+        },
+        {
+          "text": "hiring",
+          "start": 7.03,
+          "end": 7.27
+        },
+        {
+          "text": "posts",
+          "start": 7.27,
+          "end": 7.71
+        },
+        {
+          "text": "on",
+          "start": 7.71,
+          "end": 7.93
+        },
+        {
+          "text": "Indeed,",
+          "start": 7.93,
+          "end": 8.23
+        },
+        {
+          "text": "and",
+          "start": 8.23,
+          "end": 8.55
+        },
+        {
+          "text": "local",
+          "start": 8.55,
+          "end": 8.81
+        },
+        {
+          "text": "businesses",
+          "start": 8.81,
+          "end": 9.29
+        },
+        {
+          "text": "on",
+          "start": 9.29,
+          "end": 9.61
+        },
+        {
+          "text": "Google",
+          "start": 9.61,
+          "end": 9.87
+        },
+        {
+          "text": "Maps.",
+          "start": 9.87,
+          "end": 10.29
+        }
+      ]
+    },
+    {
+      "caption": "It removes duplicates, and saves new leads to Airtable.",
+      "start": 10.77,
+      "end": 13.75,
+      "words": [
+        {
+          "text": "It",
+          "start": 10.77,
+          "end": 10.85
+        },
+        {
+          "text": "removes",
+          "start": 10.85,
+          "end": 11.23
+        },
+        {
+          "text": "duplicates,",
+          "start": 11.23,
+          "end": 11.95
+        },
+        {
+          "text": "and",
+          "start": 11.97,
+          "end": 12.13
+        },
+        {
+          "text": "saves",
+          "start": 12.13,
+          "end": 12.43
+        },
+        {
+          "text": "new",
+          "start": 12.43,
+          "end": 12.71
+        },
+        {
+          "text": "leads",
+          "start": 12.71,
+          "end": 13.05
+        },
+        {
+          "text": "to",
+          "start": 13.06,
+          "end": 13.25
+        },
+        {
+          "text": "Airtable.",
+          "start": 13.3,
+          "end": 13.75
+        }
+      ]
+    },
+    {
+      "caption": "AI scores every lead, and rejects bad fits, like recruiters and agencies.",
+      "start": 14.24,
+      "end": 18.45,
+      "words": [
+        {
+          "text": "AI",
+          "start": 14.24,
+          "end": 14.49
+        },
+        {
+          "text": "scores",
+          "start": 14.49,
+          "end": 14.97
+        },
+        {
+          "text": "every",
+          "start": 14.97,
+          "end": 15.39
+        },
+        {
+          "text": "lead,",
+          "start": 15.39,
+          "end": 15.71
+        },
+        {
+          "text": "and",
+          "start": 15.71,
+          "end": 15.87
+        },
+        {
+          "text": "rejects",
+          "start": 15.87,
+          "end": 16.39
+        },
+        {
+          "text": "bad",
+          "start": 16.46,
+          "end": 16.67
+        },
+        {
+          "text": "fits,",
+          "start": 16.67,
+          "end": 16.95
+        },
+        {
+          "text": "like",
+          "start": 17.02,
+          "end": 17.31
+        },
+        {
+          "text": "recruiters",
+          "start": 17.36,
+          "end": 17.87
+        },
+        {
+          "text": "and",
+          "start": 17.87,
+          "end": 17.97
+        },
+        {
+          "text": "agencies.",
+          "start": 17.97,
+          "end": 18.45
+        }
+      ]
+    },
+    {
+      "caption": "Then it finds the business email: website first, then the contact page, then Hunter.",
+      "start": 19.14,
+      "end": 23.65,
+      "words": [
+        {
+          "text": "Then",
+          "start": 19.14,
+          "end": 19.25
+        },
+        {
+          "text": "it",
+          "start": 19.25,
+          "end": 19.37
+        },
+        {
+          "text": "finds",
+          "start": 19.39,
+          "end": 19.67
+        },
+        {
+          "text": "the",
+          "start": 19.67,
+          "end": 19.89
+        },
+        {
+          "text": "business",
+          "start": 19.89,
+          "end": 20.13
+        },
+        {
+          "text": "email:",
+          "start": 20.13,
+          "end": 20.65
+        },
+        {
+          "text": "website",
+          "start": 20.99,
+          "end": 21.25
+        },
+        {
+          "text": "first,",
+          "start": 21.25,
+          "end": 21.67
+        },
+        {
+          "text": "then",
+          "start": 21.67,
+          "end": 21.95
+        },
+        {
+          "text": "the",
+          "start": 21.95,
+          "end": 22.09
+        },
+        {
+          "text": "contact",
+          "start": 22.11,
+          "end": 22.47
+        },
+        {
+          "text": "page,",
+          "start": 22.47,
+          "end": 23.03
+        },
+        {
+          "text": "then",
+          "start": 23.03,
+          "end": 23.33
+        },
+        {
+          "text": "Hunter.",
+          "start": 23.33,
+          "end": 23.65
+        }
+      ]
+    },
+    {
+      "caption": "I review the leads, approve the good ones, and they go into Smartlead.",
+      "start": 24.25,
+      "end": 27.79,
+      "words": [
+        {
+          "text": "I",
+          "start": 24.25,
+          "end": 24.39
+        },
+        {
+          "text": "review",
+          "start": 24.39,
+          "end": 24.69
+        },
+        {
+          "text": "the",
+          "start": 24.69,
+          "end": 24.87
+        },
+        {
+          "text": "leads,",
+          "start": 24.87,
+          "end": 25.25
+        },
+        {
+          "text": "approve",
+          "start": 25.41,
+          "end": 25.67
+        },
+        {
+          "text": "the",
+          "start": 25.67,
+          "end": 25.93
+        },
+        {
+          "text": "good",
+          "start": 25.93,
+          "end": 26.11
+        },
+        {
+          "text": "ones,",
+          "start": 26.11,
+          "end": 26.37
+        },
+        {
+          "text": "and",
+          "start": 26.37,
+          "end": 26.57
+        },
+        {
+          "text": "they",
+          "start": 26.57,
+          "end": 26.69
+        },
+        {
+          "text": "go",
+          "start": 26.69,
+          "end": 26.87
+        },
+        {
+          "text": "into",
+          "start": 26.87,
+          "end": 27.09
+        },
+        {
+          "text": "Smartlead.",
+          "start": 27.09,
+          "end": 27.79
+        }
+      ]
+    },
+    {
+      "caption": "Deligence Technologies. AI automation and voice agents.",
+      "start": 28.21,
+      "end": 31.86,
+      "words": [
+        {
+          "text": "Deligence",
+          "start": 28.21,
+          "end": 28.64
+        },
+        {
+          "text": "Technologies.",
+          "start": 28.64,
+          "end": 29.32
+        },
+        {
+          "text": "AI",
+          "start": 29.85,
+          "end": 30.1
+        },
+        {
+          "text": "automation",
+          "start": 30.46,
+          "end": 30.9
+        },
+        {
+          "text": "and",
+          "start": 30.9,
+          "end": 31.2
+        },
+        {
+          "text": "voice",
+          "start": 31.2,
+          "end": 31.42
+        },
+        {
+          "text": "agents.",
+          "start": 31.42,
+          "end": 31.86
+        }
+      ]
+    },
+    {
+      "caption": "Book a call, and we'll build yours.",
+      "start": 32.49,
+      "end": 33.89,
+      "words": [
+        {
+          "text": "Book",
+          "start": 32.49,
+          "end": 32.57
+        },
+        {
+          "text": "a",
+          "start": 32.59,
+          "end": 32.69
+        },
+        {
+          "text": "call,",
+          "start": 32.74,
+          "end": 32.95
+        },
+        {
+          "text": "and",
+          "start": 32.95,
+          "end": 33.19
+        },
+        {
+          "text": "we'll",
+          "start": 33.19,
+          "end": 33.39
+        },
+        {
+          "text": "build",
+          "start": 33.39,
+          "end": 33.57
+        },
+        {
+          "text": "yours.",
+          "start": 33.57,
+          "end": 33.89
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: Inter, sans-serif;
+      color: #f2f7ff;
+    }
+    #card-ground {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(900px 720px at 50% 28%, rgba(34, 211, 238, 0.22), rgba(7, 17, 31, 0) 70%),
+        linear-gradient(180deg, #07111f 0%, #0a1a30 100%);
+    }
+    #card-eyebrow {
+      position: absolute;
+      left: 120px;
+      top: 330px;
+      width: 768px;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: #22d3ee;
+    }
+    #card-title {
+      position: absolute;
+      left: 120px;
+      top: 384px;
+      width: 768px;
+      font-size: 124px;
+      line-height: 1.02;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+    }
+    .card-row {
+      position: absolute;
+      left: 120px;
+      width: 768px;
+      height: 104px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      align-items: center;
+      padding: 0 28px;
+      gap: 22px;
+    }
+    #card-row-1 {
+      top: 690px;
+    }
+    #card-row-2 {
+      top: 810px;
+    }
+    #card-row-3 {
+      top: 930px;
+    }
+    .card-dot {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #22d3ee;
+      flex: none;
+    }
+    .card-name {
+      font-size: 40px;
+      font-weight: 700;
+    }
+    .card-tool {
+      margin-left: auto;
+      font-size: 32px;
+      font-weight: 400;
+      color: rgba(242, 247, 255, 0.74);
+    }
+    #card-bar {
+      position: absolute;
+      left: 120px;
+      top: 1062px;
+      width: 768px;
+      height: 8px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.12);
+      overflow: hidden;
+    }
+    #card-bar-fill {
+      width: 100%;
+      height: 100%;
+      background: #22d3ee;
+    }
+  </style>
+  <div id="root" data-composition-id="card" data-width="1080" data-height="1920">
+    <div id="card-ground"></div>
+    <div id="card-eyebrow">DELIGENCE VIDEO STUDIO</div>
+    <h1 id="card-title">Studio check</h1>
+    <div id="card-row-1" class="card-row">
+      <div id="card-dot-1" class="card-dot"></div>
+      <div class="card-name">Voice</div>
+      <div class="card-tool">Kokoro</div>
+    </div>
+    <div id="card-row-2" class="card-row">
+      <div id="card-dot-2" class="card-dot"></div>
+      <div class="card-name">Captions</div>
+      <div class="card-tool">Whisper</div>
+    </div>
+    <div id="card-row-3" class="card-row">
+      <div id="card-dot-3" class="card-dot"></div>
+      <div class="card-name">Render</div>
+      <div class="card-tool">HyperFrames</div>
+    </div>
+    <div id="card-bar"><div id="card-bar-fill"></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    ["#card-row-1", "#card-row-2", "#card-row-3"].forEach((sel, i) => {
+      tl.fromTo(
+        sel,
+        { opacity: 0, y: 36 },
+        { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" },
+        0.12 + i * 0.2,
+      );
+    });
+    [
+      ["#card-dot-1", 1.0],
+      ["#card-dot-2", 2.0],
+      ["#card-dot-3", 3.1],
+    ].forEach(([sel, at]) => {
+      tl.fromTo(
+        sel,
+        { scale: 0.35, opacity: 0.25 },
+        { scale: 1, opacity: 1, duration: 0.32, ease: "back.out(2.4)" },
+        at,
+      );
+    });
+    tl.fromTo(
+      "#card-bar-fill",
+      { scaleX: 0, transformOrigin: "left center" },
+      { scaleX: 1, duration: 4.5, ease: "none" },
+      0.2,
+    );
+    window.__timelines["card"] = tl;
+  </script>
+</template>

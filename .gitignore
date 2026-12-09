@@ -1,0 +1,22 @@
+# Python environment (recreate locally)
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded model weights (Kokoro, Whisper) - too large for GitHub
+models/
+
+# Source footage stays local
+raw-footage/
+
+# Node
+node_modules/
+
+# HyperFrames caches, check snapshots and build scratch
+**/.hyperframes/cache/
+**/.hyperframes/artifacts/
+**/build/tmp/
+
+# OS / editor
+Thumbs.db
+.DS_Store
