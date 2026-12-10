@@ -49,14 +49,21 @@ for f in kokoro-v1.0.onnx voices-v1.0.bin; do
   ls -lh "models/kokoro/$f"
 done
 
-# 4. Whisper base model (transcribe.py loads it offline from models/whisper)
-say "Whisper model"
+# 4. Whisper base model (optional: transcribe.py loads it offline from models/whisper).
+#    Needs huggingface.co. If that host is blocked, carry on: word times are then
+#    estimated inside the measured line times, as CLAUDE.md §6 allows.
+say "Whisper model (optional)"
 mkdir -p models/whisper
-.venv/bin/python - <<'PY'
+if .venv/bin/python - <<'PY'
 from faster_whisper import WhisperModel
 WhisperModel("base", device="cpu", compute_type="int8", download_root="models/whisper")
 print("whisper base ready")
 PY
+then :
+else
+  echo "WARNING: Whisper model not downloaded (huggingface.co blocked?)."
+  echo "         Skip scripts/transcribe.py; estimate word times from the line timings."
+fi
 
 # 5. HyperFrames CLI and the Chrome it renders with
 say "HyperFrames"
