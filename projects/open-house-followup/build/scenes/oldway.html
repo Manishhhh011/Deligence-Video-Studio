@@ -1,0 +1,151 @@
+<!--
+  The old way (Monday): one visitor at a time, typed by hand. Generic CRM form (slow typing with a stall),
+  a listings search, an email typed letter by letter, and a counter that only reaches 11 of 22 by Tuesday.
+  Whips in from the right over the hook.
+-->
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #o-all { position: absolute; inset: 0; background: #E9EDF2; }
+    #o-cv { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #o-win { position: absolute; left: 600px; top: 92px; width: 930px; height: 700px; background: #FFFFFF; border-radius: 16px; overflow: hidden;
+             box-shadow: 0 18px 40px rgba(15, 27, 45, 0.16); border: 2px solid #CBD3DD; }
+    #o-tabs { position: absolute; left: 0; top: 0; right: 0; height: 58px; background: #DDE3EA; display: flex; align-items: flex-end; padding: 0 10px; gap: 6px; }
+    .o-tab { position: relative; height: 46px; padding: 0 18px; border-radius: 12px 12px 0 0; font-size: 18px; font-weight: 700; color: #4A5666;
+             display: flex; align-items: center; white-space: nowrap; }
+    .o-tab .on { position: absolute; inset: 0; background: #FFFFFF; border-radius: 12px 12px 0 0; opacity: 0; }
+    .o-tab span { position: relative; }
+    .o-pane { position: absolute; left: 0; right: 0; top: 58px; bottom: 0; opacity: 0; }
+    #o-pa { opacity: 1; }
+    .o-crmbar { height: 66px; background: #0F1B2D; display: flex; align-items: center; gap: 18px; padding: 0 28px; }
+    .o-crm { color: #FFFFFF; font-size: 26px; font-weight: 900; letter-spacing: 0.08em; }
+    .o-crmsub { color: #AEB8C6; font-size: 20px; font-weight: 700; }
+    .o-f { position: absolute; left: 40px; width: 850px; }
+    .o-fl { font-size: 18px; font-weight: 700; color: #5F6B7A; margin-bottom: 8px; }
+    .o-fi { height: 60px; border: 2px solid #C9D2DC; border-radius: 10px; padding: 0 18px; display: flex; align-items: center; font-size: 27px; font-weight: 700; color: #0F1B2D; white-space: nowrap; }
+    .o-fi.act { border-color: #22D3EE; }
+    .caret { display: inline-block; width: 3px; height: 32px; background: #0F1B2D; margin-left: 2px; }
+    .o-search { position: absolute; left: 40px; top: 30px; width: 850px; height: 64px; border-radius: 32px; border: 2px solid #C9D2DC; display: flex; align-items: center;
+                padding: 0 28px; font-size: 24px; font-weight: 700; color: #0F1B2D; }
+    .o-exl { position: absolute; left: 44px; top: 110px; font-size: 19px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    .o-res { position: absolute; left: 40px; width: 850px; height: 104px; border-bottom: 2px solid #EEF1F5; display: flex; align-items: center; gap: 24px; }
+    .o-th { width: 120px; height: 78px; border-radius: 10px; background: #D5DCE4; position: relative; flex: none; }
+    .o-th svg { position: absolute; left: 34px; top: 14px; width: 52px; height: 50px; }
+    .o-rt { font-size: 24px; font-weight: 800; color: #0F1B2D; }
+    .o-rs { font-size: 19px; font-weight: 700; color: #5F6B7A; margin-top: 4px; }
+    .o-rp { margin-left: auto; font-size: 26px; font-weight: 900; color: #0F1B2D; }
+    .o-em { position: absolute; left: 40px; width: 850px; font-size: 22px; font-weight: 700; color: #5F6B7A; border-bottom: 2px solid #EEF1F5; height: 62px; display: flex; align-items: center; }
+    .o-em b { color: #0F1B2D; margin-left: 12px; }
+    #o-body { position: absolute; left: 40px; top: 170px; width: 850px; font-size: 28px; font-weight: 600; line-height: 42px; color: #0F1B2D; }
+    #o-count { position: absolute; left: 600px; top: 816px; height: 58px; padding: 0 22px; border-radius: 14px; background: #FFFFFF; border: 2px solid #CBD3DD;
+               display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800; letter-spacing: 0.06em; color: #5F6B7A; }
+    #o-count b { color: #0F1B2D; font-size: 28px; font-weight: 900; letter-spacing: 0; }
+  </style>
+  <div id="root" data-composition-id="oldway" data-width="1920" data-height="1080">
+    <div id="o-all">
+      <canvas id="o-cv" width="1920" height="1080"></canvas>
+      <div id="o-win">
+        <div id="o-tabs">
+          <div class="o-tab" id="o-t1"><div class="on" id="o-t1on"></div><span>CRM · New contact</span></div>
+          <div class="o-tab" id="o-t2"><div class="on" id="o-t2on"></div><span>3 bed homes · Maple Heights</span></div>
+          <div class="o-tab" id="o-t3"><div class="on" id="o-t3on"></div><span>Under $700k</span></div>
+          <div class="o-tab" id="o-t4"><div class="on" id="o-t4on"></div><span>New email</span></div>
+        </div>
+        <div class="o-pane" id="o-pa">
+          <div class="o-crmbar"><span class="o-crm">CRM</span><span class="o-crmsub">New contact</span></div>
+          <div class="o-f" style="top: 96px"><div class="o-fl">Name</div><div class="o-fi" id="o-fn"><span id="o-name"></span><i class="caret" id="o-c1"></i></div></div>
+          <div class="o-f" style="top: 210px"><div class="o-fl">Phone</div><div class="o-fi" id="o-fp"><span id="o-phone"></span><i class="caret" id="o-c2"></i></div></div>
+          <div class="o-f" style="top: 324px"><div class="o-fl">Email</div><div class="o-fi"></div></div>
+          <div class="o-f" style="top: 438px"><div class="o-fl">Source</div><div class="o-fi"></div></div>
+        </div>
+        <div class="o-pane" id="o-pb">
+          <div class="o-search">3 bed homes · Maple Heights · under $700k</div>
+          <div class="o-exl">EXAMPLE LISTINGS</div>
+          <div class="o-res" style="top: 146px"><div class="o-th"><svg viewBox="0 0 52 50"><path d="M4 24L26 6l22 18M10 20v26h32V20" fill="none" stroke="#8A97A8" stroke-width="5"/></svg></div><div><div class="o-rt">3 bd · 2 ba · Maple Heights</div><div class="o-rs">Listing · 1,640 sq ft</div></div><div class="o-rp">$689,000</div></div>
+          <div class="o-res" style="top: 252px"><div class="o-th"><svg viewBox="0 0 52 50"><path d="M4 24L26 6l22 18M10 20v26h32V20" fill="none" stroke="#8A97A8" stroke-width="5"/></svg></div><div><div class="o-rt">3 bd · 2 ba · Birch Court</div><div class="o-rs">Listing · 1,580 sq ft</div></div><div class="o-rp">$672,000</div></div>
+          <div class="o-res" style="top: 358px"><div class="o-th"><svg viewBox="0 0 52 50"><path d="M4 24L26 6l22 18M10 20v26h32V20" fill="none" stroke="#8A97A8" stroke-width="5"/></svg></div><div><div class="o-rt">3 bd · 1.5 ba · Elm Street</div><div class="o-rs">Listing · 1,450 sq ft</div></div><div class="o-rp">$655,000</div></div>
+          <div class="o-res" style="top: 464px"><div class="o-th"><svg viewBox="0 0 52 50"><path d="M4 24L26 6l22 18M10 20v26h32V20" fill="none" stroke="#8A97A8" stroke-width="5"/></svg></div><div><div class="o-rt">3 bd · 2 ba · Cedar Row</div><div class="o-rs">Listing · 1,710 sq ft</div></div><div class="o-rp">$699,000</div></div>
+        </div>
+        <div class="o-pane" id="o-pc">
+          <div class="o-em" style="top: 20px">To <b>Dana Reyes</b></div>
+          <div class="o-em" style="top: 84px">Subject <b>Thanks for visiting 14 Alder Lane</b></div>
+          <div id="o-body"><span id="o-btxt"></span><i class="caret" id="o-c3"></i></div>
+        </div>
+      </div>
+      <div id="o-count">VISITOR <b id="o-n">1</b> OF 22</div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+
+    // hand typing: about 9 characters a second, with a stall
+    function typed(s, t0, cps, stallAt, stall) {
+      let dt = Math.max(0, tl_t - t0);
+      const pre = stallAt / cps;
+      if (stallAt >= 0 && dt > pre) dt = dt < pre + stall ? pre : dt - stall;
+      return s.slice(0, Math.min(s.length, Math.floor(dt * cps)));
+    }
+    let tl_t = 0;
+    const tName = at("L3.retype"), NAME = "Dana Reyes";
+    const tPhone = tName + (5 / 9) + 0.5 + (5 / 9) + 0.25, PHONE = "(555) 014-2290";
+    const tSearch = at("L4.search"), tWrite = at("L4.write"), tBody = tWrite + 0.25;
+    const BODY = "Hi Dana, thanks for coming by today. I pulled a few homes I think you'll like";
+    const t11 = at("L5.11"), tTue = at("L5.tuesday");
+    const elName = document.getElementById("o-name"), elPhone = document.getElementById("o-phone"), elBody = document.getElementById("o-btxt");
+    const c1 = document.getElementById("o-c1"), c2 = document.getElementById("o-c2"), c3 = document.getElementById("o-c3");
+    const fn = document.getElementById("o-fn"), fp = document.getElementById("o-fp"), nEl = document.getElementById("o-n");
+
+    const cv = document.getElementById("o-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    const LOOK = { hair: "#7A4A2B", hairStyle: "long", skin: "#C68A62", shade: "#A9714D", jacket: "#2F6B5E", jacketShade: "#1D4239", tee: "#F4EFE6" };
+    function office() {
+      const wall = ctx.createLinearGradient(0, 0, 0, 860); wall.addColorStop(0, "#E9EDF2"); wall.addColorStop(1, "#DCE2E9");
+      ctx.fillStyle = wall; ctx.fillRect(0, 0, 1920, 860);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(70, 90, 440, 360);
+      ctx.fillStyle = "#D6E6F3"; ctx.fillRect(84, 104, 412, 332);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(286, 104, 8, 332);
+      ctx.fillStyle = "#C3D3E2"; for (let i = 0; i < 5; i++) ctx.fillRect(84, 140 + i * 62, 412, 6);
+      ctx.fillStyle = "#B7C1CD"; ctx.fillRect(0, 852, 1920, 14);
+      ctx.fillStyle = "#CBD3DD"; ctx.fillRect(0, 866, 1920, 214);
+    }
+    function render(t) {
+      tl_t = t;
+      ctx.clearRect(0, 0, 1920, 1080);
+      office();
+      const shock = t >= tTue - 0.05;
+      const expr = shock ? "shock" : t >= tSearch ? "worried" : "neutral";
+      Toon.toon(330, 1010, 1.12, t, Object.assign({ pose: shock ? "head" : "idle", expr: expr, look: 0.7 }, LOOK));
+      ctx.fillStyle = "#B7C1CD"; ctx.fillRect(0, 852, 660, 14); ctx.fillStyle = "#CBD3DD"; ctx.fillRect(0, 866, 660, 214);
+      const blink = Math.floor(t * 2.4) % 2 === 0 ? 1 : 0;
+      const nm = typed(NAME, tName, 9, 5, 0.5), ph = typed(PHONE, tPhone, 9, -1, 0);
+      elName.textContent = nm; elPhone.textContent = ph;
+      const onPhone = t >= tPhone;
+      c1.style.opacity = !onPhone ? blink : 0; c2.style.opacity = onPhone ? blink : 0;
+      fn.className = "o-fi" + (onPhone ? "" : " act"); fp.className = "o-fi" + (onPhone ? " act" : "");
+      elBody.textContent = typed(BODY, tBody, 9, 9, 0.45);
+      c3.style.opacity = blink;
+      nEl.textContent = t >= t11 ? "11" : "1";
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    // whip in from the right
+    tl.fromTo("#o-all", { x: 1920 }, { x: 0, duration: 0.38, ease: "power3.out" }, 0);
+    tl.fromTo("#o-win", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 0.25);
+    // tabs and panes follow the voice
+    tl.set("#o-t1on", { opacity: 1 }, 0);
+    tl.set("#o-t1on", { opacity: 0 }, tSearch); tl.set("#o-t2on", { opacity: 1 }, tSearch);
+    tl.set("#o-pa", { opacity: 0 }, tSearch); tl.set("#o-pb", { opacity: 1 }, tSearch);
+    tl.set("#o-t2on", { opacity: 0 }, tWrite); tl.set("#o-t4on", { opacity: 1 }, tWrite);
+    tl.set("#o-pb", { opacity: 0 }, tWrite); tl.set("#o-pc", { opacity: 1 }, tWrite);
+    tl.fromTo("#o-count", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, at("L3.every"));
+    tl.fromTo("#o-count", { scale: 1 }, { scale: 1.12, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, t11);
+    // shake the window a touch on "Tuesday"
+    tl.fromTo("#o-win", { x: 0 }, { x: 8, duration: 0.05, ease: "none", yoyo: true, repeat: 5 }, tTue);
+    window.__timelines["oldway"] = tl;
+  </script>
+</template>

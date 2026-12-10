@@ -1,0 +1,91 @@
+<!--
+  Payoff (Sunday evening at home): a warm colour flood from the centre, the agent relaxed on the phone,
+  a reply from the example buyer on "wants", and the showing request on "Wednesday" (agent cheers).
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #m-flood { position: absolute; left: 860px; top: 440px; width: 200px; height: 200px; border-radius: 50%; background: #F3E6D3; }
+    #m-all { position: absolute; inset: 0; opacity: 0; }
+    #m-cv { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #m-time { position: absolute; left: 0; top: 70px; width: 1920px; text-align: center; }
+    #m-time span { display: inline-flex; align-items: center; gap: 14px; height: 70px; padding: 0 28px; border-radius: 16px; background: #FFFFFF;
+                   font-size: 34px; font-weight: 900; color: #0F1B2D; box-shadow: 0 8px 22px rgba(15, 27, 45, 0.1); }
+    #m-time small { font-size: 20px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    .m-card { position: absolute; left: 980px; width: 740px; background: #FFFFFF; border-radius: 22px; box-shadow: 0 14px 34px rgba(15, 27, 45, 0.13); opacity: 0; }
+    #m-reply { top: 200px; height: 214px; }
+    #m-cal { top: 444px; height: 196px; }
+    .m-l { position: absolute; left: 32px; top: 22px; font-size: 19px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    .m-nm { position: absolute; left: 32px; top: 54px; font-size: 30px; font-weight: 900; color: #0F1B2D; }
+    .m-q { position: absolute; left: 32px; top: 104px; width: 676px; padding: 18px 22px; border-radius: 16px; background: #EEF2F6; font-size: 27px; font-weight: 700; color: #0F1B2D; }
+    .m-day { position: absolute; left: 0; top: 0; width: 176px; height: 196px; border-radius: 22px 0 0 22px; background: #0F1B2D; color: #FFFFFF; text-align: center; }
+    .m-day b { display: block; margin-top: 40px; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 46px; }
+    .m-day span { display: block; margin-top: 6px; font-size: 24px; font-weight: 800; color: #AEB8C6; }
+    .m-ct { position: absolute; left: 210px; top: 30px; font-size: 19px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    .m-cs { position: absolute; left: 210px; top: 62px; font-size: 31px; font-weight: 900; color: #0F1B2D; }
+    .m-cw { position: absolute; left: 210px; top: 110px; font-size: 22px; font-weight: 700; color: #5F6B7A; }
+    .m-ok { position: absolute; left: 210px; top: 146px; height: 34px; padding: 0 14px; border-radius: 9px; background: #0F7A4E; color: #FFFFFF; font-size: 18px; font-weight: 800; display: flex; align-items: center; }
+  </style>
+  <div id="root" data-composition-id="home" data-width="1920" data-height="1080">
+    <div id="m-flood"></div>
+    <div id="m-all">
+      <canvas id="m-cv" width="1920" height="1080"></canvas>
+      <div id="m-time"><span><small>SUNDAY</small>6:15 PM</span></div>
+      <div class="m-card" id="m-reply">
+        <div class="m-l">REPLY · EXAMPLE BUYER</div>
+        <div class="m-nm">Dana Reyes</div>
+        <div class="m-q">“Could I see the Birch Court home on Wednesday?”</div>
+      </div>
+      <div class="m-card" id="m-cal">
+        <div class="m-day"><b>WED</b><span>5:30 PM</span></div>
+        <div class="m-ct">SHOWING REQUEST · EXAMPLE</div>
+        <div class="m-cs">Birch Court · Dana Reyes</div>
+        <div class="m-cw">Second look, from the open house</div>
+        <div class="m-ok">Agent reminded</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const seg = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a || 1e-6)));
+    const eo = gsap.parseEase("back.out(1.6)");
+    const cv = document.getElementById("m-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    const LOOK = { hair: "#7A4A2B", hairStyle: "long", skin: "#C68A62", shade: "#A9714D", jacket: "#2F6B5E", jacketShade: "#1D4239", tee: "#F4EFE6" };
+    const tWants = at("L14.wants"), tWed = at("L14.wednesday");
+    function room() {
+      ctx.fillStyle = "#F3E6D3"; ctx.fillRect(0, 0, 1920, 1080);
+      // window at dusk
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(110, 110, 560, 420);
+      const sky = ctx.createLinearGradient(0, 124, 0, 516); sky.addColorStop(0, "#F2B27E"); sky.addColorStop(1, "#F8DDB8");
+      ctx.fillStyle = sky; ctx.fillRect(124, 124, 532, 392);
+      ctx.fillStyle = "#D99A6C"; ctx.fillRect(124, 430, 532, 86);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(386, 124, 8, 392);
+      // floor lamp (flat, no glow)
+      ctx.fillStyle = "#4A5568"; ctx.fillRect(786, 330, 8, 560);
+      ctx.fillStyle = "#F6D58E"; ctx.beginPath(); ctx.moveTo(740, 330); ctx.lineTo(840, 330); ctx.lineTo(815, 250); ctx.lineTo(765, 250); ctx.closePath(); ctx.fill();
+      // sofa back
+      ctx.fillStyle = "#5B6B8C"; ctx.beginPath(); ctx.roundRect(40, 720, 900, 380, 40); ctx.fill();
+      ctx.fillStyle = "#4C5B7A"; ctx.beginPath(); ctx.roundRect(40, 860, 900, 240, 30); ctx.fill();
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1920, 1080);
+      room();
+      const cheer = t >= tWed;
+      Toon.toon(500, 1110, 1.18, t, Object.assign({ pose: cheer ? "cheer" : "phone", p: eo(seg(t, tWed, tWed + 0.4)), expr: t >= tWants - 0.1 ? "happy" : "neutral", look: 0.6, screen: "#FFFFFF" }, LOOK));
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#m-flood", { scale: 0 }, { scale: 13, duration: 0.5, ease: "power2.inOut" }, 0);
+    tl.fromTo("#m-all", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0.3);
+    tl.fromTo("#m-reply", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, at("L14.one"));
+    tl.fromTo("#m-cal", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, tWed);
+    window.__timelines["home"] = tl;
+  </script>
+</template>

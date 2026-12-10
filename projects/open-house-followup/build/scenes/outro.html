@@ -1,0 +1,86 @@
+<!--
+  Outcome ending (Monday morning): the agent at the desk with coffee, replies already waiting in the inbox,
+  and three short facts landing in the same spot, each replacing the last. No logo card, no call to action.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #u-all { position: absolute; inset: 0; opacity: 0; }
+    #u-cv { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #u-time { position: absolute; left: 0; top: 70px; width: 1920px; text-align: center; }
+    #u-time span { display: inline-flex; align-items: center; gap: 14px; height: 70px; padding: 0 28px; border-radius: 16px; background: #FFFFFF;
+                   font-size: 34px; font-weight: 900; color: #0F1B2D; box-shadow: 0 8px 22px rgba(15, 27, 45, 0.1); }
+    #u-time small { font-size: 20px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    .u-f { position: absolute; left: 760px; top: 196px; width: 1100px; height: 100px; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 64px;
+           line-height: 100px; color: #0F1B2D; letter-spacing: -0.02em; white-space: nowrap; opacity: 0; }
+    .u-f .k { background: #22D3EE; padding: 0 14px; border-radius: 12px; }
+    #u-inbox { position: absolute; left: 900px; top: 340px; width: 800px; height: 470px; background: #FFFFFF; border-radius: 22px; box-shadow: 0 14px 34px rgba(15, 27, 45, 0.12); }
+    .u-l { position: absolute; left: 32px; top: 22px; font-size: 19px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    .u-r { position: absolute; left: 32px; width: 736px; height: 92px; border-top: 2px solid #EEF1F5; opacity: 0; }
+    .u-av { position: absolute; left: 0; top: 20px; width: 52px; height: 52px; border-radius: 50%; color: #FFFFFF; font-size: 20px; font-weight: 900; display: flex; align-items: center; justify-content: center; }
+    .u-n { position: absolute; left: 72px; top: 16px; font-size: 22px; font-weight: 900; color: #0F1B2D; }
+    .u-m { position: absolute; left: 72px; top: 48px; font-size: 21px; font-weight: 600; color: #4A5666; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1920" data-height="1080">
+    <div id="u-all">
+      <canvas id="u-cv" width="1920" height="1080"></canvas>
+      <div id="u-time"><span><small>MONDAY</small>8:30 AM</span></div>
+      <div class="u-f" id="u-f1">Every visitor, <span class="k">same evening</span>.</div>
+      <div class="u-f" id="u-f2">Every name typed <span class="k">once</span>.</div>
+      <div class="u-f" id="u-f3">Monday starts with <span class="k">replies</span>.</div>
+      <div id="u-inbox">
+        <div class="u-l">INBOX · EXAMPLE REPLIES</div>
+        <div class="u-r" id="u-r1" style="top: 64px"><div class="u-av" style="background:#1C398E">DR</div><div class="u-n">Dana Reyes</div><div class="u-m">Wednesday at 5:30 works for me.</div></div>
+        <div class="u-r" id="u-r2" style="top: 156px"><div class="u-av" style="background:#246033">MT</div><div class="u-n">Marcus Tran</div><div class="u-m">Is the Cedar Row home still available?</div></div>
+        <div class="u-r" id="u-r3" style="top: 248px"><div class="u-av" style="background:#731386">PS</div><div class="u-n">Priya Shah</div><div class="u-m">Thanks for the list. Elm Street looks great.</div></div>
+        <div class="u-r" id="u-r4" style="top: 340px"><div class="u-av" style="background:#0F1B2D">LK</div><div class="u-n">Leo Kim</div><div class="u-m">Could we see two of these on Saturday?</div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("u-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    const LOOK = { hair: "#7A4A2B", hairStyle: "long", skin: "#C68A62", shade: "#A9714D", jacket: "#2F6B5E", jacketShade: "#1D4239", tee: "#F4EFE6" };
+    function office() {
+      ctx.fillStyle = "#EEF2F6"; ctx.fillRect(0, 0, 1920, 860);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(70, 90, 520, 420);
+      ctx.fillStyle = "#DCEBF7"; ctx.fillRect(84, 104, 492, 392);
+      ctx.fillStyle = "#FFF1CF"; ctx.beginPath(); ctx.arc(470, 210, 54, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#C9DCEB"; ctx.fillRect(84, 420, 492, 76);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(326, 104, 8, 392);
+      // plant
+      ctx.fillStyle = "#C46A4A"; ctx.beginPath(); ctx.roundRect(640, 740, 90, 112, 10); ctx.fill();
+      ctx.fillStyle = "#5E9B6A";
+      for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.ellipse(685 + (i - 2) * 22, 700 - Math.abs(i - 2) * -8 - 20, 16, 48, (i - 2) * 0.35, 0, Math.PI * 2); ctx.fill(); }
+      ctx.fillStyle = "#B7C1CD"; ctx.fillRect(0, 852, 1920, 14);
+      ctx.fillStyle = "#CBD3DD"; ctx.fillRect(0, 866, 1920, 214);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1920, 1080);
+      office();
+      Toon.toon(360, 1010, 1.12, t, Object.assign({ pose: "mug", expr: "happy", look: 0.6 }, LOOK));
+      ctx.fillStyle = "#B7C1CD"; ctx.fillRect(0, 852, 720, 14); ctx.fillStyle = "#CBD3DD"; ctx.fillRect(0, 866, 720, 214);
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#u-all", { opacity: 0, scale: 1.03 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power2.out" }, 0);
+    // facts: same spot, each replaces the last
+    const F = [["#u-f1", at("L15.every")], ["#u-f2", at("L16.nothing")], ["#u-f3", at("L17.monday")]];
+    F.forEach(([id, t], i) => {
+      tl.fromTo(id, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, t);
+      if (i < F.length - 1) tl.to(id, { opacity: 0, y: -18, duration: 0.3, ease: "power2.in" }, F[i + 1][1] - 0.32);
+    });
+    // replies arrive
+    [at("L15.hears"), at("L16.typed"), at("L17.starts"), at("L17.replies")].forEach((t, i) => {
+      tl.fromTo("#u-r" + (i + 1), { opacity: 0, x: 24 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, t);
+    });
+    window.__timelines["outro"] = tl;
+  </script>
+</template>

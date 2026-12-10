@@ -1,0 +1,66 @@
+<!--
+  Payoff: Monday 9:14 AM, Diego on the phone with Lucia. Slides in from the right over the pulled-back canvas.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #p-all { position: absolute; inset: 0; background: #EEF2F6; }
+    #p-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #p-time { position: absolute; left: 48px; top: 300px; width: 840px; text-align: center; }
+    #p-time span { display: inline-flex; align-items: center; gap: 14px; height: 76px; padding: 0 30px; border-radius: 18px; background: #FFFFFF;
+                   font-size: 40px; font-weight: 900; color: #0F1B2D; box-shadow: 0 8px 22px rgba(15, 27, 45, 0.1); }
+    #p-time small { font-size: 22px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    #p-card { position: absolute; left: 48px; top: 410px; width: 840px; height: 420px; background: #FFFFFF; border-radius: 26px; box-shadow: 0 16px 36px rgba(15, 27, 45, 0.13); opacity: 0; }
+    .p-l { position: absolute; left: 36px; top: 30px; font-size: 22px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    .p-who { position: absolute; left: 36px; top: 70px; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 46px; color: #0F1B2D; white-space: nowrap; }
+    .p-who b { color: #0F7A4E; }
+    .p-line { position: absolute; left: 36px; font-size: 28px; font-weight: 700; color: #3B4757; }
+    #p-live { position: absolute; left: 36px; top: 320px; height: 62px; padding: 0 24px; border-radius: 14px; background: #0F7A4E; color: #FFFFFF;
+              font-size: 28px; font-weight: 800; display: flex; align-items: center; gap: 12px; }
+    #p-live i { width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; }
+  </style>
+  <div id="root" data-composition-id="call" data-width="1080" data-height="1920">
+    <div id="p-all">
+      <canvas id="p-cv" width="1080" height="1920"></canvas>
+      <div id="p-time"><span><small>MONDAY</small>9:14 AM</span></div>
+      <div id="p-card">
+        <div class="p-l">CALL · EXAMPLE</div>
+        <div class="p-who">Diego <b>→</b> Lucia Morales</div>
+        <div class="p-line" style="top: 160px">First-time buyer · west side condo</div>
+        <div class="p-line" style="top: 210px">Lead in 9:12 · accepted 9:13</div>
+        <div class="p-line" style="top: 260px">Assigned by the workflow</div>
+        <div id="p-live"><i id="p-dot"></i>On the call</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@PERSON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("p-cv"), ctx = cv.getContext("2d");
+    Person.setCtx(ctx);
+    function room() {
+      ctx.fillStyle = "#EEF2F6"; ctx.fillRect(0, 0, 1080, 1920);
+      ctx.fillStyle = "#E1E7EE"; ctx.fillRect(0, 1180, 1080, 740);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(660, 1210, 340, 300);
+      ctx.fillStyle = "#D6E6F3"; ctx.fillRect(674, 1224, 312, 272);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(826, 1224, 8, 272);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      room();
+      Person.draw(430, 1935, 1.2, t, Object.assign({}, CAST.diego, { pose: "phone", expr: t < at("L16.about") ? "happy" : "talk", look: { x: 0.4, y: 0 } }));
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#p-all", { x: 1080 }, { x: 0, duration: 0.4, ease: "power3.out" }, 0);
+    tl.fromTo("#p-card", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, at("L16.calling") - 0.1);
+    tl.fromTo("#p-dot", { opacity: 1 }, { opacity: 0.25, duration: 0.5, ease: "power1.inOut", yoyo: true, repeat: 5 }, at("L16.calling"));
+    window.__timelines["call"] = tl;
+  </script>
+</template>

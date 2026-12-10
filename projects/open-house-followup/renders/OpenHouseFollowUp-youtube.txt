@@ -1,0 +1,31 @@
+VIDEO: "Sunday, 4 PM", open-house follow-up (16:9)
+VIDEO FILE: OpenHouseFollowUp.mp4
+THUMBNAIL: OpenHouseFollowUp-thumbnail.png (1280x720)
+
+TITLE
+Open House Follow-Up: 22 Visitors by 6 PM
+
+BACKUP TITLE
+22 Open House Visitors. Who Gets a Follow-Up?
+
+DESCRIPTION
+Twenty-two people signed in at your open house. Here's how an automated workflow sends every visitor a personal follow-up email with matching listings the same evening.
+
+No retyping names into the CRM on Monday, no writing emails one by one until Tuesday.
+
+0:00 The open house problem
+0:16 The workflow, step by step
+0:41 The result
+
+The example workflow catches each sign-in at the door, checks the CRM so nobody is added twice, reads the visitor's notes (budget, bedrooms, timing), matches three listings, writes a personal email about the home they toured, sends it at 6 PM, logs the visit and reminds the agent who wants a second look.
+
+Every visitor hears from you the same evening. Nothing gets typed twice. Monday starts with replies, not a pile of names.
+
+Deligence can automate and build workflows like this for real estate agents and teams.
+
+The open house, visitor names, times and listings shown are examples.
+
+#openhouse #realestate #realestateagent #leadfollowup
+
+TAGS
+open house follow up, open house follow up email, open house sign in, open house leads, real estate follow up automation, real estate CRM, AI for real estate agents, real estate email automation, matching listings email, real estate workflow, Deligence, Diligence

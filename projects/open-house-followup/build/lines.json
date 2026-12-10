@@ -1,0 +1,138 @@
+[
+ {
+  "id": "L1",
+  "beat": "hook",
+  "say": "Sunday, four P M. Twenty-two people visited your open house today.",
+  "cap": "Sunday, | 4 PM. | 22 people | visited your | open house | today.",
+  "start": 0.45,
+  "end": 4.783
+ },
+ {
+  "id": "L2",
+  "beat": "hook",
+  "say": "Which buyer will you lose before you call back?",
+  "cap": "Which buyer | will you lose | before you | call back?",
+  "start": 5.063,
+  "end": 7.395
+ },
+ {
+  "id": "L3",
+  "beat": "old",
+  "say": "Monday, you re-type every name into the C R M.",
+  "cap": "Monday, | you retype | every name | into the CRM.",
+  "start": 7.995,
+  "end": 10.904
+ },
+ {
+  "id": "L4",
+  "beat": "old",
+  "say": "Search homes. Write emails by hand.",
+  "cap": "Search homes. | Write emails | by hand.",
+  "start": 11.184,
+  "end": 13.625
+ },
+ {
+  "id": "L5",
+  "beat": "old",
+  "say": "By name eleven, it's Tuesday.",
+  "cap": "By name 11, | it's Tuesday.",
+  "start": 13.905,
+  "end": 15.626
+ },
+ {
+  "id": "L6",
+  "beat": "turn",
+  "say": "Here's the same open house, with the work automated.",
+  "cap": "Here's the same | open house, | with the work | automated.",
+  "start": 16.226,
+  "end": 19.306
+ },
+ {
+  "id": "L7",
+  "beat": "flow",
+  "say": "A visitor signs in at the door. The workflow catches it.",
+  "cap": "A visitor | signs in | at the door. | The workflow | catches it.",
+  "start": 19.906,
+  "end": 23.15
+ },
+ {
+  "id": "L8",
+  "beat": "flow",
+  "say": "It checks the C R M, so nobody's added twice.",
+  "cap": "It checks | the CRM, | so nobody's | added twice.",
+  "start": 23.43,
+  "end": 26.572
+ },
+ {
+  "id": "L9",
+  "beat": "flow",
+  "say": "It reads their notes. Budget, bedrooms, when they want to move.",
+  "cap": "It reads | their notes. | Budget, | bedrooms, | when they | want to move.",
+  "start": 26.852,
+  "end": 30.486
+ },
+ {
+  "id": "L10",
+  "beat": "flow",
+  "say": "Then it matches three listings that fit.",
+  "cap": "Then it | matches | 3 listings | that fit.",
+  "start": 30.766,
+  "end": 32.717
+ },
+ {
+  "id": "L11",
+  "beat": "flow",
+  "say": "It writes a personal email about the home they just toured, and sends it at six.",
+  "cap": "It writes | a personal | email | about the home | they just toured, | and sends it | at 6.",
+  "start": 32.997,
+  "end": 37.379
+ },
+ {
+  "id": "L12",
+  "beat": "flow",
+  "say": "It logs the visit, and reminds you who wants a second look.",
+  "cap": "It logs | the visit, | and reminds you | who wants | a second look.",
+  "start": 37.659,
+  "end": 41.054
+ },
+ {
+  "id": "L13",
+  "beat": "payoff",
+  "say": "By six fifteen, every visitor has a note from you.",
+  "cap": "By 6:15, | every visitor | has a note | from you.",
+  "start": 41.654,
+  "end": 44.6
+ },
+ {
+  "id": "L14",
+  "beat": "payoff",
+  "say": "One already wants to see a home Wednesday.",
+  "cap": "One already | wants to see | a home | Wednesday.",
+  "start": 44.88,
+  "end": 46.981
+ },
+ {
+  "id": "L15",
+  "beat": "outro",
+  "say": "Every visitor hears from you the same evening.",
+  "cap": "Every visitor | hears from you | the same evening.",
+  "start": 47.581,
+  "end": 49.978
+ },
+ {
+  "id": "L16",
+  "beat": "outro",
+  "say": "Nothing gets typed twice.",
+  "cap": "Nothing gets | typed twice.",
+  "start": 50.258,
+  "end": 51.85
+ },
+ {
+  "id": "L17",
+  "beat": "outro",
+  "say": "Monday starts with replies, not a pile of names.",
+  "cap": "Monday starts | with replies, | not a pile | of names.",
+  "start": 52.13,
+  "end": 55.103
+ }
+]

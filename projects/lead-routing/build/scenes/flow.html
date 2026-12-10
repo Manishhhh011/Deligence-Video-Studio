@@ -1,0 +1,157 @@
+<!--
+  Workflow (vertical): generic dark-node canvas flowing top to bottom, 9 nodes in 4 sections + a dashed
+  "Next Agent" branch (build.py generates NODES / WIRES). The camera (render(t)) moves down node by node; each node
+  executes on its word and the lead card under the captions ticks the matching row. Ends with a pull-back and 9:14 AM.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #f-light { position: absolute; inset: 0; background: #E9EDF2; }
+    #f-cv { position: absolute; inset: 0; overflow: hidden; background: #1F2024; opacity: 0; }
+    #f-view { position: absolute; left: 0; top: 372px; width: 1080px; height: 768px; overflow: hidden; }
+    #f-world { position: absolute; left: 0; top: 0; width: 700px; height: 2100px; transform-origin: 0 0; }
+    #f-grid { position: absolute; left: -2500px; top: -2000px; width: 6000px; height: 7000px;
+              background-image: radial-gradient(#3A3C42 1.8px, transparent 2.2px); background-size: 28px 28px; }
+    .sec { position: absolute; border-radius: 16px; }
+    .sec-t { position: absolute; left: 16px; top: 14px; height: 42px; padding: 0 16px; border-radius: 10px; font-family: 'Open Sans', sans-serif; font-weight: 700; font-size: 21px;
+             display: flex; align-items: center; white-space: nowrap; }
+    #f-wires { position: absolute; left: 0; top: 0; width: 700px; height: 2100px; overflow: visible; }
+    .wire { fill: none; stroke: #6B6B6B; stroke-width: 3; }
+    .wire.dash { stroke-dasharray: 10 9; }
+    .wire-g { fill: none; stroke: #2EBD85; stroke-width: 4.5; stroke-dasharray: 100; stroke-dashoffset: 100; }
+    .node { position: absolute; width: 110px; height: 110px; }
+    .nbox { position: relative; width: 110px; height: 110px; background: #2B2B2B; border: 1.5px solid #6B6B6B; border-radius: 11px; }
+    .branch .nbox { border-style: dashed; }
+    .nico { position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; fill: none; stroke: #E8EAED; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .nring { position: absolute; left: -2px; top: -2px; right: -2px; bottom: -2px; border: 3.5px solid #2EBD85; border-radius: 11px; opacity: 0; }
+    .nchk { position: absolute; right: -15px; top: -15px; width: 34px; height: 34px; border-radius: 50%; background: #2EBD85; opacity: 0; }
+    .nchk svg { width: 34px; height: 34px; fill: none; stroke: #FFFFFF; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+    .h { position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #8A8A8A; }
+    .h-in { left: 47px; top: -8px; } .h-out { left: 47px; bottom: -8px; } .h-side { right: -8px; top: 47px; }
+    .ai-b { position: absolute; left: 8px; top: 8px; height: 22px; padding: 0 7px; border-radius: 6px; background: #E8EAED; color: #1F2024;
+            font-family: 'Open Sans', sans-serif; font-weight: 700; font-size: 13px; line-height: 22px; }
+    .nwork { position: absolute; right: 9px; bottom: 9px; width: 24px; height: 24px; fill: none; stroke: #E8EAED; stroke-width: 4; stroke-linecap: round; opacity: 0; }
+    .nlab { position: absolute; left: 134px; top: 26px; width: 360px; font-family: 'Open Sans', sans-serif; font-weight: 700; font-size: 21px; color: #FFFFFF; white-space: nowrap; }
+    .nsub { position: absolute; left: 134px; top: 58px; width: 360px; font-family: 'Open Sans', sans-serif; font-weight: 600; font-size: 15px; color: #D3D8DE; white-space: nowrap; }
+    .branch .nlab, .branch .nsub { left: -40px; width: 200px; text-align: center; }
+    .branch .nlab { top: 124px; } .branch .nsub { top: 154px; }
+    #f-chip { position: absolute; left: 60px; top: 300px; height: 52px; padding: 0 22px; border-radius: 12px; background: #2B2B2B; border: 1.5px solid #6B6B6B;
+              color: #FFFFFF; font-size: 22px; font-weight: 800; letter-spacing: 0.14em; display: flex; align-items: center; opacity: 0; }
+    #f-card { position: absolute; left: 48px; top: 740px; width: 840px; height: 386px; background: #FFFFFF; border-radius: 24px; opacity: 0; }
+    .c-ex { position: absolute; left: 30px; top: 18px; font-size: 20px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    .c-nm { position: absolute; left: 30px; top: 42px; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 34px; color: #0F1B2D; }
+    .c-row { position: absolute; left: 30px; width: 780px; height: 40px; border-top: 2px solid #EEF1F5; }
+    .c-ic { position: absolute; left: 0; top: 7px; width: 26px; height: 26px; border-radius: 50%; border: 3px solid #C9D2DC; }
+    .c-ok { position: absolute; left: 0; top: 7px; width: 26px; height: 26px; border-radius: 50%; background: #2EBD85; opacity: 0; }
+    .c-ok svg { width: 26px; height: 26px; fill: none; stroke: #FFFFFF; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+    .c-p, .c-d { position: absolute; left: 40px; top: 0; height: 40px; display: flex; align-items: center; font-size: 23px; font-weight: 700; white-space: nowrap; }
+    .c-p { color: #5F6B7A; } .c-d { color: #0F1B2D; opacity: 0; }
+    #f-time { position: absolute; left: 48px; top: 300px; width: 840px; text-align: center; opacity: 0; }
+    #f-time span { display: inline-flex; align-items: center; gap: 14px; height: 76px; padding: 0 30px; border-radius: 18px; background: #FFFFFF;
+                   font-size: 40px; font-weight: 900; color: #0F1B2D; }
+    #f-time small { font-size: 22px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+  </style>
+  <div id="root" data-composition-id="flow" data-width="1080" data-height="1920">
+    <div id="f-light"></div>
+    <div id="f-cv">
+      <div id="f-view"><div id="f-world">
+        <div id="f-grid"></div>
+        @@NODES@@
+        <svg id="f-wires" viewBox="0 0 700 2100">@@WIRES@@</svg>
+      </div></div>
+    </div>
+    <div id="f-chip">EXAMPLE WORKFLOW</div>
+    <div id="f-card" data-layout-allow-overlap data-layout-allow-occlusion>
+      <div class="c-ex">EXAMPLE LEAD</div>
+      <div class="c-nm">Lucia Morales</div>
+      <div class="c-row" style="top: 92px"><div class="c-ic"></div><div class="c-ok" id="c-ok1"><svg viewBox="0 0 28 28"><path d="M7.5 14.5l4.2 4.2 8.5-9.5"/></svg></div><div class="c-p" id="c-p1">Check CRM</div><div class="c-d" id="c-d1">New contact · no owner yet</div></div>
+      <div class="c-row" style="top: 132px"><div class="c-ic"></div><div class="c-ok" id="c-ok2"><svg viewBox="0 0 28 28"><path d="M7.5 14.5l4.2 4.2 8.5-9.5"/></svg></div><div class="c-p" id="c-p2">Read the request</div><div class="c-d" id="c-d2">West side condo · first-time buyer</div></div>
+      <div class="c-row" style="top: 172px"><div class="c-ic"></div><div class="c-ok" id="c-ok3"><svg viewBox="0 0 28 28"><path d="M7.5 14.5l4.2 4.2 8.5-9.5"/></svg></div><div class="c-p" id="c-p3">Match agents</div><div class="c-d" id="c-d3">Carmen and Diego match</div></div>
+      <div class="c-row" style="top: 212px"><div class="c-ic"></div><div class="c-ok" id="c-ok4"><svg viewBox="0 0 28 28"><path d="M7.5 14.5l4.2 4.2 8.5-9.5"/></svg></div><div class="c-p" id="c-p4">Check calendars</div><div class="c-d" id="c-d4">Carmen in a showing · Diego free</div></div>
+      <div class="c-row" style="top: 252px"><div class="c-ic"></div><div class="c-ok" id="c-ok5"><svg viewBox="0 0 28 28"><path d="M7.5 14.5l4.2 4.2 8.5-9.5"/></svg></div><div class="c-p" id="c-p5">Assign and text agent</div><div class="c-d" id="c-d5">Diego assigned · summary texted</div></div>
+      <div class="c-row" style="top: 292px"><div class="c-ic"></div><div class="c-ok" id="c-ok6"><svg viewBox="0 0 28 28"><path d="M7.5 14.5l4.2 4.2 8.5-9.5"/></svg></div><div class="c-p" id="c-p6">Wait for accept</div><div class="c-d" id="c-d6">Accepted by Diego · 9:13 AM</div></div>
+      <div class="c-row" style="top: 332px"><div class="c-ic"></div><div class="c-ok" id="c-ok7"><svg viewBox="0 0 28 28"><path d="M7.5 14.5l4.2 4.2 8.5-9.5"/></svg></div><div class="c-p" id="c-p7">Log in CRM</div><div class="c-d" id="c-d7">Owner and notes saved</div></div>
+    </div>
+    <div id="f-time"><span><small>MONDAY</small>9:14 AM</span></div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const N = @@FLOWNODES@@;
+    const tl = gsap.timeline({ paused: true });
+    const io = gsap.parseEase("power2.inOut");
+    const seg = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a || 1e-6)));
+
+    // ---- camera: world (cx, cy) at screen (sx, sy), scale s ----
+    const tF = at("L7.automated") - 0.15;           // flood start (leadcard overlay)
+    const cam0 = { cx: N.n1.x, cy: N.n1.y, s: 1.9, sx: 470, sy: 328 };
+    const shot = (t0, dur, id, extra) => Object.assign({ t0: t0, dur: dur, cx: N[id].x + 150, cy: N[id].y, s: 1.9, sx: 468, sy: 228 }, extra || {});
+    const SHOTS = [
+      shot(tF + 0.85, 0.8, "n1"),
+      shot(at("L9.it") - 0.4, 0.6, "n2"),
+      shot(at("L10.it") - 0.4, 0.6, "n3"),
+      shot(at("L11.it") - 0.35, 0.6, "n4"),
+      shot(at("L12.checks") - 0.35, 0.6, "n5"),
+      shot(at("L13.it") - 0.35, 0.55, "n6"),
+      shot(at("L13.texts") - 0.35, 0.55, "n7"),
+      shot(at("L14.no") - 0.35, 0.6, "n8", { cx: 220, cy: 1775, s: 1.5 }),
+      shot(at("L15.then") - 0.3, 0.55, "n9"),
+      { t0: at("L16.start") + 0.2, dur: 0.9, cx: 200, cy: 1040, s: 0.36, sx: 468, sy: 384 },
+    ];
+    const world = document.getElementById("f-world");
+    function camAt(t) {
+      let c = Object.assign({}, cam0);
+      for (const sh of SHOTS) {
+        if (t < sh.t0) break;
+        const u = io(seg(t, sh.t0, sh.t0 + sh.dur));
+        const s = Math.exp(Math.log(c.s) + (Math.log(sh.s) - Math.log(c.s)) * u);
+        c = { cx: c.cx + (sh.cx - c.cx) * u, cy: c.cy + (sh.cy - c.cy) * u, s: s, sx: c.sx + (sh.sx - c.sx) * u, sy: c.sy + (sh.sy - c.sy) * u };
+      }
+      return c;
+    }
+    function render(t) {
+      const c = camAt(t);
+      world.style.transform = "translate(" + (c.sx - c.cx * c.s).toFixed(2) + "px," + (c.sy - c.cy * c.s).toFixed(2) + "px) scale(" + c.s.toFixed(4) + ")";
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#f-light", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 0);
+    tl.fromTo("#f-cv", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, tF + 0.5);
+    tl.fromTo("#f-chip", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, tF + 1.1);
+    tl.fromTo("#f-card", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.55, ease: "expo.out" }, at("L8.a"));
+
+    // ---- executions ----
+    const EXEC = [
+      ["n1", at("L8.catches"), 0], ["n2", at("L9.owns"), 1], ["n3", at("L10.west"), 2], ["n4", at("L11.firsttime"), 3],
+      ["n5", at("L12.diego"), 4], ["n6", at("L13.assigns") + 0.15, 0], ["n7", at("L13.summary"), 5],
+      ["n8", at("L14.end") + 0.05, 6], ["n9", at("L15.crm"), 7],
+    ];
+    EXEC.forEach(([id, t, row], i) => {
+      tl.fromTo("#f-" + id + "-ring", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, t);
+      tl.fromTo("#f-" + id + "-chk", { opacity: 0, scale: 0 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.2)" }, t);
+      if (i < EXEC.length - 1) tl.fromTo("#f-w" + (i + 1), { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.inOut" }, t + 0.1);
+      if (row) {
+        tl.fromTo("#c-ok" + row, { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, t);
+        tl.to("#c-p" + row, { opacity: 0, duration: 0.15, ease: "power2.in" }, t);
+        tl.fromTo("#c-d" + row, { opacity: 0, x: -10 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, t + 0.08);
+      }
+    });
+    // AI node works until it has read the request
+    tl.fromTo("#f-n3-work", { opacity: 0 }, { opacity: 1, duration: 0.2 }, at("L10.it"));
+    tl.fromTo("#f-n3-work", { rotation: 0 }, { rotation: 1440, duration: at("L10.west") - at("L10.it"), ease: "none", transformOrigin: "50% 50%" }, at("L10.it"));
+    tl.to("#f-n3-work", { opacity: 0, duration: 0.15 }, at("L10.west"));
+    // the fallback branch: dashed wire marches while the line explains it, branch node lifts
+    tl.fromTo(".wire.dash", { strokeDashoffset: 0 }, { strokeDashoffset: -76, duration: at("L14.end") - at("L14.no"), ease: "none" }, at("L14.no"));
+    tl.fromTo("#f-n8b", { opacity: 0.55 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, at("L14.moves"));
+    tl.to("#f-n8b", { opacity: 0.55, duration: 0.3, ease: "power2.in" }, at("L14.end") + 0.1);
+
+    // ---- payoff: card away, pull-back, 9:14 AM ----
+    tl.to("#f-card", { opacity: 0, y: 40, duration: 0.3, ease: "power2.in" }, at("L16.start") - 0.05);
+    tl.to("#f-chip", { opacity: 0, duration: 0.3 }, at("L15.end"));
+    tl.fromTo("#f-time", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, at("L16.914"));
+    window.__timelines["flow"] = tl;
+  </script>
+</template>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Sora'; src: url('assets/fonts/Sora-800.woff2') format('woff2'); font-weight: 800; }
+  html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; }
+  body { background: #13223B; font-family: 'Sora', sans-serif; position: relative; }
+  canvas { position: absolute; left: 0; top: 0; }
+  .ttl { position: absolute; left: 56px; top: 62px; width: 640px; color: #FFFFFF; font-weight: 800; font-size: 112px; line-height: 106px; letter-spacing: -0.02em; }
+  .ttl b { color: #22D3EE; font-weight: 800; }
+  .phone { position: absolute; left: 820px; top: 70px; width: 380px; height: 580px; border-radius: 46px; background: #0A1628; border: 10px solid #2A3A55; }
+  .scr { position: absolute; left: 14px; top: 14px; right: 14px; bottom: 14px; border-radius: 34px; background: #F4F6F9; }
+  .tm { position: absolute; left: 0; right: 0; top: 26px; text-align: center; font-size: 64px; color: #0F1B2D; }
+  .ex { position: absolute; left: 0; right: 0; top: 104px; text-align: center; font-size: 15px; letter-spacing: 0.16em; color: #5F6B7A; }
+  .bub { position: absolute; left: 20px; width: 270px; padding: 16px 20px; border-radius: 22px; font-size: 22px; line-height: 30px; }
+  .in { top: 150px; background: #FFFFFF; color: #0F1B2D; box-shadow: 0 4px 14px rgba(15,27,45,.12); }
+  .out { top: 300px; left: 60px; width: 236px; background: #0F7A4E; color: #FFFFFF; }
+  .ok { position: absolute; left: 46px; top: 466px; font-size: 20px; color: #0F7A4E; }
+</style></head>
+<body>
+<canvas id="cv" width="1280" height="720"></canvas>
+<div class="ttl">REPLIED<br>WHILE<br><b>ASLEEP</b></div>
+<div class="phone"><div class="scr">
+  <div class="tm">11:47 PM</div>
+  <div class="ex">EXAMPLE BUYER</div>
+  <div class="bub in">Is the 3-bed on Oakridge still available?</div>
+  <div class="bub out">Yes! Want to see it Sunday at 11?</div>
+  <div class="ok">✓ Showing booked</div>
+</div></div>
+<script src="toon.js"></script>
+<script>
+document.fonts.load("800 44px Sora").then(() => {
+  const c = document.getElementById('cv').getContext('2d');
+  // pillow + blanket band, agent asleep under the title
+  c.fillStyle = '#1C2F4F'; c.beginPath(); c.roundRect(-40, 560, 820, 220, 40); c.fill();
+  c.fillStyle = '#E9EDF2'; c.beginPath(); c.ellipse(300, 600, 210, 60, 0, 0, Math.PI * 2); c.fill();
+  Toon.setCtx(c);
+  Toon.toon(330, 960, 0.95, 0, { pose: 'idle', expr: 'sleep', hair: '#2B1B12', hairStyle: 'short', skin: '#8D5A3B', shade: '#6E4429', jacket: '#4A5A78', jacketShade: '#33405A', tee: '#F4EFE6' });
+  c.fillStyle = '#2B4170'; c.beginPath(); c.roundRect(120, 650, 640, 140, 30); c.fill();
+  c.fillStyle = '#FFFFFF'; c.font = "800 44px Sora"; c.fillText('z', 480, 560); c.font = "800 32px Sora"; c.fillText('z', 516, 520);
+});
+</script>
+</body></html>

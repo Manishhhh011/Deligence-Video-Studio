@@ -1,0 +1,27 @@
+VIDEO: "One buyer, five agents", lead routing (vertical Short, 9:16)
+VIDEO FILE: LeadRouting.mp4
+THUMBNAIL: LeadRouting-thumbnail.png (1080x1920 Shorts cover; upload it from the YouTube mobile app)
+
+TITLE
+Real Estate Lead Routing: Lead 9:12, Call 9:14
+
+BACKUP TITLE
+One Buyer, Five Agents, Nobody Called
+
+DESCRIPTION
+One new buyer lead, five agents, and everyone thinks someone else called. Here's how automated real estate lead routing assigns the right agent in seconds.
+
+The example workflow reads the website lead, checks the CRM, understands the request (area, home type, first-time buyer), matches agents who cover that area and help first-time buyers, checks who's free on the calendar, assigns the agent and texts them a summary. If they don't accept in five minutes, it moves to the next agent, then logs the owner and notes in the CRM.
+
+Lead in at 9:12, agent calling by 9:14.
+
+Every lead has an owner in seconds. Nobody wonders who's calling. Each buyer gets the right agent.
+
+Deligence can automate and build workflows like this for real estate teams.
+
+The lead, agent names and times shown are examples.
+
+#Shorts #realestate #leadrouting #realestateteam
+
+TAGS
+real estate lead routing, lead routing, lead distribution real estate, assign leads to agents, real estate team leads, round robin leads, speed to lead, real estate CRM automation, first time home buyer leads, AI for real estate teams, Deligence, Diligence

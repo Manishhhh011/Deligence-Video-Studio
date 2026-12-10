@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Sora'; src: url('assets/fonts/Sora-800.woff2') format('woff2'); font-weight: 800; }
+  html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; background: #171717; font-family: 'Sora', sans-serif; }
+  /* real canvas still from the recording (S09), zoomed on the no-email fallback */
+  .bg { position: absolute; left: -561px; top: -269px; width: 2112px; height: 1188px; }
+  .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(23,23,23,0) 0%, rgba(23,23,23,0) 52%, rgba(23,23,23,.96) 70%, #171717 100%); }
+  .shadeL { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(23,23,23,.55) 0%, rgba(23,23,23,0) 45%); }
+  .ring { position: absolute; left: 820px; top: 296px; width: 160px; height: 160px; border-radius: 30px; border: 7px solid #22D3EE; }
+  .ttl { position: absolute; left: 56px; top: 440px; color: #FFFFFF; font-size: 112px; line-height: 108px; letter-spacing: -0.02em; }
+  .ttl b { color: #22D3EE; }
+</style></head>
+<body>
+  <img class="bg" src="assets/n8n-S09.png">
+  <div class="shadeL"></div><div class="shade"></div>
+  <div class="ring"></div>
+  <div class="ttl">NO EMAIL?<br><b>FALLBACK.</b></div>
+</body></html>

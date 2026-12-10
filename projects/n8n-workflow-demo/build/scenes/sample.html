@@ -1,0 +1,85 @@
+<template>
+  <style>
+/*COMMON_CSS*/
+    #sp-badge { position: absolute; left: 0; top: 40px; width: 1920px; text-align: center; }
+    #sp-badge span { display: inline-block; background: #f2b544; color: #0b0e13; border-radius: 14px; padding: 12px 28px;
+                     font-size: 34px; font-weight: 900; letter-spacing: 0.04em; }
+    #sp-win { position: absolute; left: 110px; top: 150px; width: 1700px; opacity: 0; background: #11161e; border: 1px solid #2c3442;
+              border-radius: 22px; overflow: hidden; }
+    #sp-bar { height: 76px; background: #171d27; border-bottom: 1px solid #2c3442; display: flex; align-items: center; padding: 0 28px; gap: 18px; }
+    #sp-bar .tab { background: #0b0e13; border: 1px solid #2c3442; border-radius: 10px; padding: 8px 18px; font-size: 28px; font-weight: 800; }
+    #sp-bar .view { color: #a9b3c1; font-size: 28px; font-weight: 700; }
+    #sp-bar .tag { margin-left: auto; color: #f2b544; font-size: 28px; font-weight: 800; }
+    .tr { display: flex; padding: 0 20px; border-bottom: 1px solid #222935; }
+    .th-row { background: #141a23; }
+    .th { height: 68px; line-height: 68px; padding: 0 16px; font-size: 28px; font-weight: 800; color: #8c97a6;
+          letter-spacing: 0; border-radius: 10px; }
+    .td { height: 96px; line-height: 96px; padding: 0 16px; font-size: 28px; font-weight: 600; white-space: nowrap; overflow: hidden; }
+    .td:first-child { font-weight: 800; }
+    .pill { display: inline-block; line-height: 44px; padding: 0 18px; border-radius: 22px; font-size: 28px; font-weight: 800; }
+    .pill.ok { background: rgba(47,191,113,0.18); color: #4fd88d; }
+    .pill.rev { background: rgba(242,181,68,0.18); color: #f2b544; }
+    .nf { color: #8c97a6; font-style: italic; }
+    #sp-ring { position: absolute; left: 110px; top: 484px; width: 1700px; height: 100px; border: 4px solid #f2b544; border-radius: 14px; opacity: 0;
+               box-shadow: 0 0 26px rgba(242,181,68,0.45); }
+    #sp-note { position: absolute; left: 0; top: 640px; width: 1920px; text-align: center; font-size: 38px; font-weight: 800; color: #f2b544; opacity: 0; }
+    #sp-dim { position: absolute; inset: 0; background: #0b0e13; opacity: 0; }
+    #sp-mail { position: absolute; left: 500px; top: 112px; width: 880px; opacity: 0; background: #f6f7f9; color: #12161d; border-radius: 22px;
+               overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,0.6); }
+    #sp-mail .warn { background: #f2b544; color: #0b0e13; text-align: center; font-size: 28px; font-weight: 900; padding: 12px; letter-spacing: 0.03em; }
+    #sp-mail .meta { padding: 16px 36px 6px; font-size: 28px; color: #4a5361; border-bottom: 1px solid #dde1e7; }
+    #sp-mail .meta b { color: #12161d; }
+    #sp-mail .meta div { margin-bottom: 8px; }
+    #sp-mail .body { padding: 18px 36px 22px; font-size: 28px; line-height: 1.38; }
+    #sp-mail .body p { margin-bottom: 10px; }
+  </style>
+  <div id="root" data-composition-id="sample" data-width="1920" data-height="1080">
+    <div id="sp-win">
+      <div id="sp-bar"><div class="tab">Leads</div><div class="view">Grid view · Airtable-style mock-up</div><div class="tag">Fictional companies</div></div>
+      <div id="sp-head" class="tr th-row"><div id="sp-c0" class="th" style="width:320px">Company</div><div id="sp-c1" class="th" style="width:310px">Website</div><div id="sp-c2" class="th" style="width:160px">Location</div><div id="sp-c3" class="th" style="width:170px">AI Score</div><div id="sp-c4" class="th" style="width:440px">Email</div><div id="sp-c5" class="th" style="width:250px">Status</div></div>
+      <div id="sp-row0" class="tr"><div class="td" style="width:320px">NovaTech Solutions</div><div class="td" style="width:310px">novatech.example</div><div class="td" style="width:160px">New York</div><div class="td" style="width:170px">9/10</div><div class="td" style="width:440px">hello@novatech.example</div><div class="td" style="width:250px"><span class="pill ok">Draft Ready</span></div></div>
+      <div id="sp-row1" class="tr"><div class="td" style="width:320px">BrightPath AI</div><div class="td" style="width:310px">brightpath.example</div><div class="td" style="width:160px">London</div><div class="td" style="width:170px">8/10</div><div class="td" style="width:440px">contact@brightpath.example</div><div class="td" style="width:250px"><span class="pill ok">Draft Ready</span></div></div>
+      <div id="sp-row2" class="tr"><div class="td" style="width:320px">FutureGrid Systems</div><div class="td" style="width:310px">futuregrid.example</div><div class="td" style="width:160px">Toronto</div><div class="td" style="width:170px">7/10</div><div class="td" style="width:440px"><span class="nf">Not Found</span></div><div class="td" style="width:250px"><span class="pill rev">Review</span></div></div>
+    </div>
+    <div id="sp-ring"></div>
+    <div id="sp-note">No email found, so no draft: marked for review (sample)</div>
+    <div id="sp-dim"></div>
+    <div id="sp-mail">
+      <div class="warn">SAMPLE DRAFT · not a real email · never sent</div>
+      <div class="meta">
+        <div><b>To:</b> hello@novatech.example</div>
+        <div><b>Subject:</b> A quick idea for NovaTech's growing team</div>
+      </div>
+      <div class="body">
+        <p>Hi NovaTech team,</p>
+        <p>I noticed you're hiring for several new roles. Growing teams often end up with a lot of repetitive research and data entry.</p>
+        <p>I've been working on ways to automate that kind of work, and had a couple of ideas that could be relevant for you.</p>
+        <p>Would a short example be useful?</p>
+        <p>Best regards,<br />[Your name]</p>
+      </div>
+    </div>
+    <div id="sp-badge"><span>SAMPLE DATA · ILLUSTRATIVE ONLY</span></div>
+  </div>
+  <script>
+/*COMMON_JS*/
+    rise("#sp-win", 0.12, 30);
+    for (let i = 0; i < 3; i++) rise("#sp-row" + i, W(0, "sample") + i * 0.25, 14);
+    const hl = (sel, at) => {
+      tl.to(sel, { backgroundColor: "rgba(255,109,90,0.22)", color: "#ff8a7a", duration: 0.2 }, at);
+      tl.to(sel, { backgroundColor: "rgba(255,109,90,0)", color: "#8c97a6", duration: 0.4 }, at + 0.7);
+    };
+    hl("#sp-c0", W(1, "company"));
+    hl("#sp-c1", W(1, "website"));
+    hl("#sp-c2", W(1, "location"));
+    hl("#sp-c3", W(1, "score"));
+    hl("#sp-c4", W(1, "email"));
+    hl("#sp-c5", W(1, "status"));
+    mark("#sp-ring", W(2, "third"));
+    show("#sp-note", W(2, "third"));
+    hide("#sp-note", S(3) - 0.2);
+    hide("#sp-ring", S(3) - 0.2);
+    hide("#sp-win", S(3), 0.4);
+    tl.fromTo("#sp-mail", { opacity: 0, x: 220 }, { opacity: 1, x: 0, duration: 0.7, ease: "power3.out" }, S(3) + 0.1);
+    window.__timelines["sample"] = tl;
+  </script>
+</template>

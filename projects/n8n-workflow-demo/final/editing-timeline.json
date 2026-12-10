@@ -1,0 +1,398 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "duration": 228.5,
+  "voice": {
+    "file": "voiceover.wav",
+    "starts_at": 0.6,
+    "duration": 226.37
+  },
+  "scenes": [
+    {
+      "scene": "hook",
+      "title": "Hook (Hook A, as approved)",
+      "start": 0.0,
+      "end": 8.1,
+      "composition": "compositions/hook.html"
+    },
+    {
+      "scene": "problem",
+      "title": "The problem",
+      "start": 8.1,
+      "end": 23.367,
+      "composition": "compositions/problem.html"
+    },
+    {
+      "scene": "meet",
+      "title": "Meet the workflow",
+      "start": 23.367,
+      "end": 43.2,
+      "composition": "compositions/meet.html"
+    },
+    {
+      "scene": "discover",
+      "title": "Stage 1: Find companies",
+      "start": 43.2,
+      "end": 75.933,
+      "composition": "compositions/discover.html"
+    },
+    {
+      "scene": "qualify",
+      "title": "Stage 2: Filter and qualify",
+      "start": 75.933,
+      "end": 110.733,
+      "composition": "compositions/qualify.html"
+    },
+    {
+      "scene": "email",
+      "title": "Stage 3: Find an email (with the Hunter fallback)",
+      "start": 110.733,
+      "end": 141.933,
+      "composition": "compositions/email.html"
+    },
+    {
+      "scene": "draft",
+      "title": "Stages 4 and 5: Draft a message, save the results",
+      "start": 141.933,
+      "end": 165.733,
+      "composition": "compositions/draft.html"
+    },
+    {
+      "scene": "run",
+      "title": "Illustrative workflow execution",
+      "start": 165.733,
+      "end": 184.4,
+      "composition": "compositions/run.html"
+    },
+    {
+      "scene": "sample",
+      "title": "Sample data and sample draft",
+      "start": 184.4,
+      "end": 206.5,
+      "composition": "compositions/sample.html"
+    },
+    {
+      "scene": "close",
+      "title": "Conclusion",
+      "start": 206.5,
+      "end": 228.5,
+      "composition": "compositions/close.html"
+    }
+  ],
+  "sentences": [
+    {
+      "scene": "hook",
+      "start": 0.64,
+      "end": 2.68,
+      "text": "You're wasting hours on leads you should never contact."
+    },
+    {
+      "scene": "hook",
+      "start": 3.01,
+      "end": 5.67,
+      "text": "This 48-node n8n workflow lets AI make that call."
+    },
+    {
+      "scene": "hook",
+      "start": 6.0,
+      "end": 7.97,
+      "text": "But watch what happens when a company has no email."
+    },
+    {
+      "scene": "problem",
+      "start": 8.55,
+      "end": 10.82,
+      "text": "Finding companies to contact is rarely the hard part."
+    },
+    {
+      "scene": "problem",
+      "start": 11.15,
+      "end": 12.67,
+      "text": "The hard part is everything that comes after."
+    },
+    {
+      "scene": "problem",
+      "start": 13.01,
+      "end": 18.93,
+      "text": "For every company, someone has to check if it's already on your list, decide if it's a good fit, find a real email address, and write a first message."
+    },
+    {
+      "scene": "problem",
+      "start": 19.41,
+      "end": 23.23,
+      "text": "For a few companies, that's fine. For hundreds, it becomes a full-time job."
+    },
+    {
+      "scene": "meet",
+      "start": 23.82,
+      "end": 27.86,
+      "text": "This is the real workflow, called AI Lead Generation Engine, built in n8n."
+    },
+    {
+      "scene": "meet",
+      "start": 27.86,
+      "end": 32.16,
+      "text": "In n8n, each box on the canvas does one job and passes its results to the next."
+    },
+    {
+      "scene": "meet",
+      "start": 32.48,
+      "end": 34.8,
+      "text": "This workflow links forty-eight of those boxes together."
+    },
+    {
+      "scene": "meet",
+      "start": 35.11,
+      "end": 43.01,
+      "text": "Instead of walking through every box, we'll follow it in five stages: find companies, filter and qualify them, find an email, draft a message, and save the results."
+    },
+    {
+      "scene": "discover",
+      "start": 43.65,
+      "end": 45.07,
+      "text": "Stage one: finding companies."
+    },
+    {
+      "scene": "discover",
+      "start": 45.58,
+      "end": 50.32,
+      "text": "The workflow has two starting points, a schedule and a second trigger, and both feed into one settings step."
+    },
+    {
+      "scene": "discover",
+      "start": 50.62,
+      "end": 54.79,
+      "text": "From there, it searches for companies in places like LinkedIn job listings and Google Maps."
+    },
+    {
+      "scene": "discover",
+      "start": 54.79,
+      "end": 58.99,
+      "text": "The searches run through Apify, a service that runs web scrapers in the cloud."
+    },
+    {
+      "scene": "discover",
+      "start": 59.79,
+      "end": 64.59,
+      "text": "Job listings are a useful signal, because a company that's hiring is often a company that's growing."
+    },
+    {
+      "scene": "discover",
+      "start": 65.0,
+      "end": 70.46,
+      "text": "The Maps search takes longer, so the workflow starts it, waits, checks whether it has finished, and keeps checking until it has."
+    },
+    {
+      "scene": "discover",
+      "start": 70.9,
+      "end": 75.91,
+      "text": "Each source returns data in its own format, so the results are reshaped into one format and merged into a single list."
+    },
+    {
+      "scene": "qualify",
+      "start": 76.4,
+      "end": 78.0,
+      "text": "Stage two: filtering and qualifying."
+    },
+    {
+      "scene": "qualify",
+      "start": 78.46,
+      "end": 82.47,
+      "text": "First, the combined list is cleaned up and compared with the companies already stored in Airtable."
+    },
+    {
+      "scene": "qualify",
+      "start": 82.47,
+      "end": 85.79,
+      "text": "Anything already there is dropped, and only new companies are saved."
+    },
+    {
+      "scene": "qualify",
+      "start": 86.05,
+      "end": 91.6,
+      "text": "That matters, because the next step uses AI, and there's no point spending AI calls on a company you already have."
+    },
+    {
+      "scene": "qualify",
+      "start": 91.94,
+      "end": 96.13,
+      "text": "Each new lead then goes, one at a time, to an AI step powered by a Groq language model."
+    },
+    {
+      "scene": "qualify",
+      "start": 96.43,
+      "end": 100.49,
+      "text": "The AI answers in a fixed structure, so the rest of the workflow can read its answer reliably."
+    },
+    {
+      "scene": "qualify",
+      "start": 100.91,
+      "end": 105.4,
+      "text": "Between leads, the workflow pauses for fifteen seconds, so it doesn't send requests too fast."
+    },
+    {
+      "scene": "qualify",
+      "start": 105.57,
+      "end": 110.67,
+      "text": "When every lead is done, a score is written back to Airtable, and only the qualified leads move forward."
+    },
+    {
+      "scene": "email",
+      "start": 111.19,
+      "end": 115.05,
+      "text": "Stage three: finding an email address. This is the part from the beginning."
+    },
+    {
+      "scene": "email",
+      "start": 115.41,
+      "end": 119.45,
+      "text": "If a company has a website, the workflow loads its homepage and looks for an email address on it."
+    },
+    {
+      "scene": "email",
+      "start": 119.67,
+      "end": 121.55,
+      "text": "If it finds one, that lead moves straight on."
+    },
+    {
+      "scene": "email",
+      "start": 121.83,
+      "end": 124.69,
+      "text": "But what if there's no email on the site? Or no website at all?"
+    },
+    {
+      "scene": "email",
+      "start": 124.96,
+      "end": 132.69,
+      "text": "Those leads aren't thrown away. Both cases are collected in one place and sent to a fallback: Hunter, an email-finding service that searches by company domain."
+    },
+    {
+      "scene": "email",
+      "start": 133.09,
+      "end": 136.96,
+      "text": "The workflow picks a contact from Hunter's results and keeps only the leads where an email was found."
+    },
+    {
+      "scene": "email",
+      "start": 137.32,
+      "end": 141.35,
+      "text": "Then the website route and the Hunter route join back together, into one list of leads that have an email."
+    },
+    {
+      "scene": "draft",
+      "start": 142.39,
+      "end": 143.92,
+      "text": "Stage four: drafting the email."
+    },
+    {
+      "scene": "draft",
+      "start": 144.21,
+      "end": 147.98,
+      "text": "Each email address goes through a quality check, and only the ones that pass continue."
+    },
+    {
+      "scene": "draft",
+      "start": 148.29,
+      "end": 155.29,
+      "text": "Then, one lead at a time, a second AI step writes an email draft, again with a Groq model, a fixed structure, and a short pause between leads."
+    },
+    {
+      "scene": "draft",
+      "start": 155.7,
+      "end": 158.52,
+      "text": "Stage five: the finished drafts are saved back to Airtable."
+    },
+    {
+      "scene": "draft",
+      "start": 159.18,
+      "end": 165.64,
+      "text": "One important detail: this workflow doesn't send anything. It ends with a saved draft, which leaves the decision to send with a person."
+    },
+    {
+      "scene": "run",
+      "start": 166.2,
+      "end": 168.5,
+      "text": "Here's how it all fits together, as an illustration."
+    },
+    {
+      "scene": "run",
+      "start": 168.5,
+      "end": 174.2,
+      "text": "Companies are discovered and collected, duplicates are filtered out, and AI qualifies what's left."
+    },
+    {
+      "scene": "run",
+      "start": 174.38,
+      "end": 179.35,
+      "text": "An email is found, on the website or through Hunter, a draft is written, and everything lands in Airtable."
+    },
+    {
+      "scene": "run",
+      "start": 179.67,
+      "end": 184.31,
+      "text": "This is an illustrative sequence, not a recording of a real run, so there are no real numbers here."
+    },
+    {
+      "scene": "sample",
+      "start": 184.84,
+      "end": 188.3,
+      "text": "And here's what the end result could look like, using made-up sample data."
+    },
+    {
+      "scene": "sample",
+      "start": 188.58,
+      "end": 194.23,
+      "text": "Each row is a company, with its website, location, AI score, email address and status."
+    },
+    {
+      "scene": "sample",
+      "start": 194.26,
+      "end": 199.97,
+      "text": "In this example, no email was found for the third company, so it has no draft and is marked for review."
+    },
+    {
+      "scene": "sample",
+      "start": 200.42,
+      "end": 206.43,
+      "text": "And this is a sample of the kind of draft the AI step prepares. It's not a real email, and it was never sent."
+    },
+    {
+      "scene": "close",
+      "start": 206.95,
+      "end": 207.88,
+      "text": "So that's the idea."
+    },
+    {
+      "scene": "close",
+      "start": 208.23,
+      "end": 219.12,
+      "text": "Find companies, check them against what you already have, let AI decide which ones are worth contacting, find an email even when the obvious route fails, and prepare a first draft."
+    },
+    {
+      "scene": "close",
+      "start": 219.12,
+      "end": 223.78,
+      "text": "Hours of manual research, brought together in one automated workflow."
+    },
+    {
+      "scene": "close",
+      "start": 223.78,
+      "end": 226.84,
+      "text": "And a person still decides what actually gets sent."
+    }
+  ],
+  "source_footage": {
+    "file": "raw-footage/n8n-workflow-original.mp4 (read only, unmodified)",
+    "privacy_crop": "crop=1554:874:290:132, scale=1920:1080 (lanczos)",
+    "clips": {
+      "hook_pan": "25.0-28.5 s",
+      "overview_4x": "live canvas spans, 4x",
+      "zoom_in": "31.9-38.0 s",
+      "pan_email": "49.45-58.25 s",
+      "pan_drafts": "83.52-97.52 s at 1.5x"
+    },
+    "stills": "S01-S14 at 6.0, 17.0, 23.0, 29.0, 35.0, 45.0, 54.0, 60.0, 65.5, 71.0, 81.0, 85.0, 91.0, 100.0 s"
+  },
+  "project_files": "HyperFrames project: index.html + compositions/*.html, generated by build/build.py from build/scenes/*.html"
+}

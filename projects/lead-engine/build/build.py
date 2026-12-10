@@ -84,7 +84,7 @@ def build_audio():
 
     MIN_GAP, GAP, HOP = 0.32, 0.42, 0.01
     kokoro = Kokoro(str(ROOT / "models/kokoro/kokoro-v1.0.onnx"), str(ROOT / "models/kokoro/voices-v1.0.bin"))
-    whisper = WhisperModel("small", device="cpu", compute_type="int8",
+    whisper = WhisperModel("base", device="cpu", compute_type="int8",
                            download_root=str(ROOT / "models/whisper"), local_files_only=True)
     tmp = HERE / "tmp"
     tmp.mkdir(exist_ok=True)

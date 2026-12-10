@@ -1,7 +1,7 @@
 """Word-timed transcript with faster-whisper (CPU, int8).
 
 Usage:
-  .venv\\Scripts\\python.exe scripts\\transcribe.py input.(wav|mp4|...) out.json [--model small] [--language en]
+  .venv\\Scripts\\python.exe scripts\\transcribe.py input.(wav|mp4|...) out.json [--model base] [--language en]
 
 Writes [{"id": "w0", "text": "Hello", "start": 0.0, "end": 0.5}, ...]. The input is only read.
 """
@@ -21,7 +21,7 @@ def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("input")
     p.add_argument("out")
-    p.add_argument("--model", default="small")
+    p.add_argument("--model", default="base")
     p.add_argument("--language", default="en")
     a = p.parse_args()
 

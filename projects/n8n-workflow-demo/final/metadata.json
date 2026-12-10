@@ -1,0 +1,91 @@
+{
+  "file": "n8n-workflow-explainer.mp4",
+  "title": "AI Lead Generation Engine: an n8n workflow, explained stage by stage",
+  "duration_seconds": 228.5,
+  "size_bytes": 92914178,
+  "sha256": "766bceb6b7b4ec96585d59dd04edda6e776517d911a143245e4c0cbacae4a64d",
+  "video": {
+    "codec": "H.264",
+    "profile": "High",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "pix_fmt": "yuv420p",
+    "frames": 6855
+  },
+  "audio": {
+    "codec": "AAC",
+    "profile": "LC",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_loudness_lufs": -14.1,
+    "peak_dbfs": -1.4,
+    "content": "narration only (no music or SFX)"
+  },
+  "narration": {
+    "engine": "Kokoro (local)",
+    "voice": "am_fenrir",
+    "speed": 0.95,
+    "timing": "faster-whisper base, local"
+  },
+  "captions": {
+    "file": "captions.srt",
+    "cues": 125,
+    "burned_in": true
+  },
+  "chapters": [
+    [
+      "0:00",
+      "Hook"
+    ],
+    [
+      "0:08",
+      "The problem"
+    ],
+    [
+      "0:23",
+      "Meet the workflow"
+    ],
+    [
+      "0:43",
+      "Stage 1: Find companies"
+    ],
+    [
+      "1:15",
+      "Stage 2: Filter and qualify"
+    ],
+    [
+      "1:50",
+      "Stage 3: Find an email"
+    ],
+    [
+      "2:21",
+      "Stages 4 and 5: Draft and save"
+    ],
+    [
+      "2:45",
+      "Illustrative workflow execution"
+    ],
+    [
+      "3:04",
+      "Sample data"
+    ],
+    [
+      "3:26",
+      "Conclusion"
+    ]
+  ],
+  "labels_on_screen": [
+    "Real workflow \u00b7 screen recording, sped up",
+    "ILLUSTRATIVE WORKFLOW EXECUTION \u00b7 not a recorded run \u00b7 no real data",
+    "SAMPLE DATA \u00b7 ILLUSTRATIVE ONLY",
+    "SAMPLE DRAFT \u00b7 not a real email \u00b7 never sent"
+  ],
+  "built_with": {
+    "hyperframes": "0.10.25",
+    "gsap": "3.15.0",
+    "ffmpeg": "homebrew"
+  },
+  "source_footage": "raw-footage/n8n-workflow-original.mp4 (unmodified; privacy-cropped copies only)",
+  "revision": "2026-12-10: review fixes (tighter pauses, continuous motion, Indeed not mentioned)"
+}

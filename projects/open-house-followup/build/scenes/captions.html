@@ -1,0 +1,22 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .cap { position: absolute; left: 0; top: 902px; width: 1920px; height: 80px; text-align: center; overflow: visible; }
+    .cap-in {
+      display: inline-block; font-family: Inter, sans-serif; font-weight: 900; font-size: 52px; line-height: 80px;
+      text-transform: uppercase; letter-spacing: 0.01em; color: #FFFFFF; white-space: nowrap;
+      -webkit-text-stroke: 7px #0F1B2D; paint-order: stroke fill;
+    }
+    .cap-in .k { color: #22D3EE; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1920" data-height="1080">
+    @@GROUPS@@
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    @@JS@@
+    tl.set({}, {}, @@END@@ - 0.01);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

@@ -1,0 +1,52 @@
+[
+  {
+    "scene": "hook",
+    "start": 0.0,
+    "duration": 8.1
+  },
+  {
+    "scene": "problem",
+    "start": 8.1,
+    "duration": 15.2667
+  },
+  {
+    "scene": "meet",
+    "start": 23.366666666666667,
+    "duration": 19.8333
+  },
+  {
+    "scene": "discover",
+    "start": 43.2,
+    "duration": 32.7333
+  },
+  {
+    "scene": "qualify",
+    "start": 75.93333333333334,
+    "duration": 34.8
+  },
+  {
+    "scene": "email",
+    "start": 110.73333333333333,
+    "duration": 31.2
+  },
+  {
+    "scene": "draft",
+    "start": 141.93333333333334,
+    "duration": 23.8
+  },
+  {
+    "scene": "run",
+    "start": 165.73333333333332,
+    "duration": 18.6667
+  },
+  {
+    "scene": "sample",
+    "start": 184.4,
+    "duration": 22.1
+  },
+  {
+    "scene": "close",
+    "start": 206.5,
+    "duration": 22.0
+  }
+]

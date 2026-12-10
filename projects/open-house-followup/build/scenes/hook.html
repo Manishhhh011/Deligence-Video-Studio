@@ -1,0 +1,119 @@
+<!--
+  Hook (0 → old way): the open house just ended. Afternoon exterior on canvas (house, yard sign, the agent),
+  the sign-in tablet counts up to 22 on "twenty-two", then the names cool off on "Which buyer will you lose".
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; background: #E9EDF2; font-family: Inter, sans-serif; }
+    #h-stage { position: absolute; inset: 0; }
+    #h-cv { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #h-tab { position: absolute; left: 1196px; top: 232px; width: 500px; height: 620px; background: #1B2433; border-radius: 34px; padding: 18px; }
+    #h-scr { position: absolute; inset: 18px; background: #FFFFFF; border-radius: 18px; overflow: hidden; }
+    .h-ex { position: absolute; left: 28px; top: 22px; font-size: 20px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    .h-addr { position: absolute; left: 28px; top: 50px; font-size: 32px; font-weight: 900; color: #0F1B2D; }
+    .h-sub { position: absolute; left: 28px; top: 94px; font-size: 20px; font-weight: 700; color: #5F6B7A; }
+    #h-win { position: absolute; left: 20px; top: 136px; width: 424px; height: 300px; overflow: hidden; border-top: 2px solid #E3E8EE; }
+    .h-row { height: 50px; display: flex; align-items: center; justify-content: space-between; padding: 0 8px; border-bottom: 2px solid #EEF1F5; }
+    .h-nm { font-size: 22px; font-weight: 700; color: #0F1B2D; }
+    .h-tm { font-size: 17px; font-weight: 700; color: #5F6B7A; }
+    #h-foot { position: absolute; left: 0; right: 0; bottom: 0; height: 132px; background: #F3F5F8; border-top: 2px solid #E3E8EE; }
+    #h-cnt { position: absolute; left: 28px; top: 18px; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 56px; color: #0F1B2D; letter-spacing: -0.02em; }
+    #h-cntl { position: absolute; left: 30px; top: 90px; font-size: 18px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    #h-amber { position: absolute; left: 236px; top: 36px; height: 56px; padding: 0 18px; border-radius: 12px; background: #F5A524; color: #0F1B2D;
+               font-size: 21px; font-weight: 800; display: flex; align-items: center; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <div id="h-stage"><canvas id="h-cv" width="1920" height="1080"></canvas></div>
+    <div id="h-tab">
+      <div id="h-scr">
+        <div class="h-ex">EXAMPLE OPEN HOUSE</div>
+        <div class="h-addr">14 Alder Lane</div>
+        <div class="h-sub">Visitor sign-in · Sunday</div>
+        <div id="h-win"><div id="h-list"></div></div>
+        <div id="h-foot">
+          <div id="h-cnt">0</div>
+          <div id="h-cntl">VISITORS</div>
+          <div id="h-amber">No follow-up yet</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const seg = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a || 1e-6)));
+    const eo = gsap.parseEase("power3.out");
+
+    const NAMES = ["Dana Reyes", "Marcus Tran", "Priya Shah", "Leo Kim", "Hannah Cole", "Omar Haddad", "Grace Liu", "Ben Ortiz",
+      "Nora Walsh", "Sam Patel", "Ivy Brooks", "Theo Grant", "Maya Lopez", "Jon Fischer", "Ruth Adler", "Eli Moreno",
+      "Zoe Carter", "Raj Mehta", "Lena Novak", "Chris Bell", "Ana Silva", "Tom Reid"];
+    const list = document.getElementById("h-list");
+    // static rows, newest at the bottom (built once, not timed)
+    list.innerHTML = NAMES.map((n, i) => {
+      const m = 2 + i * 5; const hh = 1 + Math.floor(m / 60), mm = m % 60;
+      return '<div class="h-row"><span class="h-nm">' + n + '</span><span class="h-tm">' + hh + ":" + String(mm).padStart(2, "0") + ' PM</span></div>';
+    }).join("");
+    const cnt = document.getElementById("h-cnt");
+
+    const cv = document.getElementById("h-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    const LOOK = { hair: "#7A4A2B", hairStyle: "long", skin: "#C68A62", shade: "#A9714D", jacket: "#2F6B5E", jacketShade: "#1D4239", tee: "#F4EFE6" };
+    const tWorry = at("L2.lose") - 0.25, t22 = at("L1.22");
+
+    function scene() {
+      const sky = ctx.createLinearGradient(0, 0, 0, 800); sky.addColorStop(0, "#CFE0EE"); sky.addColorStop(1, "#F3E7D6");
+      ctx.fillStyle = sky; ctx.fillRect(0, 0, 1920, 820);
+      // tree line
+      ctx.fillStyle = "#8DB07A";
+      for (let i = 0; i < 16; i++) { const x = i * 130 - 20, r = 70 + ((i * 37) % 40); ctx.beginPath(); ctx.arc(x, 760 - ((i * 53) % 60), r, 0, Math.PI * 2); ctx.fill(); }
+      ctx.fillStyle = "#7AA068"; ctx.fillRect(0, 740, 1920, 80);
+      // lawn and path
+      ctx.fillStyle = "#9CC28A"; ctx.fillRect(0, 800, 1920, 280);
+      ctx.fillStyle = "#E3DCCD"; ctx.beginPath(); ctx.moveTo(545, 800); ctx.lineTo(615, 800); ctx.lineTo(700, 1080); ctx.lineTo(470, 1080); ctx.closePath(); ctx.fill();
+      // house
+      ctx.fillStyle = "#F4F1EA"; ctx.fillRect(300, 420, 560, 380);
+      ctx.fillStyle = "#DCD6CA"; ctx.fillRect(300, 780, 560, 20);
+      ctx.fillStyle = "#6B7280"; ctx.fillRect(740, 250, 50, 120);
+      ctx.fillStyle = "#4A5568"; ctx.beginPath(); ctx.moveTo(250, 436); ctx.lineTo(580, 220); ctx.lineTo(910, 436); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = "#24344F"; ctx.beginPath(); ctx.roundRect(530, 600, 100, 200, [10, 10, 0, 0]); ctx.fill();
+      ctx.fillStyle = "#F5A524"; ctx.beginPath(); ctx.arc(612, 705, 6, 0, Math.PI * 2); ctx.fill();
+      for (const wx of [345, 705]) {
+        ctx.fillStyle = "#FFFFFF"; ctx.fillRect(wx - 8, 492, 126, 116);
+        ctx.fillStyle = "#CFE0F0"; ctx.fillRect(wx, 500, 110, 100);
+        ctx.fillStyle = "#FFFFFF"; ctx.fillRect(wx + 52, 500, 6, 100); ctx.fillRect(wx, 547, 110, 6);
+      }
+      // yard sign
+      ctx.fillStyle = "#6B4F3A"; ctx.fillRect(1052, 640, 14, 230);
+      ctx.fillStyle = "#6B4F3A"; ctx.fillRect(950, 632, 220, 10);
+      ctx.fillStyle = "#FFFFFF"; ctx.beginPath(); ctx.roundRect(946, 650, 228, 122, 10); ctx.fill();
+      ctx.strokeStyle = "#0F1B2D"; ctx.lineWidth = 5; ctx.stroke();
+      ctx.fillStyle = "#0F1B2D"; ctx.font = "800 34px Sora, Inter, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.fillText("OPEN", 1060, 692); ctx.fillText("HOUSE", 1060, 732);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1920, 1080);
+      scene();
+      const expr = t < t22 ? "neutral" : t < tWorry ? "neutral" : "worried";
+      Toon.toon(330, 1120, 1.2, t, Object.assign({ pose: "phone", expr: expr, look: t < tWorry ? 0.5 : -0.2, screen: "#FFFFFF" }, LOOK));
+      const n = Math.round(22 * eo(seg(t, 0.7, t22)));
+      cnt.textContent = String(n);
+      list.style.transform = "translateY(" + -Math.max(0, n - 6) * 50 + "px)";
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#h-stage", { scale: 1.06 }, { scale: 1.0, duration: DUR, ease: "power1.out" }, 0);
+    tl.fromTo("#h-tab", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.55, ease: "expo.out" }, 0.35);
+    tl.fromTo("#h-cnt", { scale: 1 }, { scale: 1.12, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, t22);
+    // the names cool off while nobody follows up
+    tl.fromTo("#h-win", { opacity: 1 }, { opacity: 0.38, duration: 1.4, ease: "power2.inOut" }, at("L2.which"));
+    tl.fromTo("#h-amber", { opacity: 0, x: 16 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out" }, at("L2.lose"));
+    // exit before the whip
+    tl.to("#h-tab", { x: -120, opacity: 0.6, duration: 0.3, ease: "power2.in" }, DUR - 0.32);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

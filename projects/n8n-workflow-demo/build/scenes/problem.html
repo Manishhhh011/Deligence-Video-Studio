@@ -1,0 +1,86 @@
+<template>
+  <style>
+/*COMMON_CSS*/
+    .big { position: absolute; left: 0; width: 1920px; text-align: center; opacity: 0; font-weight: 900; letter-spacing: -0.02em; }
+    #pb-t1 { top: 380px; font-size: 104px; }
+    #pb-t2 { top: 520px; font-size: 64px; font-weight: 700; color: #a9b3c1; }
+    #pb-t3 { top: 380px; font-size: 104px; }
+    .co { color: #ff6d5a; }
+    #pb-card { position: absolute; left: 510px; top: 150px; width: 900px; height: 690px; opacity: 0; background: #141922;
+               border: 1px solid #2c3442; border-radius: 28px; padding: 44px 56px; }
+    #pb-card h3 { font-size: 46px; font-weight: 900; margin-bottom: 30px; }
+    #pb-card h3 span { color: #a9b3c1; font-weight: 700; font-size: 34px; margin-left: 14px; }
+    .row { display: flex; align-items: center; height: 104px; border-top: 1px solid #262d39; font-size: 42px; font-weight: 700; opacity: 0; }
+    .row i { width: 30px; height: 30px; border-radius: 50%; border: 4px solid #ff6d5a; margin-right: 28px; flex: none; }
+    .row em { margin-left: auto; font-style: normal; font-size: 28px; font-weight: 700; color: #ff6d5a; }
+    .mini { position: absolute; width: 170px; height: 120px; background: #141922; border: 1px solid #2c3442; border-radius: 14px; opacity: 0; padding: 14px; }
+    .mini i { display: block; width: 90px; height: 14px; border-radius: 7px; background: #3a4352; margin-bottom: 12px; }
+    .mini b { display: block; height: 8px; border-radius: 4px; background: #262d39; margin-bottom: 9px; }
+    #pb-few { position: absolute; left: 0; top: 130px; width: 1920px; text-align: center; font-size: 72px; font-weight: 900; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="problem" data-width="1920" data-height="1080">
+    <div id="pb-t1" class="big">Finding companies is easy.</div>
+    <div id="pb-t2" class="big">The hard part comes after.</div>
+    <div id="pb-card">
+      <h3>For every company <span>done by hand</span></h3>
+      <div id="pb-r1" class="row"><i></i>Already on our list?<em>check</em></div>
+      <div id="pb-r2" class="row"><i></i>A good fit?<em>decide</em></div>
+      <div id="pb-r3" class="row"><i></i>A real email address?<em>search</em></div>
+      <div id="pb-r4" class="row"><i></i>A first message<em>write</em></div>
+    </div>
+      <div id="pb-m0" class="mini" style="left:170px;top:300px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m1" class="mini" style="left:370px;top:300px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m2" class="mini" style="left:570px;top:300px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m3" class="mini" style="left:770px;top:300px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m4" class="mini" style="left:970px;top:300px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m5" class="mini" style="left:1170px;top:300px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m6" class="mini" style="left:1370px;top:300px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m7" class="mini" style="left:1570px;top:300px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m8" class="mini" style="left:170px;top:450px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m9" class="mini" style="left:370px;top:450px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m10" class="mini" style="left:570px;top:450px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m11" class="mini" style="left:770px;top:450px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m12" class="mini" style="left:970px;top:450px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m13" class="mini" style="left:1170px;top:450px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m14" class="mini" style="left:1370px;top:450px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m15" class="mini" style="left:1570px;top:450px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m16" class="mini" style="left:170px;top:600px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m17" class="mini" style="left:370px;top:600px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m18" class="mini" style="left:570px;top:600px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m19" class="mini" style="left:770px;top:600px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m20" class="mini" style="left:970px;top:600px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m21" class="mini" style="left:1170px;top:600px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m22" class="mini" style="left:1370px;top:600px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m23" class="mini" style="left:1570px;top:600px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m24" class="mini" style="left:170px;top:750px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m25" class="mini" style="left:370px;top:750px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m26" class="mini" style="left:570px;top:750px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m27" class="mini" style="left:770px;top:750px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m28" class="mini" style="left:970px;top:750px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m29" class="mini" style="left:1170px;top:750px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m30" class="mini" style="left:1370px;top:750px"><i></i><b></b><b></b><b></b><b></b></div>
+      <div id="pb-m31" class="mini" style="left:1570px;top:750px"><i></i><b></b><b></b><b></b><b></b></div>
+    <div id="pb-few">For a few, fine. For hundreds, <span class="co">a full-time job.</span></div>
+  </div>
+  <script>
+/*COMMON_JS*/
+    rise("#pb-t1", 0.15);
+    rise("#pb-t2", S(1));
+    tl.to("#pb-t1", { opacity: 0.35, duration: 0.4 }, S(1));
+    hide("#pb-t1", S(2) - 0.35);
+    hide("#pb-t2", S(2) - 0.35);
+    pop("#pb-card", S(2) - 0.1);
+    rise("#pb-r1", W(2, "check"), 16);
+    rise("#pb-r2", W(2, "decide"), 16);
+    rise("#pb-r3", W(2, "find"), 16);
+    rise("#pb-r4", W(2, "write"), 16);
+    // one card becomes many
+    tl.to("#pb-card", { scale: 0.19, x: -680 + 85 - 0, y: -150 + 300 - 150, opacity: 0, duration: 0.7, ease: "power2.inOut", transformOrigin: "0 0" }, S(3));
+    show("#pb-few", S(3) + 0.1, 0.4);
+    for (let k = 0; k < 32; k++) {
+      const at = (k === 0 ? S(3) + 0.45 : W(3, "hundreds") + ((k * 7) % 32) * 0.035);
+      tl.fromTo("#pb-m" + k, { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, at);
+    }
+    window.__timelines["problem"] = tl;
+  </script>
+</template>

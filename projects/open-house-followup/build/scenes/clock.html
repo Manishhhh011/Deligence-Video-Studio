@@ -1,0 +1,82 @@
+<!--
+  The clock card: the seam object. It sits top-right through the hook and the old way, races from
+  Sun 4:00 PM to Tue 10:15 AM on "Tuesday", then moves to the centre at the turn and spins back to Sun 4:00 PM.
+  Time shown is a pure function of the scene clock (render(t)).
+-->
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: Inter, sans-serif; }
+    #ck-wrap { position: absolute; left: 1548px; top: 54px; width: 316px; height: 128px; }
+    #ck { position: absolute; inset: 0; background: #FFFFFF; border-radius: 20px; border: 2px solid #D5DCE4;
+          box-shadow: 0 10px 28px rgba(15, 27, 45, 0.14); display: flex; align-items: center; gap: 18px; padding: 0 22px; }
+    #ck svg { width: 88px; height: 88px; flex: none; }
+    #ck-day { font-size: 22px; font-weight: 700; letter-spacing: 0.12em; color: #5F6B7A; }
+    #ck-time { font-size: 40px; font-weight: 900; color: #0F1B2D; letter-spacing: -0.01em; white-space: nowrap; }
+    #ck-wait { position: absolute; left: 0; top: 142px; width: 316px; height: 50px; border-radius: 12px; background: #F5A524;
+               color: #0F1B2D; font-size: 22px; font-weight: 800; display: flex; align-items: center; justify-content: center; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="clock" data-width="1920" data-height="1080">
+    <div id="ck-wrap">
+      <div id="ck">
+        <svg viewBox="0 0 88 88">
+          <circle cx="44" cy="44" r="40" fill="#F4F6F9" stroke="#0F1B2D" stroke-width="4" />
+          <g stroke="#9AA6B4" stroke-width="3" stroke-linecap="round">
+            <path d="M44 9v7M44 72v7M9 44h7M72 44h7" />
+          </g>
+          <line id="ck-h" x1="44" y1="44" x2="44" y2="24" stroke="#0F1B2D" stroke-width="6" stroke-linecap="round" />
+          <line id="ck-m" x1="44" y1="44" x2="44" y2="14" stroke="#0F1B2D" stroke-width="4" stroke-linecap="round" />
+          <circle cx="44" cy="44" r="5" fill="#22D3EE" />
+        </svg>
+        <div>
+          <div id="ck-day">SUNDAY</div>
+          <div id="ck-time">4:00 PM</div>
+        </div>
+      </div>
+      <div id="ck-wait">Visitors waiting · 42 h</div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const tl = gsap.timeline({ paused: true });
+    const E = { io: gsap.parseEase("power2.inOut"), i: gsap.parseEase("power2.in"), o: gsap.parseEase("power3.out") };
+    const seg = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a || 1e-6)));
+
+    // minutes since Sunday 00:00
+    const SUN4 = 16 * 60, MON902 = 24 * 60 + 9 * 60 + 2, MON940 = 24 * 60 + 9 * 60 + 40, TUE1015 = 48 * 60 + 10 * 60 + 15;
+    const tMon = at("L3.monday"), tBy = at("L5.by"), tTue = at("L5.tuesday");
+    const tSpin0 = at("L6.start") + 0.3, tSpin1 = at("L6.house") + 0.15;
+    function minutes(t) {
+      if (t < tMon) return SUN4;
+      if (t < tMon + 0.7) return SUN4 + (MON902 - SUN4) * E.io(seg(t, tMon, tMon + 0.7));
+      if (t < tBy) return MON902 + (MON940 - MON902) * seg(t, tMon + 0.7, tBy);
+      if (t < tSpin0) return MON940 + (TUE1015 - MON940) * E.i(seg(t, tBy, tTue));
+      return TUE1015 - (TUE1015 - SUN4) * E.io(seg(t, tSpin0, tSpin1));
+    }
+    const DAYS = ["SUNDAY", "MONDAY", "TUESDAY"];
+    const elH = document.getElementById("ck-h"), elM = document.getElementById("ck-m");
+    const elD = document.getElementById("ck-day"), elT = document.getElementById("ck-time");
+    function render(t) {
+      const m = Math.round(minutes(t));
+      const d = Math.min(2, Math.floor(m / 1440)), mm = m % 1440, h24 = Math.floor(mm / 60), mi = mm % 60;
+      const h12 = ((h24 + 11) % 12) + 1;
+      elD.textContent = DAYS[d];
+      elT.textContent = h12 + ":" + String(mi).padStart(2, "0") + (h24 < 12 ? " AM" : " PM");
+      elM.setAttribute("transform", "rotate(" + (minutes(t) % 60) * 6 + " 44 44)");
+      elH.setAttribute("transform", "rotate(" + ((minutes(t) / 60) % 12) * 30 + " 44 44)");
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    // entrance
+    tl.fromTo("#ck-wrap", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.45, ease: "expo.out" }, 0.3);
+    // amber waiting tag lands on "Tuesday"
+    tl.fromTo("#ck-wait", { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.35, ease: "expo.out" }, tTue + 0.05);
+    // the turn: to the centre, spin back, then hand over to the sign-in tablet
+    tl.to("#ck-wait", { opacity: 0, duration: 0.25, ease: "power2.in" }, at("L6.start") - 0.05);
+    tl.to("#ck-wrap", { x: -750, y: 150, scale: 1.45, duration: 0.55, ease: "power2.inOut" }, at("L6.start") - 0.1);
+    tl.to("#ck-wrap", { y: 90, scale: 0.7, opacity: 0, duration: 0.35, ease: "power2.in" }, tSpin1 + 0.25);
+    window.__timelines["clock"] = tl;
+  </script>
+</template>

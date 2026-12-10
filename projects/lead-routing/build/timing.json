@@ -1,0 +1,1306 @@
+{
+ "scenes": [
+  [
+   "hook",
+   0.0,
+   8.629999999999999,
+   1,
+   0
+  ],
+  [
+   "oldway",
+   8.309999999999999,
+   16.689999999999998,
+   2,
+   1
+  ],
+  [
+   "flow",
+   16.29,
+   48.03,
+   3,
+   0
+  ],
+  [
+   "call",
+   47.58,
+   50.95,
+   4,
+   1
+  ],
+  [
+   "outro",
+   50.5,
+   57.81,
+   5,
+   0
+  ],
+  [
+   "leadcard",
+   0.0,
+   19.52,
+   8,
+   2
+  ]
+ ],
+ "anchors": {
+  "L1.start": 0.45,
+  "L1.end": 3.755,
+  "L2.start": 4.015,
+  "L2.end": 5.698,
+  "L3.start": 5.958,
+  "L3.end": 8.363,
+  "L4.start": 8.913,
+  "L4.end": 10.052,
+  "L5.start": 10.312,
+  "L5.end": 14.299,
+  "L6.start": 14.559,
+  "L6.end": 15.988,
+  "L7.start": 16.538,
+  "L7.end": 19.183,
+  "L8.start": 19.733,
+  "L8.end": 22.401,
+  "L9.start": 22.661,
+  "L9.end": 25.826,
+  "L10.start": 26.086,
+  "L10.end": 29.969,
+  "L11.start": 30.229,
+  "L11.end": 33.532,
+  "L12.start": 33.792,
+  "L12.end": 37.268,
+  "L13.start": 37.528,
+  "L13.end": 40.137,
+  "L14.start": 40.397,
+  "L14.end": 43.949,
+  "L15.start": 44.209,
+  "L15.end": 45.896,
+  "L16.start": 46.446,
+  "L16.end": 50.247,
+  "L17.start": 50.797,
+  "L17.end": 52.713,
+  "L18.start": 52.973,
+  "L18.end": 54.555,
+  "L19.start": 54.815,
+  "L19.end": 56.56,
+  "L1.your": 0.08,
+  "L1.team": 0.54,
+  "L1.inbox": 0.8,
+  "L1.has": 1.2,
+  "L1.1": 1.5,
+  "L1.new": 1.78,
+  "L1.buyer": 2.0,
+  "L1.and": 2.34,
+  "L1.5": 2.78,
+  "L1.agents": 3.12,
+  "L2.everyone": 3.96,
+  "L2.thinks": 4.36,
+  "L2.someone": 4.68,
+  "L2.else": 5.0,
+  "L2.called": 5.18,
+  "L3.nobody": 6.0,
+  "L3.did": 6.26,
+  "L3.and": 6.9,
+  "L3.thats": 7.14,
+  "L3.how": 7.42,
+  "L3.you": 7.56,
+  "L3.lose": 7.74,
+  "L3.them": 7.96,
+  "L4.so": 8.88,
+  "L4.someone": 9.04,
+  "L4.reads": 9.42,
+  "L4.it": 9.78,
+  "L5.checks": 10.3,
+  "L5.who": 10.5,
+  "L5.covers": 10.68,
+  "L5.the": 10.96,
+  "L5.west": 11.14,
+  "L5.side": 11.3,
+  "L5.helps": 12.2,
+  "L5.firsttime": 12.4,
+  "L5.buyers": 13.06,
+  "L5.whos": 13.52,
+  "L5.free": 13.88,
+  "L6.by": 14.54,
+  "L6.lunch": 14.66,
+  "L6.shes": 15.14,
+  "L6.still": 15.26,
+  "L6.waiting": 15.48,
+  "L7.heres": 16.48,
+  "L7.the": 16.82,
+  "L7.same": 16.92,
+  "L7.lead": 17.24,
+  "L7.with": 17.5,
+  "L7.work": 18.14,
+  "L7.automated": 18.32,
+  "L8.a": 19.66,
+  "L8.new": 19.82,
+  "L8.lead": 19.96,
+  "L8.comes": 20.24,
+  "L8.in": 20.52,
+  "L8.the": 21.18,
+  "L8.workflow": 21.28,
+  "L8.catches": 21.6,
+  "L8.it": 22.12,
+  "L9.it": 22.66,
+  "L9.checks": 22.74,
+  "L9.the": 23.0,
+  "L9.crm": 23.22,
+  "L9.so": 24.28,
+  "L9.nobody": 24.48,
+  "L9.already": 24.84,
+  "L9.owns": 25.26,
+  "L10.it": 26.06,
+  "L10.reads": 26.16,
+  "L10.the": 26.4,
+  "L10.request": 26.62,
+  "L10.a": 27.0,
+  "L10.west": 27.66,
+  "L10.side": 27.86,
+  "L10.condo": 28.2,
+  "L10.firsttime": 28.72,
+  "L10.buyer": 29.46,
+  "L11.it": 30.22,
+  "L11.finds": 30.3,
+  "L11.agents": 30.6,
+  "L11.for": 30.96,
+  "L11.that": 31.16,
+  "L11.area": 31.34,
+  "L11.who": 31.66,
+  "L11.help": 31.92,
+  "L11.firsttime": 32.12,
+  "L11.buyers": 32.86,
+  "L12.checks": 33.8,
+  "L12.their": 34.08,
+  "L12.calendars": 34.24,
+  "L12.carmens": 35.14,
+  "L12.on": 35.52,
+  "L12.a": 35.6,
+  "L12.showing": 35.68,
+  "L12.diego": 36.34,
+  "L12.is": 36.5,
+  "L12.free": 36.84,
+  "L13.it": 37.52,
+  "L13.assigns": 37.62,
+  "L13.diego": 38.12,
+  "L13.and": 38.36,
+  "L13.texts": 39.0,
+  "L13.him": 39.3,
+  "L13.the": 39.5,
+  "L13.summary": 39.62,
+  "L14.no": 40.44,
+  "L14.reply": 40.56,
+  "L14.in": 40.96,
+  "L14.5": 41.28,
+  "L14.minutes": 41.58,
+  "L14.it": 42.38,
+  "L14.moves": 42.5,
+  "L14.to": 42.8,
+  "L14.the": 43.1,
+  "L14.next": 43.18,
+  "L14.agent": 43.42,
+  "L15.then": 44.18,
+  "L15.logs": 44.32,
+  "L15.it": 44.62,
+  "L15.in": 44.8,
+  "L15.the": 44.9,
+  "L15.crm": 45.0,
+  "L16.by": 46.42,
+  "L16.914": 46.54,
+  "L16.diego": 47.88,
+  "L16.is": 48.04,
+  "L16.calling": 48.4,
+  "L16.lucia": 48.68,
+  "L16.about": 49.12,
+  "L16.her": 49.34,
+  "L16.first": 49.48,
+  "L16.home": 49.78,
+  "L17.every": 50.8,
+  "L17.lead": 51.0,
+  "L17.has": 51.26,
+  "L17.an": 51.5,
+  "L17.owner": 51.66,
+  "L17.in": 51.92,
+  "L17.seconds": 52.14,
+  "L18.nobody": 53.0,
+  "L18.wonders": 53.26,
+  "L18.whos": 53.76,
+  "L18.calling": 54.08,
+  "L19.each": 54.82,
+  "L19.buyer": 55.0,
+  "L19.gets": 55.34,
+  "L19.the": 55.56,
+  "L19.right": 55.8,
+  "L19.agent": 55.98,
+  "cut_old": 8.61,
+  "cut_turn": 16.29,
+  "cut_call": 47.58,
+  "cut_outro": 50.5,
+  "END": 57.81
+ },
+ "words": [
+  {
+   "line": "L1",
+   "text": "Your",
+   "start": 0.08,
+   "end": 0.54,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "team",
+   "start": 0.54,
+   "end": 0.8,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "inbox",
+   "start": 0.8,
+   "end": 1.2,
+   "brk": true
+  },
+  {
+   "line": "L1",
+   "text": "has",
+   "start": 1.2,
+   "end": 1.5,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "1",
+   "start": 1.5,
+   "end": 1.78,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "new",
+   "start": 1.78,
+   "end": 2.0,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "buyer,",
+   "start": 2.0,
+   "end": 2.34,
+   "brk": true
+  },
+  {
+   "line": "L1",
+   "text": "and",
+   "start": 2.34,
+   "end": 2.78,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "5",
+   "start": 2.78,
+   "end": 3.12,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "agents.",
+   "start": 3.12,
+   "end": 3.5,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "Everyone",
+   "start": 3.96,
+   "end": 4.36,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "thinks",
+   "start": 4.36,
+   "end": 4.68,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "someone",
+   "start": 4.68,
+   "end": 5.0,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "else",
+   "start": 5.0,
+   "end": 5.18,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "called.",
+   "start": 5.18,
+   "end": 5.48,
+   "brk": true
+  },
+  {
+   "line": "L3",
+   "text": "Nobody",
+   "start": 6.0,
+   "end": 6.26,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "did.",
+   "start": 6.26,
+   "end": 6.64,
+   "brk": true
+  },
+  {
+   "line": "L3",
+   "text": "And",
+   "start": 6.9,
+   "end": 7.14,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "that's",
+   "start": 7.14,
+   "end": 7.42,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "how",
+   "start": 7.42,
+   "end": 7.56,
+   "brk": true
+  },
+  {
+   "line": "L3",
+   "text": "you",
+   "start": 7.56,
+   "end": 7.74,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "lose",
+   "start": 7.74,
+   "end": 7.96,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "them.",
+   "start": 7.96,
+   "end": 8.26,
+   "brk": true
+  },
+  {
+   "line": "L4",
+   "text": "So",
+   "start": 8.88,
+   "end": 9.04,
+   "brk": false
+  },
+  {
+   "line": "L4",
+   "text": "someone",
+   "start": 9.04,
+   "end": 9.42,
+   "brk": true
+  },
+  {
+   "line": "L4",
+   "text": "reads",
+   "start": 9.42,
+   "end": 9.78,
+   "brk": false
+  },
+  {
+   "line": "L4",
+   "text": "it.",
+   "start": 9.78,
+   "end": 10.06,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "Checks",
+   "start": 10.3,
+   "end": 10.5,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "who",
+   "start": 10.5,
+   "end": 10.68,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "covers",
+   "start": 10.68,
+   "end": 10.96,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "the",
+   "start": 10.96,
+   "end": 11.14,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "west",
+   "start": 11.14,
+   "end": 11.3,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "side,",
+   "start": 11.3,
+   "end": 11.72,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "who",
+   "start": 12.08,
+   "end": 12.2,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "helps",
+   "start": 12.2,
+   "end": 12.4,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "first-time",
+   "start": 12.4,
+   "end": 13.06,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "buyers,",
+   "start": 13.06,
+   "end": 13.52,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "who's",
+   "start": 13.52,
+   "end": 13.88,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "free.",
+   "start": 13.88,
+   "end": 14.16,
+   "brk": true
+  },
+  {
+   "line": "L6",
+   "text": "By",
+   "start": 14.54,
+   "end": 14.66,
+   "brk": false
+  },
+  {
+   "line": "L6",
+   "text": "lunch,",
+   "start": 14.66,
+   "end": 14.94,
+   "brk": true
+  },
+  {
+   "line": "L6",
+   "text": "she's",
+   "start": 15.14,
+   "end": 15.26,
+   "brk": false
+  },
+  {
+   "line": "L6",
+   "text": "still",
+   "start": 15.26,
+   "end": 15.48,
+   "brk": false
+  },
+  {
+   "line": "L6",
+   "text": "waiting.",
+   "start": 15.48,
+   "end": 15.8,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "Here's",
+   "start": 16.48,
+   "end": 16.82,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "the",
+   "start": 16.82,
+   "end": 16.92,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "same",
+   "start": 16.92,
+   "end": 17.24,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "lead,",
+   "start": 17.24,
+   "end": 17.5,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "with",
+   "start": 17.5,
+   "end": 18.0,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "the",
+   "start": 18.0,
+   "end": 18.14,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "work",
+   "start": 18.14,
+   "end": 18.32,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "automated.",
+   "start": 18.32,
+   "end": 18.9,
+   "brk": true
+  },
+  {
+   "line": "L8",
+   "text": "A",
+   "start": 19.66,
+   "end": 19.82,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "new",
+   "start": 19.82,
+   "end": 19.96,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "lead",
+   "start": 19.96,
+   "end": 20.24,
+   "brk": true
+  },
+  {
+   "line": "L8",
+   "text": "comes",
+   "start": 20.24,
+   "end": 20.52,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "in.",
+   "start": 20.52,
+   "end": 20.82,
+   "brk": true
+  },
+  {
+   "line": "L8",
+   "text": "The",
+   "start": 21.18,
+   "end": 21.28,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "workflow",
+   "start": 21.28,
+   "end": 21.6,
+   "brk": true
+  },
+  {
+   "line": "L8",
+   "text": "catches",
+   "start": 21.6,
+   "end": 22.12,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "it.",
+   "start": 22.12,
+   "end": 22.38,
+   "brk": true
+  },
+  {
+   "line": "L9",
+   "text": "It",
+   "start": 22.66,
+   "end": 22.74,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "checks",
+   "start": 22.74,
+   "end": 23.0,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "the",
+   "start": 23.0,
+   "end": 23.22,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "CRM,",
+   "start": 23.22,
+   "end": 23.94,
+   "brk": true
+  },
+  {
+   "line": "L9",
+   "text": "so",
+   "start": 24.28,
+   "end": 24.48,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "nobody",
+   "start": 24.48,
+   "end": 24.84,
+   "brk": true
+  },
+  {
+   "line": "L9",
+   "text": "already",
+   "start": 24.84,
+   "end": 25.26,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "owns",
+   "start": 25.26,
+   "end": 25.58,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "it.",
+   "start": 25.58,
+   "end": 25.82,
+   "brk": true
+  },
+  {
+   "line": "L10",
+   "text": "It",
+   "start": 26.06,
+   "end": 26.16,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "reads",
+   "start": 26.16,
+   "end": 26.4,
+   "brk": true
+  },
+  {
+   "line": "L10",
+   "text": "the",
+   "start": 26.4,
+   "end": 26.62,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "request.",
+   "start": 26.62,
+   "end": 27.0,
+   "brk": true
+  },
+  {
+   "line": "L10",
+   "text": "A",
+   "start": 27.0,
+   "end": 27.66,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "west",
+   "start": 27.66,
+   "end": 27.86,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "side",
+   "start": 27.86,
+   "end": 28.2,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "condo,",
+   "start": 28.2,
+   "end": 28.72,
+   "brk": true
+  },
+  {
+   "line": "L10",
+   "text": "first-time",
+   "start": 28.72,
+   "end": 29.46,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "buyer.",
+   "start": 29.46,
+   "end": 29.82,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "It",
+   "start": 30.22,
+   "end": 30.3,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "finds",
+   "start": 30.3,
+   "end": 30.6,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "agents",
+   "start": 30.6,
+   "end": 30.96,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "for",
+   "start": 30.96,
+   "end": 31.16,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "that",
+   "start": 31.16,
+   "end": 31.34,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "area",
+   "start": 31.34,
+   "end": 31.66,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "who",
+   "start": 31.66,
+   "end": 31.92,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "help",
+   "start": 31.92,
+   "end": 32.12,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "first-time",
+   "start": 32.12,
+   "end": 32.86,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "buyers.",
+   "start": 32.86,
+   "end": 33.32,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "Checks",
+   "start": 33.8,
+   "end": 34.08,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "their",
+   "start": 34.08,
+   "end": 34.24,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "calendars.",
+   "start": 34.24,
+   "end": 34.86,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "Carmen's",
+   "start": 35.14,
+   "end": 35.52,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "on",
+   "start": 35.52,
+   "end": 35.6,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "a",
+   "start": 35.6,
+   "end": 35.68,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "showing.",
+   "start": 35.68,
+   "end": 36.1,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "Diego",
+   "start": 36.34,
+   "end": 36.5,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "is",
+   "start": 36.5,
+   "end": 36.84,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "free.",
+   "start": 36.84,
+   "end": 37.1,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "It",
+   "start": 37.52,
+   "end": 37.62,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "assigns",
+   "start": 37.62,
+   "end": 38.12,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "Diego,",
+   "start": 38.12,
+   "end": 38.36,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "and",
+   "start": 38.36,
+   "end": 39.0,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "texts",
+   "start": 39.0,
+   "end": 39.3,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "him",
+   "start": 39.3,
+   "end": 39.5,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "the",
+   "start": 39.5,
+   "end": 39.62,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "summary.",
+   "start": 39.62,
+   "end": 40.02,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "No",
+   "start": 40.44,
+   "end": 40.56,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "reply",
+   "start": 40.56,
+   "end": 40.96,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "in",
+   "start": 40.96,
+   "end": 41.28,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "5",
+   "start": 41.28,
+   "end": 41.58,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "minutes?",
+   "start": 41.58,
+   "end": 41.92,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "It",
+   "start": 42.38,
+   "end": 42.5,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "moves",
+   "start": 42.5,
+   "end": 42.8,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "to",
+   "start": 42.8,
+   "end": 43.1,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "the",
+   "start": 43.1,
+   "end": 43.18,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "next",
+   "start": 43.18,
+   "end": 43.42,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "agent.",
+   "start": 43.42,
+   "end": 43.84,
+   "brk": true
+  },
+  {
+   "line": "L15",
+   "text": "Then",
+   "start": 44.18,
+   "end": 44.32,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "logs",
+   "start": 44.32,
+   "end": 44.62,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "it",
+   "start": 44.62,
+   "end": 44.8,
+   "brk": true
+  },
+  {
+   "line": "L15",
+   "text": "in",
+   "start": 44.8,
+   "end": 44.9,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "the",
+   "start": 44.9,
+   "end": 45.0,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "CRM.",
+   "start": 45.0,
+   "end": 45.84,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "By",
+   "start": 46.42,
+   "end": 46.54,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "9:14,",
+   "start": 46.54,
+   "end": 47.26,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "Diego",
+   "start": 47.88,
+   "end": 48.04,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "is",
+   "start": 48.04,
+   "end": 48.4,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "calling",
+   "start": 48.4,
+   "end": 48.68,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "Lucia",
+   "start": 48.68,
+   "end": 49.12,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "about",
+   "start": 49.12,
+   "end": 49.34,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "her",
+   "start": 49.34,
+   "end": 49.48,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "first",
+   "start": 49.48,
+   "end": 49.78,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "home.",
+   "start": 49.78,
+   "end": 50.12,
+   "brk": true
+  },
+  {
+   "line": "L17",
+   "text": "Every",
+   "start": 50.8,
+   "end": 51.0,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "lead",
+   "start": 51.0,
+   "end": 51.26,
+   "brk": true
+  },
+  {
+   "line": "L17",
+   "text": "has",
+   "start": 51.26,
+   "end": 51.5,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "an",
+   "start": 51.5,
+   "end": 51.66,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "owner",
+   "start": 51.66,
+   "end": 51.92,
+   "brk": true
+  },
+  {
+   "line": "L17",
+   "text": "in",
+   "start": 51.92,
+   "end": 52.14,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "seconds.",
+   "start": 52.14,
+   "end": 52.58,
+   "brk": true
+  },
+  {
+   "line": "L18",
+   "text": "Nobody",
+   "start": 53.0,
+   "end": 53.26,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "wonders",
+   "start": 53.26,
+   "end": 53.76,
+   "brk": true
+  },
+  {
+   "line": "L18",
+   "text": "who's",
+   "start": 53.76,
+   "end": 54.08,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "calling.",
+   "start": 54.08,
+   "end": 54.44,
+   "brk": true
+  },
+  {
+   "line": "L19",
+   "text": "Each",
+   "start": 54.82,
+   "end": 55.0,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "buyer",
+   "start": 55.0,
+   "end": 55.34,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "gets",
+   "start": 55.34,
+   "end": 55.56,
+   "brk": true
+  },
+  {
+   "line": "L19",
+   "text": "the",
+   "start": 55.56,
+   "end": 55.8,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "right",
+   "start": 55.8,
+   "end": 55.98,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "agent.",
+   "start": 55.98,
+   "end": 56.48,
+   "brk": true
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+VIDEO: "11:47 PM", after-hours buyer inquiry (16:9)
+VIDEO FILE: not in this project. It was logged as already done. Put it in this folder.
+THUMBNAIL: AfterHoursInquiry-thumbnail.png (1280x720)
+NOTE: written from the VIDEO_LOG entry. Check it against the real video.
+
+TITLE
+After-Hours Buyer Inquiry at 11:47 PM, Answered
+
+BACKUP TITLE
+A Buyer Messaged at 11:47 PM. Who Answers?
+
+DESCRIPTION
+A buyer asks about your listing at 11:47 on a Saturday night. Here's how an automated real estate workflow replies right away and books the showing while you sleep.
+
+If nobody answers until Monday, that buyer may be gone. This short explainer walks through an example workflow that catches the after-hours inquiry, finds the contact in your CRM, qualifies the buyer, matches listings, writes the reply, texts showing times, books the showing on the calendar and reminds the agent.
+
+By Sunday morning the buyer has a reply and a showing on the calendar.
+
+No inquiry waits for Monday. Every detail is in the CRM. Your agents spend their time showing homes.
+
+Deligence can automate and build workflows like this for real estate teams.
+
+Names, times and messages shown are examples.
+
+#realestate #realestateagent #leadfollowup #automation
+
+TAGS
+real estate automation, after hours inquiry, buyer inquiry reply, real estate lead response, weekend leads real estate, real estate CRM automation, AI for real estate agents, showing booking automation, real estate workflow, speed to lead, Deligence, Diligence

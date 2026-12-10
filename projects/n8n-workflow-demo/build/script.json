@@ -1,0 +1,71 @@
+{
+  "voice": "am_fenrir",
+  "speed": 0.95,
+  "lang": "en-us",
+  "lead_in": 0.6,
+  "tail": 1.5,
+  "scene_gap": 0.5,
+ "gap": 0.28,
+  "note": "caption = what is shown on screen. tts = what Kokoro is given; it differs only for pronunciation (n8n -> N 8 N, Airtable -> Air-table). Each sentence names its scene; a longer pause is added where the scene changes.",
+  "sentences": [
+    {"scene": "hook", "caption": "You're wasting hours on leads you should never contact.", "tts": "You're wasting hours on leads you should never contact."},
+    {"scene": "hook", "caption": "This 48-node n8n workflow lets AI make that call.", "tts": "This forty-eight node, N 8 N workflow lets AI make that call."},
+    {"scene": "hook", "caption": "But watch what happens when a company has no email.", "tts": "But watch what happens when a company has no email."},
+
+    {"scene": "problem", "caption": "Finding companies to contact is rarely the hard part.", "tts": "Finding companies to contact is rarely the hard part."},
+    {"scene": "problem", "caption": "The hard part is everything that comes after.", "tts": "The hard part is everything that comes after."},
+    {"scene": "problem", "caption": "For every company, someone has to check if it's already on your list, decide if it's a good fit, find a real email address, and write a first message.", "tts": "For every company, someone has to check if it's already on your list, decide if it's a good fit, find a real email address, and write a first message."},
+    {"scene": "problem", "caption": "For a few companies, that's fine. For hundreds, it becomes a full-time job.", "tts": "For a few companies, that's fine. For hundreds, it becomes a full-time job."},
+
+    {"scene": "meet", "caption": "This is the real workflow, called AI Lead Generation Engine, built in n8n.", "tts": "This is the real workflow, called AI Lead Generation Engine, built in N 8 N."},
+    {"scene": "meet", "caption": "In n8n, each box on the canvas does one job and passes its results to the next.", "tts": "In N 8 N, each box on the canvas does one job and passes its results to the next."},
+    {"scene": "meet", "caption": "This workflow links forty-eight of those boxes together.", "tts": "This workflow links forty-eight of those boxes together."},
+    {"scene": "meet", "caption": "Instead of walking through every box, we'll follow it in five stages: find companies, filter and qualify them, find an email, draft a message, and save the results.", "tts": "Instead of walking through every box, we'll follow it in five stages: find companies, filter and qualify them, find an email, draft a message, and save the results."},
+
+    {"scene": "discover", "caption": "Stage one: finding companies.", "tts": "Stage one: finding companies."},
+    {"scene": "discover", "caption": "The workflow has two starting points, a schedule and a second trigger, and both feed into one settings step.", "tts": "The workflow has two starting points, a schedule and a second trigger, and both feed into one settings step."},
+    {"scene": "discover", "caption": "From there, it searches for companies in places like LinkedIn job listings and Google Maps.", "tts": "From there, it searches for companies in places like LinkedIn job listings and Google Maps."},
+    {"scene": "discover", "caption": "The searches run through Apify, a service that runs web scrapers in the cloud.", "tts": "The searches run through Appafy, a service that runs web scrapers in the cloud."},
+    {"scene": "discover", "caption": "Job listings are a useful signal, because a company that's hiring is often a company that's growing.", "tts": "Job listings are a useful signal, because a company that's hiring is often a company that's growing."},
+    {"scene": "discover", "caption": "The Maps search takes longer, so the workflow starts it, waits, checks whether it has finished, and keeps checking until it has.", "tts": "The Maps search takes longer, so the workflow starts it, waits, checks whether it has finished, and keeps checking until it has."},
+    {"scene": "discover", "caption": "Each source returns data in its own format, so the results are reshaped into one format and merged into a single list.", "tts": "Each source returns data in its own format, so the results are reshaped into one format and merged into a single list."},
+
+    {"scene": "qualify", "caption": "Stage two: filtering and qualifying.", "tts": "Stage two: filtering and qualifying."},
+    {"scene": "qualify", "caption": "First, the combined list is cleaned up and compared with the companies already stored in Airtable.", "tts": "First, the combined list is cleaned up and compared with the companies already stored in Air-table."},
+    {"scene": "qualify", "caption": "Anything already there is dropped, and only new companies are saved.", "tts": "Anything already there is dropped, and only new companies are saved."},
+    {"scene": "qualify", "caption": "That matters, because the next step uses AI, and there's no point spending AI calls on a company you already have.", "tts": "That matters, because the next step uses AI, and there's no point spending AI calls on a company you already have."},
+    {"scene": "qualify", "caption": "Each new lead then goes, one at a time, to an AI step powered by a Groq language model.", "tts": "Each new lead then goes, one at a time, to an AI step powered by a Grok language model."},
+    {"scene": "qualify", "caption": "The AI answers in a fixed structure, so the rest of the workflow can read its answer reliably.", "tts": "The AI answers in a fixed structure, so the rest of the workflow can read its answer reliably."},
+    {"scene": "qualify", "caption": "Between leads, the workflow pauses for fifteen seconds, so it doesn't send requests too fast.", "tts": "Between leads, the workflow pauses for fifteen seconds, so it doesn't send requests too fast."},
+    {"scene": "qualify", "caption": "When every lead is done, a score is written back to Airtable, and only the qualified leads move forward.", "tts": "When every lead is done, a score is written back to Air-table, and only the qualified leads move forward."},
+
+    {"scene": "email", "caption": "Stage three: finding an email address. This is the part from the beginning.", "tts": "Stage three: finding an email address. This is the part from the beginning."},
+    {"scene": "email", "caption": "If a company has a website, the workflow loads its homepage and looks for an email address on it.", "tts": "If a company has a website, the workflow loads its homepage and looks for an email address on it."},
+    {"scene": "email", "caption": "If it finds one, that lead moves straight on.", "tts": "If it finds one, that lead moves straight on."},
+    {"scene": "email", "caption": "But what if there's no email on the site? Or no website at all?", "tts": "But what if there's no email on the site? Or no website at all?"},
+    {"scene": "email", "caption": "Those leads aren't thrown away. Both cases are collected in one place and sent to a fallback: Hunter, an email-finding service that searches by company domain.", "tts": "Those leads aren't thrown away. Both cases are collected in one place and sent to a fallback: Hunter, an email-finding service that searches by company domain."},
+    {"scene": "email", "caption": "The workflow picks a contact from Hunter's results and keeps only the leads where an email was found.", "tts": "The workflow picks a contact from Hunter's results and keeps only the leads where an email was found."},
+    {"scene": "email", "caption": "Then the website route and the Hunter route join back together, into one list of leads that have an email.", "tts": "Then the website route and the Hunter route join back together, into one list of leads that have an email."},
+
+    {"scene": "draft", "caption": "Stage four: drafting the email.", "tts": "Stage four: drafting the email."},
+    {"scene": "draft", "caption": "Each email address goes through a quality check, and only the ones that pass continue.", "tts": "Each email address goes through a quality check, and only the ones that pass continue."},
+    {"scene": "draft", "caption": "Then, one lead at a time, a second AI step writes an email draft, again with a Groq model, a fixed structure, and a short pause between leads.", "tts": "Then, one lead at a time, a second AI step writes an email draft, again with a Grok model, a fixed structure, and a short pause between leads."},
+    {"scene": "draft", "caption": "Stage five: the finished drafts are saved back to Airtable.", "tts": "Stage five: the finished drafts are saved back to Air-table."},
+    {"scene": "draft", "caption": "One important detail: this workflow doesn't send anything. It ends with a saved draft, which leaves the decision to send with a person.", "tts": "One important detail: this workflow doesn't send anything. It ends with a saved draft, which leaves the decision to send with a person."},
+
+    {"scene": "run", "caption": "Here's how it all fits together, as an illustration.", "tts": "Here's how it all fits together, as an illustration."},
+    {"scene": "run", "caption": "Companies are discovered and collected, duplicates are filtered out, and AI qualifies what's left.", "tts": "Companies are discovered and collected, duplicates are filtered out, and AI qualifies what's left."},
+    {"scene": "run", "caption": "An email is found, on the website or through Hunter, a draft is written, and everything lands in Airtable.", "tts": "An email is found, on the website or through Hunter, a draft is written, and everything lands in Air-table."},
+    {"scene": "run", "caption": "This is an illustrative sequence, not a recording of a real run, so there are no real numbers here.", "tts": "This is an illustrative sequence, not a recording of a real run, so there are no real numbers here."},
+
+    {"scene": "sample", "caption": "And here's what the end result could look like, using made-up sample data.", "tts": "And here's what the end result could look like, using made-up sample data."},
+    {"scene": "sample", "caption": "Each row is a company, with its website, location, AI score, email address and status.", "tts": "Each row is a company, with its website, location, AI score, email address and status."},
+    {"scene": "sample", "caption": "In this example, no email was found for the third company, so it has no draft and is marked for review.", "tts": "In this example, no email was found for the third company, so it has no draft and is marked for review."},
+    {"scene": "sample", "caption": "And this is a sample of the kind of draft the AI step prepares. It's not a real email, and it was never sent.", "tts": "And this is a sample of the kind of draft the AI step prepares. It's not a real email, and it was never sent."},
+
+    {"scene": "close", "caption": "So that's the idea.", "tts": "So that's the idea."},
+    {"scene": "close", "caption": "Find companies, check them against what you already have, let AI decide which ones are worth contacting, find an email even when the obvious route fails, and prepare a first draft.", "tts": "Find companies, check them against what you already have, let AI decide which ones are worth contacting, find an email even when the obvious route fails, and prepare a first draft."},
+    {"scene": "close", "caption": "Hours of manual research, brought together in one automated workflow.", "tts": "Hours of manual research, brought together in one automated workflow."},
+    {"scene": "close", "caption": "And a person still decides what actually gets sent.", "tts": "And a person still decides what actually gets sent."}
+  ]
+}

@@ -1,0 +1,73 @@
+<!--
+  Outcome ending: outside a condo building in daylight, Diego meets Lucia. Three short facts land in the same spot
+  (top third), each replacing the last. No logo card, no call to action.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #u-all { position: absolute; inset: 0; opacity: 0; }
+    #u-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .u-f { position: absolute; left: 48px; top: 300px; width: 840px; text-align: center; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 72px;
+           line-height: 96px; color: #0F1B2D; letter-spacing: -0.02em; opacity: 0; }
+    .u-f .k { background: #22D3EE; padding: 0 16px; border-radius: 14px; }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1080" data-height="1920">
+    <div id="u-all">
+      <canvas id="u-cv" width="1080" height="1920"></canvas>
+      <div class="u-f" id="u-f1">An owner<br /><span class="k">in seconds</span>.</div>
+      <div class="u-f" id="u-f2">No guessing<br /><span class="k">who calls</span>.</div>
+      <div class="u-f" id="u-f3"><span class="k">The right agent</span><br />for each buyer.</div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@PERSON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("u-cv"), ctx = cv.getContext("2d");
+    Person.setCtx(ctx);
+    function street() {
+      const sky = ctx.createLinearGradient(0, 0, 0, 1500); sky.addColorStop(0, "#CFE4F5"); sky.addColorStop(1, "#F4EBDD");
+      ctx.fillStyle = sky; ctx.fillRect(0, 0, 1080, 1520);
+      // condo building
+      ctx.fillStyle = "#E8DCCB"; ctx.fillRect(200, 560, 680, 960);
+      ctx.fillStyle = "#D8C9B4"; ctx.fillRect(200, 560, 680, 26);
+      for (let r = 0; r < 7; r++) for (let k = 0; k < 4; k++) {
+        const x = 240 + k * 160, y = 620 + r * 118;
+        ctx.fillStyle = "#A9C2D8"; ctx.fillRect(x, y, 120, 80);
+        ctx.fillStyle = "#FFFFFF"; ctx.fillRect(x + 58, y, 4, 80);
+        ctx.fillStyle = "#B9AA94"; ctx.fillRect(x - 8, y + 84, 136, 8);
+      }
+      ctx.fillStyle = "#24344F"; ctx.fillRect(470, 1380, 140, 140);
+      ctx.fillStyle = "#F5A524"; ctx.fillRect(470, 1360, 140, 16);
+      // trees
+      for (const [x, r] of [[110, 120], [970, 130]]) {
+        ctx.fillStyle = "#6B4F3A"; ctx.fillRect(x - 10, 1330, 20, 190);
+        ctx.fillStyle = "#7FA66C"; ctx.beginPath(); ctx.arc(x, 1260, r, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = "#8DB07A"; ctx.beginPath(); ctx.arc(x - 30, 1220, r * 0.6, 0, Math.PI * 2); ctx.fill();
+      }
+      // sidewalk
+      ctx.fillStyle = "#D9D4CA"; ctx.fillRect(0, 1520, 1080, 400);
+      ctx.fillStyle = "#C9C3B7"; for (let i = 0; i < 6; i++) ctx.fillRect(i * 200 - 20, 1520, 6, 400);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      street();
+      Person.draw(290, 1905, 1.02, t, Object.assign({}, CAST.diego, { pose: "hold", expr: "smile", look: { x: 0.8, y: 0 }, screen: "#DDE8F3" }));
+      Person.draw(740, 1905, 1.0, t, Object.assign({}, CAST.lucia, { pose: t >= at("L19.right") ? "wave" : "idle", expr: "happy", look: { x: -0.8, y: 0 } }));
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#u-all", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out" }, 0);
+    const F = [["#u-f1", at("L17.every")], ["#u-f2", at("L18.nobody")], ["#u-f3", at("L19.each")]];
+    F.forEach(([id, t], i) => {
+      tl.fromTo(id, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, t);
+      if (i < F.length - 1) tl.to(id, { opacity: 0, y: -18, duration: 0.3, ease: "power2.in" }, F[i + 1][1] - 0.32);
+    });
+    window.__timelines["outro"] = tl;
+  </script>
+</template>

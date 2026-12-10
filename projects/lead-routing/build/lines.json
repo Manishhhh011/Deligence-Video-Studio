@@ -1,0 +1,154 @@
+[
+ {
+  "id": "L1",
+  "beat": "hook",
+  "say": "Your team inbox has one new buyer, and five agents.",
+  "cap": "Your team inbox | has 1 new buyer, | and 5 agents.",
+  "start": 0.45,
+  "end": 3.755
+ },
+ {
+  "id": "L2",
+  "beat": "hook",
+  "say": "Everyone thinks someone else called.",
+  "cap": "Everyone thinks | someone else called.",
+  "start": 4.015,
+  "end": 5.698
+ },
+ {
+  "id": "L3",
+  "beat": "hook",
+  "say": "Nobody did. And that's how you lose them.",
+  "cap": "Nobody did. | And that's how | you lose them.",
+  "start": 5.958,
+  "end": 8.363
+ },
+ {
+  "id": "L4",
+  "beat": "old",
+  "say": "So someone reads it.",
+  "cap": "So someone | reads it.",
+  "start": 8.913,
+  "end": 10.052
+ },
+ {
+  "id": "L5",
+  "beat": "old",
+  "say": "Checks who covers the west side, who helps first-time buyers, who's free.",
+  "cap": "Checks who covers | the west side, | who helps | first-time buyers, | who's free.",
+  "start": 10.312,
+  "end": 14.299
+ },
+ {
+  "id": "L6",
+  "beat": "old",
+  "say": "By lunch, she's still waiting.",
+  "cap": "By lunch, | she's still waiting.",
+  "start": 14.559,
+  "end": 15.988
+ },
+ {
+  "id": "L7",
+  "beat": "turn",
+  "say": "Here's the same lead, with the work automated.",
+  "cap": "Here's the same lead, | with the work | automated.",
+  "start": 16.538,
+  "end": 19.183
+ },
+ {
+  "id": "L8",
+  "beat": "flow",
+  "say": "A new lead comes in. The workflow catches it.",
+  "cap": "A new lead | comes in. | The workflow | catches it.",
+  "start": 19.733,
+  "end": 22.401
+ },
+ {
+  "id": "L9",
+  "beat": "flow",
+  "say": "It checks the C R M, so nobody already owns it.",
+  "cap": "It checks the CRM, | so nobody | already owns it.",
+  "start": 22.661,
+  "end": 25.826
+ },
+ {
+  "id": "L10",
+  "beat": "flow",
+  "say": "It reads the request. A west side condo, first-time buyer.",
+  "cap": "It reads | the request. | A west side condo, | first-time buyer.",
+  "start": 26.086,
+  "end": 29.969
+ },
+ {
+  "id": "L11",
+  "beat": "flow",
+  "say": "It finds agents for that area who help first-time buyers.",
+  "cap": "It finds agents | for that area | who help | first-time buyers.",
+  "start": 30.229,
+  "end": 33.532
+ },
+ {
+  "id": "L12",
+  "beat": "flow",
+  "say": "Checks their calendars. Carmen's on a showing. Diego is free.",
+  "cap": "Checks their calendars. | Carmen's on a showing. | Diego is free.",
+  "start": 33.792,
+  "end": 37.268
+ },
+ {
+  "id": "L13",
+  "beat": "flow",
+  "say": "It assigns Diego, and texts him the summary.",
+  "cap": "It assigns Diego, | and texts him | the summary.",
+  "start": 37.528,
+  "end": 40.137
+ },
+ {
+  "id": "L14",
+  "beat": "flow",
+  "say": "No reply in five minutes? It moves to the next agent.",
+  "cap": "No reply | in 5 minutes? | It moves | to the next agent.",
+  "start": 40.397,
+  "end": 43.949
+ },
+ {
+  "id": "L15",
+  "beat": "flow",
+  "say": "Then logs it in the C R M.",
+  "cap": "Then logs it | in the CRM.",
+  "start": 44.209,
+  "end": 45.896
+ },
+ {
+  "id": "L16",
+  "beat": "payoff",
+  "say": "By nine fourteen, Diego is calling Lucia about her first home.",
+  "cap": "By 9:14, | Diego is calling Lucia | about her first home.",
+  "start": 46.446,
+  "end": 50.247
+ },
+ {
+  "id": "L17",
+  "beat": "outro",
+  "say": "Every lead has an owner in seconds.",
+  "cap": "Every lead | has an owner | in seconds.",
+  "start": 50.797,
+  "end": 52.713
+ },
+ {
+  "id": "L18",
+  "beat": "outro",
+  "say": "Nobody wonders who's calling.",
+  "cap": "Nobody wonders | who's calling.",
+  "start": 52.973,
+  "end": 54.555
+ },
+ {
+  "id": "L19",
+  "beat": "outro",
+  "say": "Each buyer gets the right agent.",
+  "cap": "Each buyer gets | the right agent.",
+  "start": 54.815,
+  "end": 56.56
+ }
+]

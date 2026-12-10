@@ -1,0 +1,41 @@
+VIDEO: AI Lead Generation Engine, n8n workflow explainer (16:9, 3:48)
+VIDEO FILE: n8n-workflow-explainer.mp4
+THUMBNAIL: n8n-workflow-explainer-thumbnail.png (1280x720, real canvas from the recording)
+
+TITLE
+n8n AI Lead Generation Workflow, Stage by Stage
+
+BACKUP TITLE
+What Happens When a Lead Has No Email? (n8n)
+
+DESCRIPTION
+A 48-node n8n lead generation workflow, explained in five simple stages: find companies, filter and qualify them with AI, find an email, draft a first message, and save the results.
+
+The part most workflows skip: what happens when a company has no email on its website, or no website at all.
+
+0:00 The problem
+0:23 Meet the workflow
+0:43 Stage 1: Find companies
+1:15 Stage 2: Filter and qualify
+1:50 Stage 3: Find an email
+2:21 Stages 4 and 5: Draft and save
+2:45 Illustrative workflow execution
+3:04 Sample data
+3:26 Conclusion
+
+What's covered:
+- Two triggers feeding one settings step, then company searches in places like LinkedIn job listings and Google Maps, run through Apify
+- Waiting for a slow scraper to finish, then reshaping and merging the results into one list
+- Removing companies already stored in Airtable before spending any AI calls
+- AI qualification with a Groq language model and a fixed output structure, one lead at a time, with a pause between leads
+- The email step: check the homepage first, and send leads with no email (or no website) to Hunter as a fallback
+- An email quality check, an AI-written draft for each lead, and the drafts saved to Airtable
+
+This workflow never sends anything. It ends with a saved draft, so a person still decides what gets sent.
+
+The execution sequence is an illustration, not a recording of a real run. The table rows and the sample email are made-up sample data.
+
+#n8n #automation #leadgeneration #aiautomation
+
+TAGS
+n8n, n8n workflow, n8n lead generation, n8n tutorial, AI lead generation, lead qualification AI, n8n Airtable, n8n Apify, Hunter email finder, Groq, workflow automation, email finder fallback, n8n AI agent

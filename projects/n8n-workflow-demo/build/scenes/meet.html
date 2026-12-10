@@ -1,0 +1,85 @@
+<template>
+  <style>
+/*COMMON_CSS*/
+
+    .st { position: absolute; width: 320px; opacity: 0; }
+    .st .th { position: relative; width: 320px; height: 200px; overflow: hidden; border-radius: 18px; border: 2px solid #2c3442; background: #0b0e13; }
+    .st .th img { position: absolute; }
+    .st .ring { position: absolute; left: -4px; top: -4px; width: 328px; height: 208px; border-radius: 20px; border: 4px solid #ff6d5a; opacity: 0;
+                box-shadow: 0 0 26px rgba(255,109,90,0.5); }
+    .st .nm { margin-top: 18px; text-align: center; font-size: 34px; font-weight: 800; }
+    .st .no { position: absolute; left: 12px; top: 10px; width: 44px; height: 44px; border-radius: 12px; background: #ff6d5a; color: #0b0e13;
+              font-weight: 900; font-size: 28px; text-align: center; line-height: 44px; }
+    .st-line { position: absolute; left: 230px; top: 0; height: 4px; width: 1460px; background: #2c3442; transform-origin: 0 50%; }
+
+    #mt-title { position: absolute; left: 176px; top: 26px; width: 440px; height: 54px; border: 4px solid #ff6d5a; border-radius: 12px; opacity: 0;
+                box-shadow: 0 0 24px rgba(255,109,90,0.45); }
+    #mt-name { left: 176px; top: 96px; }
+    #mt-box { position: absolute; left: 1250px; top: 640px; width: 620px; height: 210px; opacity: 0; background: rgba(11,14,19,0.92);
+              border: 1px solid #2c3442; border-radius: 20px; }
+    .nb { position: absolute; top: 58px; width: 120px; height: 84px; border-radius: 16px; background: #1b2230; border: 2px solid #3a4352; }
+    .nb::after { content: ""; position: absolute; left: 120px; top: 40px; width: 70px; height: 3px; background: #3a4352; }
+    #mt-nb3::after { display: none; }
+    #mt-box p { position: absolute; left: 0; bottom: 14px; width: 620px; text-align: center; font-size: 28px; font-weight: 700; color: #cfd6df; }
+    #mt-48 { left: 1250px; top: 520px; font-size: 40px; }
+    #mt-head { position: absolute; left: 0; top: 160px; width: 1920px; text-align: center; font-size: 72px; font-weight: 900; opacity: 0; }
+    #mt-head span { color: #ff6d5a; }
+  </style>
+  <div id="root" data-composition-id="meet" data-width="1920" data-height="1080">
+    <video id="mt-pan" class="clip full" src="assets/clips/overview_4x.mp4" data-start="0" data-duration="12.1" data-playback-rate="1.5" muted playsinline></video>
+    <div id="mt-real" class="real">Real workflow · screen recording, sped up</div>
+    <div id="mt-title"></div>
+    <div id="mt-name" class="lbl">The real workflow<small>as named in n8n</small></div>
+    <div id="mt-box">
+      <div id="mt-nb1" class="nb" style="left: 60px"></div>
+      <div id="mt-nb2" class="nb" style="left: 250px"></div>
+      <div id="mt-nb3" class="nb" style="left: 440px"></div>
+      <div id="mt-dot" class="dot" style="left: 109px; top: 89px"></div>
+      <p>Each box does one job, then passes it on</p>
+    </div>
+    <div id="mt-48" class="lbl">48 nodes in this workflow</div>
+    <div id="mt-map" style="position: absolute; inset: 0; opacity: 0; background: #0b0e13">
+      <div id="mt-head">One workflow, <span>five stages</span></div>
+    <div id="mt-line" class="st-line" style="top:430px"></div>
+    <div id="mt-s0" class="st" style="left:70px;top:330px"><div class="th"><img src="assets/stills/S01.png" alt="" style="width:682.7px;left:-359.1px;top:-35.1px" /><div class="no">1</div></div><div id="mt-r0" class="ring"></div><div class="nm">Find companies</div></div>
+    <div id="mt-s1" class="st" style="left:435px;top:330px"><div class="th"><img src="assets/stills/S06.png" alt="" style="width:614.4px;left:-219.2px;top:-92.0px" /><div class="no">2</div></div><div id="mt-r1" class="ring"></div><div class="nm">Filter &amp; qualify</div></div>
+    <div id="mt-s2" class="st" style="left:800px;top:330px"><div class="th"><img src="assets/stills/S10.png" alt="" style="width:512.0px;left:-138.7px;top:-38.7px" /><div class="no">3</div></div><div id="mt-r2" class="ring"></div><div class="nm">Find an email</div></div>
+    <div id="mt-s3" class="st" style="left:1165px;top:330px"><div class="th"><img src="assets/stills/S14.png" alt="" style="width:614.4px;left:-160.0px;top:-79.2px" /><div class="no">4</div></div><div id="mt-r3" class="ring"></div><div class="nm">Draft a message</div></div>
+    <div id="mt-s4" class="st" style="left:1530px;top:330px"><div class="th"><img src="assets/stills/S14.png" alt="" style="width:960.0px;left:-613.5px;top:-50.0px" /><div class="no">5</div></div><div id="mt-r4" class="ring"></div><div class="nm">Save the results</div></div>
+    </div>
+  </div>
+  <script>
+/*COMMON_JS*/
+    show("#mt-real", 0.3);
+    mark("#mt-title", W(0, "called"));
+    show("#mt-name", W(0, "called") + 0.2);
+    hide("#mt-title", S(1) - 0.2);
+    hide("#mt-name", S(1) - 0.2);
+    pop("#mt-box", S(1));
+    // a dot passes from box to box (the general idea of an n8n workflow)
+    tl.set("#mt-dot", { x: 0, y: 0 }, 0);
+    tl.to("#mt-dot", { opacity: 1, duration: 0.2 }, W(1, "passes"));
+    tl.to("#mt-dot", { x: 190, duration: 0.6, ease: "power1.inOut" }, W(1, "passes") + 0.1);
+    tl.to("#mt-dot", { x: 380, duration: 0.6, ease: "power1.inOut" }, W(1, "passes") + 0.9);
+    tl.to("#mt-dot", { opacity: 0, duration: 0.2 }, W(1, "passes") + 1.6);
+    tl.set("#mt-dot", { x: 0 }, W(1, "passes") + 1.85);
+    tl.to("#mt-dot", { opacity: 1, duration: 0.2 }, W(1, "passes") + 1.9);
+    tl.to("#mt-dot", { x: 380, duration: 1.2, ease: "power1.inOut" }, W(1, "passes") + 2.0);
+    tl.to("#mt-dot", { opacity: 0, duration: 0.2 }, W(1, "passes") + 3.2);
+    hide("#mt-box", S(2) + 1.6);
+    pop("#mt-48", W(2, "fortyeight"));
+    hide("#mt-48", S(3) - 0.3);
+    hide("#mt-real", S(3) - 0.3);
+    show("#mt-map", S(3) - 0.15, 0.3);
+    rise("#mt-head", S(3) + 0.1);
+    tl.fromTo("#mt-line", { scaleX: 0 }, { scaleX: 1, duration: 3.2, ease: "power1.inOut" }, W(3, "find"));
+    const at = [W(3, "find"), W(3, "filter"), W(3, "find", 1), W(3, "draft"), W(3, "save")];
+    // all five appear dimmed with the heading, then each lights on its spoken word
+    at.forEach((t, i) => {
+      tl.fromTo("#mt-s" + i, { opacity: 0, y: 30 }, { opacity: 0.28, y: 0, duration: 0.5, ease: "power2.out" }, S(3) + 0.35 + i * 0.08);
+      tl.to("#mt-s" + i, { opacity: 1, scale: 1.06, duration: 0.3, ease: "power2.out" }, t);
+      tl.to("#mt-s" + i, { scale: 1, duration: 0.3, ease: "power2.inOut" }, t + 0.3);
+    });
+    window.__timelines["meet"] = tl;
+  </script>
+</template>

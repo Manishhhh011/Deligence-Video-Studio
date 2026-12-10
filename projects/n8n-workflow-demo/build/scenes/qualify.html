@@ -1,0 +1,74 @@
+<template>
+  <style>
+/*COMMON_CSS*/
+    #qf-card { position: absolute; left: 460px; top: 150px; width: 1000px; opacity: 0; text-align: center; background: rgba(11,14,19,0.95);
+               border: 1px solid #2c3442; border-radius: 22px; padding: 24px 30px; font-size: 46px; font-weight: 800; }
+    #qf-card span { color: #ff6d5a; }
+  </style>
+  <div id="root" data-composition-id="qualify" data-width="1920" data-height="1080">
+    <div id="qf-cam1" class="cam">
+      <img class="still" src="assets/stills/S05.png" alt="Real n8n canvas: merge, clean and duplicate check" />
+      <div id="qf-h1" class="hl" style="left: 253px; top: 414px; width: 132px; height: 132px"></div>
+      <div id="qf-h2" class="hl" style="left: 517px; top: 414px; width: 132px; height: 132px"></div>
+      <div id="qf-h3" class="hl" style="left: 781px; top: 414px; width: 132px; height: 132px"></div>
+      <div id="qf-h4" class="hl" style="left: 1044px; top: 414px; width: 132px; height: 132px"></div>
+      <div id="qf-l2" class="lbl" style="left: 420px; top: 640px">Compared with Airtable<small>companies already stored</small></div>
+      <div id="qf-l3" class="lbl" style="left: 700px; top: 640px">Already there? Dropped.</div>
+      <div id="qf-l4" class="lbl" style="left: 980px; top: 740px">New companies saved</div>
+    </div>
+    <video id="qf-zoom" class="clip full" src="assets/clips/zoom_in.mp4" data-start="0" data-duration="3.1" muted playsinline></video>
+    <div id="qf-cam2" class="cam" style="opacity: 0">
+      <img class="still" src="assets/stills/S06.png" alt="Real n8n canvas: AI qualification loop" />
+      <div id="qf-h5" class="hl" style="left: 1045px; top: 507px; width: 282px; height: 130px"></div>
+      <div id="qf-h6" class="hl" style="left: 913px; top: 808px; width: 110px; height: 110px"></div>
+      <div id="qf-h7" class="hl" style="left: 1309px; top: 808px; width: 110px; height: 110px"></div>
+      <div id="qf-h8" class="hl" style="left: 1469px; top: 779px; width: 110px; height: 110px"></div>
+      <div id="qf-h9" class="hl" style="left: 1420px; top: 96px; width: 210px; height: 104px"></div>
+      <div id="qf-h10" class="hl" style="left: 1469px; top: 252px; width: 110px; height: 110px"></div>
+      <div id="qf-l5" class="lbl" style="left: 560px; top: 680px">Groq language model</div>
+      <div id="qf-l6" class="lbl" style="left: 1150px; top: 690px">Fixed answer structure</div>
+      <div id="qf-l7" class="lbl" style="left: 1620px; top: 660px">15-second pause</div>
+      <div id="qf-l8" class="lbl" style="left: 1100px; top: 232px">Score written to Airtable</div>
+      <div id="qf-l9" class="lbl" style="left: 1260px; top: 410px">Only qualified leads continue</div>
+      <div id="qf-dot" class="dot"></div>
+      <div id="qf-dot2" class="dot"></div>
+    </div>
+    <div id="qf-card">No AI calls spent on <span>companies you already have</span></div>
+    <div id="qf-chip" class="chip"><span>Stage 2</span>Filter &amp; qualify</div>
+    <div id="qf-real" class="real">Real workflow</div>
+  </div>
+  <script>
+/*COMMON_JS*/
+    camSet("#qf-cam1", 960, 540, 1.0);
+    camSet("#qf-cam2", 1185, 700, 1.12);
+    pop("#qf-chip", S(0));
+    show("#qf-real", S(0));
+    // duplicates
+    mark("#qf-h1", W(1, "cleaned"));
+    mark("#qf-h2", W(1, "compared")); show("#qf-l2", W(1, "compared") + 0.15);
+    hide("#qf-l2", W(2, "dropped") - 0.1, 0.2);
+    mark("#qf-h3", W(2, "dropped")); show("#qf-l3", W(2, "dropped") + 0.1);
+    mark("#qf-h4", W(2, "saved")); show("#qf-l4", W(2, "saved") + 0.1);
+    // why it matters: then the real canvas continues to the AI section
+    show("#qf-card", S(3) + 0.2);
+    show("#qf-cam2", S(3) + 0.2, 0.7);
+    hide("#qf-card", S(4) - 0.3);
+    // AI step, one lead at a time
+    let t = travel("#qf-dot", [[846, 533], [1055, 571], [1316, 571], [1524, 571]], W(4, "one"), 600);
+    mark("#qf-h5", W(4, "ai"));
+    mark("#qf-h6", W(4, "groq")); show("#qf-l5", W(4, "groq") + 0.15);
+    mark("#qf-h7", W(5, "fixed")); show("#qf-l6", W(5, "fixed") + 0.15);
+    hide("#qf-l5", S(6) - 0.2); hide("#qf-l6", S(6) - 0.2);
+    // the pause, and the loop back
+    mark("#qf-h8", W(6, "pauses")); show("#qf-l7", W(6, "fifteen"));
+    travel("#qf-dot2", [[846, 533], [1055, 571], [1316, 571], [1524, 571], [1636, 571], [1636, 723], [1410, 723], [1410, 834], [1524, 834],
+      [1636, 834], [1636, 988], [733, 988], [733, 533], [846, 533]], S(6), 900);
+    ["#qf-h5", "#qf-h6", "#qf-h7", "#qf-h8", "#qf-l7"].forEach((s) => hide(s, S(7) - 0.2));
+    // results: score written back, qualified leads continue
+    cam("#qf-cam2", S(7) - 0.2, 1300, 300, 1.0, 1.1);
+    travel("#qf-dot", [[905, 513], [1000, 350], [1100, 170], [1240, 120], [1400, 240], [1524, 307], [1788, 307]], W(7, "score") - 0.4, 650);
+    mark("#qf-h9", W(7, "score")); show("#qf-l8", W(7, "written"));
+    mark("#qf-h10", W(7, "qualified")); show("#qf-l9", W(7, "qualified") + 0.2);
+    window.__timelines["qualify"] = tl;
+  </script>
+</template>

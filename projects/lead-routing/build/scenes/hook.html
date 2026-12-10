@@ -1,0 +1,79 @@
+<!--
+  Hook: the team inbox on a wall screen (the lead card overlay lands inside it), five agents at their desks below.
+  On "Everyone thinks someone else called" a bubble over each agent points at the next one; on "Nobody did" the
+  bubbles vanish and the card gets its amber tag (leadcard overlay).
+-->
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #k-stage { position: absolute; inset: 0; }
+    #k-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #k-screen { position: absolute; left: 48px; top: 300px; width: 840px; height: 640px; background: #1B2433; border-radius: 30px; }
+    .k-h { position: absolute; left: 40px; top: 44px; font-size: 32px; font-weight: 900; letter-spacing: 0.16em; color: #FFFFFF; }
+    .k-new { position: absolute; right: 40px; top: 36px; height: 52px; padding: 0 20px; border-radius: 12px; background: #22D3EE; color: #0F1B2D;
+             font-size: 28px; font-weight: 900; display: flex; align-items: center; }
+    .k-b { position: absolute; width: 132px; height: 92px; }
+    .k-b .bub { position: absolute; inset: 0; background: #FFFFFF; border-radius: 46px; border: 3px solid #C9D2DC; opacity: 0; }
+    .k-b svg { position: absolute; left: 36px; top: 16px; width: 60px; height: 60px; fill: none; stroke: #0F1B2D; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+    .k-b .tail { position: absolute; left: 56px; top: 96px; width: 20px; height: 20px; border-radius: 50%; background: #FFFFFF; border: 3px solid #C9D2DC; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="k-stage">
+      <canvas id="k-cv" width="1080" height="1920"></canvas>
+      <div id="k-screen"><div class="k-h">TEAM INBOX</div><div class="k-new">1 NEW</div></div>
+    </div>
+    <div class="k-b" style="left: 74px; top: 1262px"><div class="bub" id="k-b0"><svg viewBox="0 0 60 60"><path d="M8 30h42M36 16l14 14-14 14"/></svg><div class="tail"></div></div></div>
+    <div class="k-b" style="left: 259px; top: 1262px"><div class="bub" id="k-b1"><svg viewBox="0 0 60 60"><path d="M8 30h42M36 16l14 14-14 14"/></svg><div class="tail"></div></div></div>
+    <div class="k-b" style="left: 444px; top: 1262px"><div class="bub" id="k-b2"><svg viewBox="0 0 60 60"><path d="M8 30h42M36 16l14 14-14 14"/></svg><div class="tail"></div></div></div>
+    <div class="k-b" style="left: 629px; top: 1262px"><div class="bub" id="k-b3"><svg viewBox="0 0 60 60"><path d="M8 30h42M36 16l14 14-14 14"/></svg><div class="tail"></div></div></div>
+    <div class="k-b" style="left: 814px; top: 1262px"><div class="bub" id="k-b4"><svg viewBox="0 0 60 60"><path d="M52 30H10M24 16L10 30l14 14"/></svg><div class="tail"></div></div></div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@PERSON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("k-cv"), ctx = cv.getContext("2d");
+    Person.setCtx(ctx);
+    const TEAM = ["ava", "ben", "carmen", "dev", "diego"], XS = [140, 325, 510, 695, 880];
+    const tThink = at("L2.everyone"), tNobody = at("L3.nobody");
+    function room() {
+      ctx.fillStyle = "#E9EDF2"; ctx.fillRect(0, 0, 1080, 1920);
+      ctx.fillStyle = "#DDE3EA"; ctx.fillRect(0, 990, 1080, 600);
+      // back wall details: two framed prints
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(90, 1290, 150, 110); ctx.fillRect(840, 1290, 150, 110);
+      ctx.fillStyle = "#C9D9E6"; ctx.fillRect(102, 1302, 126, 86); ctx.fillStyle = "#E7D8C4"; ctx.fillRect(852, 1302, 126, 86);
+    }
+    function desks() {
+      ctx.fillStyle = "#B7C1CD"; ctx.fillRect(0, 1565, 1080, 16);
+      ctx.fillStyle = "#CBD3DD"; ctx.fillRect(0, 1581, 1080, 340);
+      for (const x of XS) { // laptop backs
+        ctx.fillStyle = "#8E9AB0"; ctx.beginPath(); ctx.roundRect(x - 58, 1495, 116, 72, 8); ctx.fill();
+        ctx.fillStyle = "#A9B4C6"; ctx.beginPath(); ctx.arc(x, 1531, 9, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      room();
+      TEAM.forEach((id, i) => {
+        let look = { x: 0, y: -1 };
+        if (t >= tThink && t < tNobody) look = { x: i === 4 ? -1 : 1, y: 0 };
+        if (t >= tNobody) look = { x: 0, y: 0.8 };
+        Person.draw(XS[i], 1625, 0.42, t, Object.assign({}, CAST[id], { pose: "idle", expr: t >= tThink && t < tNobody ? "smile" : "neutral", look: look }));
+      });
+      desks();
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#k-stage", { scale: 1.05 }, { scale: 1, duration: DUR, ease: "power1.out", transformOrigin: "50% 40%" }, 0);
+    tl.fromTo("#k-screen", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.1);
+    for (let i = 0; i < 5; i++) {
+      tl.fromTo("#k-b" + i, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, tThink + i * 0.12);
+      tl.to("#k-b" + i, { opacity: 0, scale: 0.6, duration: 0.22, ease: "power2.in" }, tNobody - 0.05 + i * 0.03);
+    }
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

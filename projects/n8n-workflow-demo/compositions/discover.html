@@ -1,0 +1,159 @@
+<template>
+  <style>
+    /* shared look: generated into every scene by build.py compose */
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0b0e13; font-family: Inter, sans-serif; color: #eef2f6; }
+    .cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .cam img.still { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
+    .shade { position: absolute; inset: 0; background: #0b0e13; opacity: 0; }
+    .hl { position: absolute; border: 4px solid #ff6d5a; border-radius: 20px; opacity: 0;
+          box-shadow: 0 0 0 3px rgba(255,109,90,0.18), 0 0 28px rgba(255,109,90,0.45); }
+    .hl.teal { border-color: #35d0ba; box-shadow: 0 0 0 3px rgba(53,208,186,0.18), 0 0 28px rgba(53,208,186,0.45); }
+    .lbl { position: absolute; opacity: 0; white-space: nowrap; background: rgba(11,14,19,0.94); border: 1px solid #2c3442;
+           border-left: 6px solid #ff6d5a; border-radius: 12px; padding: 10px 18px; font-weight: 700; font-size: 30px; color: #eef2f6; }
+    .lbl.teal { border-left-color: #35d0ba; }
+    .lbl small { display: block; font-weight: 400; font-size: 0.95em; color: #a9b3c1; margin-top: 2px; }
+    .chip { position: absolute; left: 56px; top: 30px; min-width: 640px; opacity: 0; background: #ff6d5a; color: #0b0e13; border-radius: 14px;
+            padding: 12px 22px; font-weight: 900; font-size: 30px; letter-spacing: 0.04em; text-transform: uppercase; }
+    .chip span { font-weight: 700; opacity: 0.75; margin-right: 12px; }
+    .dot { position: absolute; left: -11px; top: -11px; width: 22px; height: 22px; border-radius: 50%; background: #ff6d5a; opacity: 0;
+           box-shadow: 0 0 0 5px rgba(255,109,90,0.25), 0 0 22px #ff6d5a; }
+    .dot.teal { background: #35d0ba; box-shadow: 0 0 0 5px rgba(53,208,186,0.25), 0 0 22px #35d0ba; }
+    svg.routes { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    svg.routes polyline { fill: none; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
+    svg.routes .coral { stroke: #ff6d5a; }
+    svg.routes .teal { stroke: #35d0ba; }
+    .real { position: absolute; right: 56px; top: 40px; opacity: 0; font-size: 28px; font-weight: 700; color: #cfd6df;
+            background: rgba(11,14,19,0.85); border: 1px solid #2c3442; border-radius: 10px; padding: 8px 14px; }
+
+#drift { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+    #dc-sig { position: absolute; left: 560px; top: 730px; width: 800px; opacity: 0; text-align: center; background: rgba(11,14,19,0.94);
+              border: 1px solid #2c3442; border-radius: 22px; padding: 22px 30px; font-size: 44px; font-weight: 800; }
+    #dc-sig span { color: #ff6d5a; }
+  </style>
+  <div id="root" data-composition-id="discover" data-width="1920" data-height="1080">
+    <div id="drift">
+    <div id="dc-cam" class="cam">
+      <img class="still" src="assets/stills/S01.png" alt="Real n8n canvas: triggers, scraping branches and merge" />
+      <div id="dc-h1" class="hl" style="left: 270px; top: 292px; width: 110px; height: 110px"></div>
+      <div id="dc-h2" class="hl" style="left: 284px; top: 501px; width: 110px; height: 110px"></div>
+      <div id="dc-h3" class="hl" style="left: 493px; top: 397px; width: 110px; height: 110px"></div>
+      <div id="dc-l1" class="lbl" style="left: 170px; top: 660px; font-size: 22px">Two starting points<small>a schedule and a second trigger</small></div>
+      <div id="dc-l2" class="lbl" style="left: 420px; top: 250px; font-size: 22px">One settings step</div>
+      <div id="dc-h4" class="hl" style="left: 1408px; top: 109px; width: 110px; height: 110px"></div>
+      <div id="dc-h6" class="hl" style="left: 676px; top: 545px; width: 110px; height: 94px"></div>
+      <div id="dc-l4" class="lbl" style="left: 930px; top: 128px">LinkedIn job listings</div>
+      <div id="dc-l6" class="lbl" style="left: 560px; top: 700px">Google Maps businesses</div>
+      <div id="dc-l7" class="lbl" style="left: 800px; top: 500px; font-size: 15px; border-left-width: 3px; padding: 5px 9px; border-radius: 6px">Apify runs the scrapers in the cloud</div>
+      <div id="dc-h7" class="hl" style="left: 859px; top: 541px; width: 110px; height: 110px"></div>
+      <div id="dc-h8" class="hl" style="left: 1042px; top: 383px; width: 110px; height: 110px"></div>
+      <div id="dc-h9" class="hl" style="left: 1226px; top: 541px; width: 110px; height: 110px"></div>
+      <div id="dc-l9" class="lbl" style="left: 860px; top: 735px; font-size: 22px">Still running? Wait, then check again</div>
+      <div id="dc-dot" class="dot"></div>
+      <div id="dc-d1" class="dot"></div>
+      <div id="dc-d3" class="dot"></div>
+      <div id="dc-h10" class="hl" style="left: 1591px; top: 109px; width: 110px; height: 110px"></div>
+      <div id="dc-h12" class="hl" style="left: 1591px; top: 541px; width: 110px; height: 110px"></div>
+      <div id="dc-h13" class="hl" style="left: 1775px; top: 357px; width: 110px; height: 110px"></div>
+      <div id="dc-l13" class="lbl" style="left: 1500px; top: 690px">One merged list</div>
+    </div>
+    <div id="dc-sig">A company that's hiring<br /><span>is often a company that's growing</span></div>
+    <div id="dc-chip" class="chip"><span>Stage 1</span>Find companies</div>
+    <div id="dc-real" class="real">Real workflow</div>
+  </div></div>
+  <script>
+    // shared helpers: generated into every scene by build.py compose
+    const B = /*BEATS*/{"D": 32.7333, "S": [0.45, 2.38, 7.42, 11.59, 16.59, 21.8, 27.7], "E": [1.87, 7.12, 11.59, 15.79, 21.39, 27.26, 32.71], "W": [[0.45, 0.59, 1.24, 1.47], [2.38, 2.44, 2.72, 3.0, 3.22, 3.6, 4.1, 4.18, 4.54, 4.68, 4.78, 5.02, 5.54, 5.55, 5.82, 6.08, 6.28, 6.46, 6.76], [7.42, 7.49, 7.79, 7.91, 8.17, 8.39, 8.75, 8.93, 9.23, 9.59, 9.83, 10.15, 10.49, 10.73, 11.01], [11.59, 12.21, 12.49, 12.79, 13.05, 13.69, 13.71, 13.97, 14.23, 14.43, 14.71, 15.19, 15.29, 15.43], [16.59, 16.73, 17.05, 17.39, 17.49, 17.86, 18.31, 18.69, 18.86, 19.09, 19.49, 19.75, 20.07, 20.37, 20.51, 20.77, 21.22], [21.8, 21.86, 22.02, 22.35, 22.54, 23.32, 23.4, 23.52, 23.81, 24.16, 24.58, 25.0, 25.22, 25.38, 25.52, 25.6, 25.88, 26.16, 26.32, 26.68, 26.94, 27.06], [27.7, 27.81, 28.01, 28.39, 28.71, 28.87, 28.99, 29.09, 29.63, 29.71, 29.81, 30.07, 30.31, 30.74, 30.91, 31.09, 31.45, 31.63, 31.85, 32.11, 32.25, 32.39]], "T": [["stage", "one", "finding", "companies"], ["the", "workflow", "has", "two", "starting", "points", "a", "schedule", "and", "a", "second", "trigger", "and", "both", "feed", "into", "one", "settings", "step"], ["from", "there", "it", "searches", "for", "companies", "in", "places", "like", "linkedin", "job", "listings", "and", "google", "maps"], ["the", "searches", "run", "through", "apify", "a", "service", "that", "runs", "web", "scrapers", "in", "the", "cloud"], ["job", "listings", "are", "a", "useful", "signal", "because", "a", "company", "thats", "hiring", "is", "often", "a", "company", "thats", "growing"], ["the", "maps", "search", "takes", "longer", "so", "the", "workflow", "starts", "it", "waits", "checks", "whether", "it", "has", "finished", "and", "keeps", "checking", "until", "it", "has"], ["each", "source", "returns", "data", "in", "its", "own", "format", "so", "the", "results", "are", "reshaped", "into", "one", "format", "and", "merged", "into", "a", "single", "list"]]}/*END*/;
+    const tl = gsap.timeline({ paused: true });
+    // slow push-in across the whole scene so no shot ever sits completely still
+    tl.fromTo("#drift", { scale: 1 }, { scale: 1.04, duration: B.D, ease: "none", transformOrigin: "50% 50%" }, 0);
+    const S = (i) => B.S[i];
+    const E = (i) => B.E[i];
+    // start time of the n-th occurrence of a (normalised) word in sentence i
+    function W(i, w, n = 0) {
+      const t = B.T[i] || [];
+      let c = 0;
+      for (let k = 0; k < t.length; k++) if (t[k] === w) { if (c === n) return B.W[i][k]; c++; }
+      console.error("beat word not found", i, w);
+      return B.S[i];
+    }
+    function show(sel, at, d = 0.35) { tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: "power2.out" }, at); }
+    function hide(sel, at, d = 0.3) { tl.to(sel, { opacity: 0, duration: d, ease: "power2.in" }, at); }
+    function pop(sel, at) { tl.fromTo(sel, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.42, ease: "power3.out" }, at); }
+    function rise(sel, at, dy = 24) { tl.fromTo(sel, { opacity: 0, y: dy }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, at); }
+    function camXY(cx, cy, s) {
+      return { x: Math.min(0, Math.max(1920 - 1920 * s, 960 - cx * s)), y: Math.min(0, Math.max(1080 - 1080 * s, 540 - cy * s)), scale: s };
+    }
+    function camSet(sel, cx, cy, s) { tl.set(sel, Object.assign({ transformOrigin: "0 0" }, camXY(cx, cy, s)), 0); }
+    function cam(sel, at, cx, cy, s, d = 1.2) { tl.to(sel, Object.assign({ duration: d, ease: "power2.inOut" }, camXY(cx, cy, s)), at); }
+    // move a dot through points at `speed` px/s; returns the time it arrives
+    function travel(sel, pts, at, speed = 650) {
+      tl.set(sel, { x: pts[0][0], y: pts[0][1] }, at);
+      tl.to(sel, { opacity: 1, duration: 0.15 }, at);
+      let t = at;
+      for (let i = 1; i < pts.length; i++) {
+        const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]) / speed;
+        tl.to(sel, { x: pts[i][0], y: pts[i][1], duration: d, ease: "none" }, t);
+        t += d;
+      }
+      tl.to(sel, { opacity: 0, duration: 0.2 }, t);
+      return t;
+    }
+    // draw an SVG polyline from start to end over d seconds
+    function draw(sel, at, d = 0.9) {
+      const el = document.querySelector(sel);
+      const len = el.getTotalLength();
+      tl.set(sel, { attr: { "stroke-dasharray": len, "stroke-dashoffset": len }, opacity: 1 }, at);
+      tl.to(sel, { attr: { "stroke-dashoffset": 0 }, duration: d, ease: "power2.inOut" }, at);
+    }
+    // a highlight box centred on a node (w x h), appearing at `at`
+    function mark(sel, at) { tl.fromTo(sel, { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" }, at); }
+
+    camSet("#dc-cam", 960, 540, 1.0);
+    pop("#dc-chip", S(0));
+    show("#dc-real", S(0));
+    // 1. two triggers into Config
+    cam("#dc-cam", S(1) - 0.2, 440, 470, 1.45);
+    mark("#dc-h1", W(1, "schedule"));
+    mark("#dc-h2", W(1, "second"));
+    show("#dc-l1", W(1, "second") + 0.3);
+    mark("#dc-h3", W(1, "settings"));
+    show("#dc-l2", W(1, "settings") + 0.2);
+    ["#dc-h1", "#dc-h2", "#dc-h3", "#dc-l1", "#dc-l2"].forEach((s) => hide(s, S(2) + 0.5));
+    // 2. the sources (LinkedIn and Google Maps)
+    cam("#dc-cam", S(2) + 0.4, 960, 540, 1.0);
+    mark("#dc-h4", W(2, "linkedin")); show("#dc-l4", W(2, "linkedin") + 0.15);
+    mark("#dc-h6", W(2, "google")); show("#dc-l6", W(2, "google") + 0.15);
+    ["#dc-h6", "#dc-l4", "#dc-l6"].forEach((s) => hide(s, S(3) + 0.6));
+    // 3. the real request address, magnified from the recording
+    cam("#dc-cam", S(3) + 0.5, 731, 560, 2.0, 1.2);
+    mark("#dc-h6", S(3) + 1.2);
+    show("#dc-l7", W(3, "apify") + 0.2);
+    hide("#dc-h4", S(4) - 0.3); hide("#dc-h6", S(4) - 0.3); hide("#dc-l7", S(4) - 0.3);
+    // 4. why job listings
+    cam("#dc-cam", S(4) - 0.3, 1100, 420, 1.0, 1.2);
+    rise("#dc-sig", S(4) + 0.4);
+    hide("#dc-sig", S(5) - 0.3);
+    // 5. the Maps polling loop
+    cam("#dc-cam", S(5) - 0.2, 1006, 560, 1.45, 1.3);
+    mark("#dc-h6", W(5, "starts"));
+    mark("#dc-h7", W(5, "waits"));
+    mark("#dc-h8", W(5, "checks"));
+    mark("#dc-h9", W(5, "finished"));
+    show("#dc-l9", W(5, "keeps"));
+    const loop = [[914, 596], [1097, 438], [1281, 596], [1358, 596], [1358, 700], [836, 700], [836, 596], [914, 596]];
+    let t = travel("#dc-dot", [[731, 596]].concat(loop), W(5, "starts"), 520);
+    t = travel("#dc-dot", loop, t + 0.05, 700);
+    travel("#dc-dot", [[1281, 596], [1330, 570], [1463, 478], [1646, 596]], t + 0.05, 620);
+    ["#dc-h6", "#dc-h7", "#dc-h8", "#dc-h9", "#dc-l9"].forEach((s) => hide(s, S(6) + 0.5));
+    // 6. reshape and merge
+    cam("#dc-cam", S(6) + 0.4, 960, 540, 1.0);
+    mark("#dc-h10", W(6, "reshaped")); mark("#dc-h12", W(6, "reshaped") + 0.12);
+    travel("#dc-d1", [[1646, 164], [1720, 200], [1790, 386], [1830, 412]], W(6, "merged") - 0.3, 520);
+    travel("#dc-d3", [[1646, 596], [1720, 560], [1790, 438], [1830, 412]], W(6, "merged") - 0.3, 520);
+    mark("#dc-h13", W(6, "merged") + 0.2);
+    show("#dc-l13", W(6, "merged") + 0.3);
+    window.__timelines["discover"] = tl;
+  </script>
+</template>

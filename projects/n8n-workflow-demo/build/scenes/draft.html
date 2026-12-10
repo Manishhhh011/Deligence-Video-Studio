@@ -1,0 +1,57 @@
+<template>
+  <style>
+/*COMMON_CSS*/
+  </style>
+  <div id="root" data-composition-id="draft" data-width="1920" data-height="1080">
+    <div id="dr-cam" class="cam">
+      <img class="still" src="assets/stills/S14.png" alt="Real n8n canvas: AI drafting loop and Save Draft" />
+      <svg class="routes" viewBox="0 0 1920 1080">
+        <polyline id="dr-r1" class="coral" points="700,472 760,440 945,285 1057,285 1490,285" />
+      </svg>
+      <div id="dr-h1" class="hl" style="left: 60px; top: 437px; width: 110px; height: 110px"></div>
+      <div id="dr-h2" class="hl" style="left: 323px; top: 437px; width: 110px; height: 110px"></div>
+      <div id="dr-h3" class="hl" style="left: 841px; top: 427px; width: 282px; height: 130px"></div>
+      <div id="dr-h4" class="hl" style="left: 860px; top: 691px; width: 110px; height: 110px"></div>
+      <div id="dr-h5" class="hl" style="left: 1011px; top: 691px; width: 110px; height: 110px"></div>
+      <div id="dr-h6" class="hl" style="left: 1529px; top: 569px; width: 110px; height: 110px"></div>
+      <div id="dr-h7" class="hl" style="left: 945px; top: 230px; width: 110px; height: 110px"></div>
+      <div id="dr-h8" class="hl" style="left: 1492px; top: 230px; width: 110px; height: 110px"></div>
+      <div id="dr-h9" class="hl" style="left: 1650px; top: 253px; width: 62px; height: 62px"></div>
+      <div id="dr-l1" class="lbl" style="left: 40px; top: 620px">Quality check<small>only good addresses pass</small></div>
+      <div id="dr-l2" class="lbl" style="left: 1140px; top: 340px">A second AI step writes the draft</div>
+      <div id="dr-l3" class="lbl" style="left: 1180px; top: 690px">Short pause between leads</div>
+      <div id="dr-l4" class="lbl" style="left: 1400px; top: 410px">Drafts saved to Airtable</div>
+      <div id="dr-l5" class="lbl" style="left: 1240px; top: 140px">The workflow ends here.<small>Nothing is sent.</small></div>
+      <div id="dr-dot" class="dot"></div>
+    </div>
+    <video id="dr-pan" class="clip full" src="assets/clips/pan_drafts.mp4" data-start="0" data-duration="3.13" data-playback-rate="3" muted playsinline></video>
+    <div id="dr-chip" class="chip"><span>Stage 4</span>Draft a message</div>
+    <div id="dr-chip2" class="chip"><span>Stage 5</span>Save the results</div>
+    <div id="dr-real" class="real">Real workflow</div>
+  </div>
+  <script>
+/*COMMON_JS*/
+    camSet("#dr-cam", 960, 540, 1.0);
+    pop("#dr-chip", S(0));
+    show("#dr-real", S(0));
+    mark("#dr-h1", W(1, "quality")); show("#dr-l1", W(1, "quality") + 0.2);
+    mark("#dr-h2", W(1, "pass"));
+    hide("#dr-l1", S(2) - 0.2);
+    travel("#dr-dot", [[642, 492], [851, 492], [1112, 492], [1320, 492], [1430, 520], [1584, 624], [1697, 624], [1697, 776],
+      [530, 776], [530, 492], [642, 492]], W(2, "one"), 700);
+    mark("#dr-h3", W(2, "second")); show("#dr-l2", W(2, "draft"));
+    mark("#dr-h4", W(2, "groq"));
+    mark("#dr-h5", W(2, "structure"));
+    mark("#dr-h6", W(2, "pause")); show("#dr-l3", W(2, "pause"));
+    ["#dr-h1", "#dr-h2", "#dr-h3", "#dr-h4", "#dr-h5", "#dr-h6", "#dr-l2", "#dr-l3"].forEach((s) => hide(s, S(3) - 0.25));
+    // stage five: saved
+    hide("#dr-chip", S(3) - 0.2, 0.2);
+    pop("#dr-chip2", S(3));
+    draw("#dr-r1", W(3, "finished"), 1.2);
+    mark("#dr-h7", W(3, "finished") + 0.3);
+    mark("#dr-h8", W(3, "saved")); show("#dr-l4", W(3, "airtable"));
+    // nothing is sent
+    mark("#dr-h9", W(4, "anything")); show("#dr-l5", W(4, "anything") + 0.1);
+    window.__timelines["draft"] = tl;
+  </script>
+</template>

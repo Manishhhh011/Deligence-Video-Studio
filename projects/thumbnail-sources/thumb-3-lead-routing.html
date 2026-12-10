@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Sora'; src: url('assets/fonts/Sora-800.woff2') format('woff2'); font-weight: 800; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; }
+  body { background: #E9EDF2; font-family: 'Sora', sans-serif; position: relative; }
+  canvas { position: absolute; left: 0; top: 0; }
+  /* key text inside the Shorts clear band: y 288-1248, x 48-888 */
+  .ttl { position: absolute; left: 60px; top: 300px; color: #0F1B2D; font-size: 156px; line-height: 150px; letter-spacing: -0.02em; }
+  .ttl b { color: #FFFFFF; background: #0F1B2D; padding: 0 22px; border-radius: 18px; margin-left: -22px; display: inline-block; }
+  .card { position: absolute; left: 60px; top: 680px; width: 800px; height: 300px; border-radius: 28px; background: #FFFFFF; box-shadow: 0 18px 40px rgba(15,27,45,.16); }
+  .ex { position: absolute; left: 36px; top: 30px; font-size: 20px; letter-spacing: 0.16em; color: #5F6B7A; }
+  .tm { position: absolute; right: 30px; top: 22px; padding: 8px 18px; border-radius: 12px; background: #EEF1F5; font-size: 30px; color: #0F1B2D; }
+  .nm { position: absolute; left: 36px; top: 70px; font-size: 58px; color: #0F1B2D; }
+  .q { position: absolute; left: 36px; top: 160px; font-size: 27px; color: #3B4757; }
+  .tag { position: absolute; left: 36px; top: 222px; padding: 8px 18px; border-radius: 12px; background: #F5A524; color: #0F1B2D; font-size: 28px; }
+  .bub { position: absolute; top: 1310px; width: 96px; height: 76px; margin-left: -48px; border-radius: 38px; background: #FFFFFF; box-shadow: 0 6px 16px rgba(15,27,45,.12);
+         display: flex; align-items: center; justify-content: center; font-size: 44px; color: #0F1B2D; }
+</style></head>
+<body>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div class="ttl">NOBODY<br><b>CALLED?</b></div>
+<div class="card">
+  <div class="ex">EXAMPLE LEAD</div>
+  <div class="tm">9:12 AM</div>
+  <div class="nm">Lucia Morales</div>
+  <div class="q">"2-bed condo on the west side. It's my first home!"</div>
+  <div class="tag">Unassigned</div>
+</div>
+<div class="bub" style="left: 140px">→</div>
+<div class="bub" style="left: 325px">→</div>
+<div class="bub" style="left: 510px">←</div>
+<div class="bub" style="left: 695px">←</div>
+<div class="bub" style="left: 880px">←</div>
+<script src="person.js"></script>
+<script>
+document.fonts.load("800 44px Sora").then(() => {
+  const c = document.getElementById('cv').getContext('2d');
+  c.fillStyle = '#DDE3EA'; c.fillRect(0, 1060, 1080, 680);
+  const CAST = [
+    { skin: "#F1CDB0", hair: "bun", hairColor: "#C9A46A", jacket: "#6B7684", shirt: "#FFFFFF", lashes: true, seed: 5 },
+    { skin: "#EAC3A0", hair: "short", hairColor: "#6B4A2E", jacket: "#3E5C8A", shirt: "#F2F4F7", seed: 7 },
+    { skin: "#D4A27A", hair: "long", hairColor: "#15100E", jacket: "#9E2F3C", shirt: "#F7EFE9", lashes: true, seed: 4 },
+    { skin: "#7A4E33", hair: "short", hairColor: "#120D0B", jacket: "#2F5D50", shirt: "#E8EEF2", seed: 6 },
+    { skin: "#C08A62", hair: "wavy", hairColor: "#1E1714", jacket: "#1E2E4F", shirt: "#EAF1F8", stubble: true, seed: 2 },
+  ];
+  const XS = [140, 325, 510, 695, 880];
+  Person.setCtx(c);
+  for (let i = 0; i < 5; i++) Person.draw(XS[i], 1745, 0.62, 0.05, Object.assign({ pose: 'idle', expr: 'worried', look: { x: i < 2 ? 0.6 : -0.6, y: 0 } }, CAST[i]));
+  c.fillStyle = '#B7C1CD'; c.fillRect(0, 1730, 1080, 18);
+  c.fillStyle = '#CBD3DD'; c.fillRect(0, 1748, 1080, 172);
+  for (const x of XS) { c.fillStyle = '#8D99A8'; c.beginPath(); c.roundRect(x - 74, 1650, 148, 84, 8); c.fill(); }
+});
+</script>
+</body></html>

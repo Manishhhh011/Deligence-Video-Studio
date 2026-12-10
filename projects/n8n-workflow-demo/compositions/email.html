@@ -1,0 +1,164 @@
+<template>
+  <style>
+    /* shared look: generated into every scene by build.py compose */
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0b0e13; font-family: Inter, sans-serif; color: #eef2f6; }
+    .cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .cam img.still { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
+    .shade { position: absolute; inset: 0; background: #0b0e13; opacity: 0; }
+    .hl { position: absolute; border: 4px solid #ff6d5a; border-radius: 20px; opacity: 0;
+          box-shadow: 0 0 0 3px rgba(255,109,90,0.18), 0 0 28px rgba(255,109,90,0.45); }
+    .hl.teal { border-color: #35d0ba; box-shadow: 0 0 0 3px rgba(53,208,186,0.18), 0 0 28px rgba(53,208,186,0.45); }
+    .lbl { position: absolute; opacity: 0; white-space: nowrap; background: rgba(11,14,19,0.94); border: 1px solid #2c3442;
+           border-left: 6px solid #ff6d5a; border-radius: 12px; padding: 10px 18px; font-weight: 700; font-size: 30px; color: #eef2f6; }
+    .lbl.teal { border-left-color: #35d0ba; }
+    .lbl small { display: block; font-weight: 400; font-size: 0.95em; color: #a9b3c1; margin-top: 2px; }
+    .chip { position: absolute; left: 56px; top: 30px; min-width: 640px; opacity: 0; background: #ff6d5a; color: #0b0e13; border-radius: 14px;
+            padding: 12px 22px; font-weight: 900; font-size: 30px; letter-spacing: 0.04em; text-transform: uppercase; }
+    .chip span { font-weight: 700; opacity: 0.75; margin-right: 12px; }
+    .dot { position: absolute; left: -11px; top: -11px; width: 22px; height: 22px; border-radius: 50%; background: #ff6d5a; opacity: 0;
+           box-shadow: 0 0 0 5px rgba(255,109,90,0.25), 0 0 22px #ff6d5a; }
+    .dot.teal { background: #35d0ba; box-shadow: 0 0 0 5px rgba(53,208,186,0.25), 0 0 22px #35d0ba; }
+    svg.routes { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    svg.routes polyline { fill: none; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
+    svg.routes .coral { stroke: #ff6d5a; }
+    svg.routes .teal { stroke: #35d0ba; }
+    .real { position: absolute; right: 56px; top: 40px; opacity: 0; font-size: 28px; font-weight: 700; color: #cfd6df;
+            background: rgba(11,14,19,0.85); border: 1px solid #2c3442; border-radius: 10px; padding: 8px 14px; }
+
+#drift { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+  </style>
+  <div id="root" data-composition-id="email" data-width="1920" data-height="1080">
+    <div id="drift">
+    <div id="em-cam1" class="cam">
+      <img class="still" src="assets/stills/S08.png" alt="Real n8n canvas: website email route" />
+      <svg class="routes" viewBox="0 0 1920 1080">
+        <polyline id="em-r1" class="coral" points="877,473 940,440 1028,398 1140,398 1292,398 1404,398 1556,398" />
+        <polyline id="em-r2" class="coral" points="1668,378 1920,385" />
+        <polyline id="em-r3" class="teal" points="1668,416 1700,430 1790,548 1815,548" />
+        <polyline id="em-r4" class="teal" points="877,510 1300,540 1640,575 1815,585" />
+      </svg>
+      <div id="em-h1" class="hl" style="left: 766px; top: 437px; width: 110px; height: 110px"></div>
+      <div id="em-h2" class="hl" style="left: 1029px; top: 343px; width: 110px; height: 110px"></div>
+      <div id="em-h3" class="hl" style="left: 1293px; top: 343px; width: 110px; height: 110px"></div>
+      <div id="em-h4" class="hl" style="left: 1557px; top: 343px; width: 110px; height: 110px"></div>
+      <div id="em-l1" class="lbl" style="left: 900px; top: 220px">Website? Load the homepage</div>
+      <div id="em-l2" class="lbl" style="left: 1240px; top: 220px">Look for an email on it</div>
+      <div id="em-l3" class="lbl" style="left: 1500px; top: 250px">Found: moves on</div>
+      <div id="em-l4" class="lbl teal" style="left: 1330px; top: 640px">No email on the site</div>
+      <div id="em-l5" class="lbl teal" style="left: 860px; top: 600px">No website at all</div>
+    </div>
+    <div id="em-cam2" class="cam" style="opacity: 0">
+      <img class="still" src="assets/stills/S10.png" alt="Real n8n canvas: Hunter fallback route" />
+      <svg class="routes" viewBox="0 0 1920 1080">
+        <polyline id="em-r5" class="teal" points="520,416 560,430 640,548 670,548" />
+        <polyline id="em-r6" class="teal" points="0,525 330,545 670,585" />
+        <polyline id="em-r7" class="teal" points="784,567 935,567" />
+        <polyline id="em-r8" class="teal" points="1047,567 1199,567" />
+        <polyline id="em-r9" class="teal" points="1311,567 1462,567" />
+        <polyline id="em-r10" class="coral" points="520,378 1100,420 1700,472 1726,472" />
+        <polyline id="em-r11" class="teal" points="1575,567 1640,540 1700,510 1726,510" />
+      </svg>
+      <div id="em-h5" class="hl teal" style="left: 672px; top: 512px; width: 110px; height: 110px"></div>
+      <div id="em-h6" class="hl teal" style="left: 936px; top: 512px; width: 110px; height: 110px"></div>
+      <div id="em-h7" class="hl teal" style="left: 1200px; top: 512px; width: 110px; height: 110px"></div>
+      <div id="em-h8" class="hl teal" style="left: 1463px; top: 512px; width: 110px; height: 110px"></div>
+      <div id="em-h9" class="hl" style="left: 1727px; top: 437px; width: 110px; height: 110px"></div>
+      <div id="em-l6" class="lbl teal" style="left: 560px; top: 250px">Every lead without an email<small>collected in one place</small></div>
+      <div id="em-l7" class="lbl teal" style="left: 830px; top: 250px">Hunter: finds emails by company domain</div>
+      <div id="em-l8" class="lbl teal" style="left: 1200px; top: 250px">Pick a contact, keep it only if an email was found</div>
+      <div id="em-l9" class="lbl" style="left: 1180px; top: 720px">One list: every lead has an email</div>
+      <div id="em-d1" class="dot"></div>
+      <div id="em-d2" class="dot teal"></div>
+    </div>
+    <video id="em-pan" class="clip full" src="assets/clips/pan_email.mp4" data-start="0" data-duration="4.43" data-playback-rate="2" muted playsinline></video>
+    <div id="em-chip" class="chip"><span>Stage 3</span>Find an email</div>
+    <div id="em-real" class="real">Real workflow</div>
+  </div></div>
+  <script>
+    // shared helpers: generated into every scene by build.py compose
+    const B = /*BEATS*/{"D": 31.2, "S": [0.457, 4.677, 8.937, 11.097, 14.227, 22.357, 26.587], "E": [4.317, 8.717, 10.817, 13.957, 21.957, 26.227, 30.617], "W": [[0.457, 1.077, 1.607, 1.837, 2.037, 2.297, 3.097, 3.177, 3.317, 3.527, 3.637, 3.837, 3.957], [4.677, 4.757, 4.847, 5.037, 5.257, 5.337, 5.877, 5.937, 6.217, 6.577, 6.757, 7.077, 7.357, 7.537, 7.697, 7.797, 8.017, 8.357, 8.597], [8.937, 9.017, 9.177, 9.357, 9.577, 9.737, 9.937, 10.217, 10.537], [11.097, 11.177, 11.257, 11.417, 11.597, 11.717, 12.077, 12.277, 12.397, 12.957, 13.037, 13.177, 13.557, 13.717], [14.227, 14.357, 14.617, 15.047, 15.137, 15.957, 16.077, 16.457, 16.667, 16.967, 17.157, 17.257, 17.537, 17.777, 17.937, 18.097, 18.247, 18.987, 19.397, 19.457, 20.157, 20.537, 20.847, 21.097, 21.317, 21.637], [22.357, 22.427, 22.727, 23.007, 23.137, 23.427, 23.667, 23.987, 24.247, 24.447, 24.587, 24.887, 25.007, 25.257, 25.407, 25.507, 25.747, 25.947], [26.587, 26.657, 26.757, 27.057, 27.237, 27.397, 27.497, 27.697, 27.897, 28.137, 28.377, 28.797, 29.097, 29.337, 29.517, 29.677, 29.817, 30.057, 30.177, 30.297]], "T": [["stage", "three", "finding", "an", "email", "address", "this", "is", "the", "part", "from", "the", "beginning"], ["if", "a", "company", "has", "a", "website", "the", "workflow", "loads", "its", "homepage", "and", "looks", "for", "an", "email", "address", "on", "it"], ["if", "it", "finds", "one", "that", "lead", "moves", "straight", "on"], ["but", "what", "if", "theres", "no", "email", "on", "the", "site", "or", "no", "website", "at", "all"], ["those", "leads", "arent", "thrown", "away", "both", "cases", "are", "collected", "in", "one", "place", "and", "sent", "to", "a", "fallback", "hunter", "an", "emailfinding", "service", "that", "searches", "by", "company", "domain"], ["the", "workflow", "picks", "a", "contact", "from", "hunters", "results", "and", "keeps", "only", "the", "leads", "where", "an", "email", "was", "found"], ["then", "the", "website", "route", "and", "the", "hunter", "route", "join", "back", "together", "into", "one", "list", "of", "leads", "that", "have", "an", "email"]]}/*END*/;
+    const tl = gsap.timeline({ paused: true });
+    // slow push-in across the whole scene so no shot ever sits completely still
+    tl.fromTo("#drift", { scale: 1 }, { scale: 1.04, duration: B.D, ease: "none", transformOrigin: "50% 50%" }, 0);
+    const S = (i) => B.S[i];
+    const E = (i) => B.E[i];
+    // start time of the n-th occurrence of a (normalised) word in sentence i
+    function W(i, w, n = 0) {
+      const t = B.T[i] || [];
+      let c = 0;
+      for (let k = 0; k < t.length; k++) if (t[k] === w) { if (c === n) return B.W[i][k]; c++; }
+      console.error("beat word not found", i, w);
+      return B.S[i];
+    }
+    function show(sel, at, d = 0.35) { tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: "power2.out" }, at); }
+    function hide(sel, at, d = 0.3) { tl.to(sel, { opacity: 0, duration: d, ease: "power2.in" }, at); }
+    function pop(sel, at) { tl.fromTo(sel, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.42, ease: "power3.out" }, at); }
+    function rise(sel, at, dy = 24) { tl.fromTo(sel, { opacity: 0, y: dy }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, at); }
+    function camXY(cx, cy, s) {
+      return { x: Math.min(0, Math.max(1920 - 1920 * s, 960 - cx * s)), y: Math.min(0, Math.max(1080 - 1080 * s, 540 - cy * s)), scale: s };
+    }
+    function camSet(sel, cx, cy, s) { tl.set(sel, Object.assign({ transformOrigin: "0 0" }, camXY(cx, cy, s)), 0); }
+    function cam(sel, at, cx, cy, s, d = 1.2) { tl.to(sel, Object.assign({ duration: d, ease: "power2.inOut" }, camXY(cx, cy, s)), at); }
+    // move a dot through points at `speed` px/s; returns the time it arrives
+    function travel(sel, pts, at, speed = 650) {
+      tl.set(sel, { x: pts[0][0], y: pts[0][1] }, at);
+      tl.to(sel, { opacity: 1, duration: 0.15 }, at);
+      let t = at;
+      for (let i = 1; i < pts.length; i++) {
+        const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]) / speed;
+        tl.to(sel, { x: pts[i][0], y: pts[i][1], duration: d, ease: "none" }, t);
+        t += d;
+      }
+      tl.to(sel, { opacity: 0, duration: 0.2 }, t);
+      return t;
+    }
+    // draw an SVG polyline from start to end over d seconds
+    function draw(sel, at, d = 0.9) {
+      const el = document.querySelector(sel);
+      const len = el.getTotalLength();
+      tl.set(sel, { attr: { "stroke-dasharray": len, "stroke-dashoffset": len }, opacity: 1 }, at);
+      tl.to(sel, { attr: { "stroke-dashoffset": 0 }, duration: d, ease: "power2.inOut" }, at);
+    }
+    // a highlight box centred on a node (w x h), appearing at `at`
+    function mark(sel, at) { tl.fromTo(sel, { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" }, at); }
+
+    camSet("#em-cam1", 960, 540, 1.0);
+    camSet("#em-cam2", 960, 540, 1.0);
+    pop("#em-chip", S(0));
+    show("#em-real", S(0));
+    // website route
+    mark("#em-h1", W(1, "website"));
+    draw("#em-r1", W(1, "homepage") - 0.2, 1.6);
+    mark("#em-h2", W(1, "homepage")); show("#em-l1", W(1, "website"));
+    hide("#em-l1", W(1, "looks") - 0.05, 0.2);
+    mark("#em-h3", W(1, "looks")); show("#em-l2", W(1, "looks") + 0.1);
+    hide("#em-l2", S(2) + 0.3, 0.2);
+    mark("#em-h4", S(2)); draw("#em-r2", W(2, "straight") - 0.2, 0.6); show("#em-l3", W(2, "straight"));
+    hide("#em-l3", S(3) + 0.4, 0.2);
+    // the two failure cases
+    draw("#em-r3", W(3, "site") - 0.2, 0.7); show("#em-l4", W(3, "site"));
+    draw("#em-r4", W(3, "website") - 0.2, 1.0); show("#em-l5", W(3, "website"));
+    // the Hunter fallback (real canvas, next section)
+    show("#em-cam2", S(4) - 0.1, 0.6);
+    draw("#em-r5", W(4, "both") - 0.1, 0.6);
+    draw("#em-r6", W(4, "both") - 0.1, 0.9);
+    mark("#em-h5", W(4, "collected")); show("#em-l6", W(4, "collected"));
+    hide("#em-l6", W(4, "hunter") - 0.15, 0.2);
+    draw("#em-r7", W(4, "hunter") - 0.2, 0.4);
+    mark("#em-h6", W(4, "hunter")); show("#em-l7", W(4, "hunter") + 0.1);
+    hide("#em-l7", S(5) - 0.15, 0.2);
+    draw("#em-r8", W(5, "picks") - 0.2, 0.4); mark("#em-h7", W(5, "picks"));
+    show("#em-l8", W(5, "picks") + 0.1);
+    draw("#em-r9", W(5, "keeps") - 0.2, 0.4); mark("#em-h8", W(5, "keeps"));
+    hide("#em-l8", S(6) - 0.15, 0.2);
+    // both routes join
+    draw("#em-r10", W(6, "website") - 0.2, 1.3);
+    draw("#em-r11", W(6, "hunter") - 0.2, 0.6);
+    travel("#em-d1", [[520, 378], [1100, 420], [1700, 472], [1782, 492]], W(6, "join") - 1.0, 900);
+    travel("#em-d2", [[727, 567], [991, 567], [1255, 567], [1518, 567], [1640, 540], [1782, 492]], W(6, "join") - 1.0, 950);
+    mark("#em-h9", W(6, "join")); show("#em-l9", W(6, "list"));
+    window.__timelines["email"] = tl;
+  </script>
+</template>

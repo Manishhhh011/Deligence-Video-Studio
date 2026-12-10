@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Sora'; src: url('assets/fonts/Sora-800.woff2') format('woff2'); font-weight: 800; }
+  html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; }
+  body { background: #F3E7D3; font-family: 'Sora', sans-serif; position: relative; }
+  canvas { position: absolute; left: 0; top: 0; }
+  .ttl { position: absolute; left: 56px; top: 58px; color: #0F1B2D; font-weight: 800; font-size: 118px; line-height: 112px; letter-spacing: -0.02em; }
+  .ttl b { display: inline-block; background: #22D3EE; color: #0F1B2D; padding: 0 18px; border-radius: 14px; margin-left: -18px; }
+  .card { position: absolute; left: 744px; top: 150px; width: 470px; height: 500px; border-radius: 28px; background: #FFFFFF; box-shadow: 0 18px 40px rgba(15,27,45,.16); }
+  .chip { position: absolute; left: 30px; top: 28px; padding: 8px 16px; border-radius: 12px; background: #0F1B2D; color: #FFFFFF; font-size: 24px; }
+  .ex { position: absolute; left: 32px; top: 96px; font-size: 15px; letter-spacing: 0.16em; color: #5F6B7A; }
+  .row { position: absolute; left: 30px; width: 410px; height: 62px; border-bottom: 2px solid #EEF1F5; display: flex; align-items: center; gap: 16px; font-size: 25px; color: #0F1B2D; }
+  .row i { width: 34px; height: 34px; border-radius: 50%; background: #2EBD85; color: #FFFFFF; font-style: normal; font-size: 22px; display: flex; align-items: center; justify-content: center; }
+  .row span { margin-left: auto; font-size: 18px; color: #0F7A4E; }
+  .foot { position: absolute; left: 30px; top: 430px; padding: 10px 18px; border-radius: 12px; background: #0F7A4E; color: #FFFFFF; font-size: 21px; }
+</style></head>
+<body>
+<canvas id="cv" width="1280" height="720"></canvas>
+<div class="ttl">SAME<br><b>EVENING</b></div>
+<div class="card">
+  <div class="chip">SUN 6:15 PM</div>
+  <div class="ex">EXAMPLE OPEN HOUSE</div>
+  <div class="row" style="top: 128px"><i>✓</i>Dana Reyes<span>emailed</span></div>
+  <div class="row" style="top: 192px"><i>✓</i>Marcus Tran<span>emailed</span></div>
+  <div class="row" style="top: 256px"><i>✓</i>Priya Shah<span>emailed</span></div>
+  <div class="row" style="top: 320px"><i>✓</i>Leo Kim<span>emailed</span></div>
+  <div class="foot">Every visitor followed up</div>
+</div>
+<script src="toon.js"></script>
+<script>
+document.fonts.load("800 44px Sora").then(() => {
+  const c = document.getElementById('cv').getContext('2d');
+  // window + floor, the home from the payoff scene
+  c.fillStyle = '#E8D5B8'; c.fillRect(0, 610, 1280, 110);
+  Toon.setCtx(c);
+  Toon.toon(370, 880, 0.72, 0, { pose: 'cheer', p: 1, expr: 'happy', look: 0.5, hair: "#7A4A2B", hairStyle: "long", skin: "#C68A62", shade: "#A9714D", jacket: "#2F6B5E", jacketShade: "#1D4239", tee: "#F4EFE6" });
+});
+</script>
+</body></html>

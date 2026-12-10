@@ -1,0 +1,143 @@
+<template>
+  <style>
+    /* shared look: generated into every scene by build.py compose */
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0b0e13; font-family: Inter, sans-serif; color: #eef2f6; }
+    .cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .cam img.still { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
+    .shade { position: absolute; inset: 0; background: #0b0e13; opacity: 0; }
+    .hl { position: absolute; border: 4px solid #ff6d5a; border-radius: 20px; opacity: 0;
+          box-shadow: 0 0 0 3px rgba(255,109,90,0.18), 0 0 28px rgba(255,109,90,0.45); }
+    .hl.teal { border-color: #35d0ba; box-shadow: 0 0 0 3px rgba(53,208,186,0.18), 0 0 28px rgba(53,208,186,0.45); }
+    .lbl { position: absolute; opacity: 0; white-space: nowrap; background: rgba(11,14,19,0.94); border: 1px solid #2c3442;
+           border-left: 6px solid #ff6d5a; border-radius: 12px; padding: 10px 18px; font-weight: 700; font-size: 30px; color: #eef2f6; }
+    .lbl.teal { border-left-color: #35d0ba; }
+    .lbl small { display: block; font-weight: 400; font-size: 0.95em; color: #a9b3c1; margin-top: 2px; }
+    .chip { position: absolute; left: 56px; top: 30px; min-width: 640px; opacity: 0; background: #ff6d5a; color: #0b0e13; border-radius: 14px;
+            padding: 12px 22px; font-weight: 900; font-size: 30px; letter-spacing: 0.04em; text-transform: uppercase; }
+    .chip span { font-weight: 700; opacity: 0.75; margin-right: 12px; }
+    .dot { position: absolute; left: -11px; top: -11px; width: 22px; height: 22px; border-radius: 50%; background: #ff6d5a; opacity: 0;
+           box-shadow: 0 0 0 5px rgba(255,109,90,0.25), 0 0 22px #ff6d5a; }
+    .dot.teal { background: #35d0ba; box-shadow: 0 0 0 5px rgba(53,208,186,0.25), 0 0 22px #35d0ba; }
+    svg.routes { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    svg.routes polyline { fill: none; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
+    svg.routes .coral { stroke: #ff6d5a; }
+    svg.routes .teal { stroke: #35d0ba; }
+    .real { position: absolute; right: 56px; top: 40px; opacity: 0; font-size: 28px; font-weight: 700; color: #cfd6df;
+            background: rgba(11,14,19,0.85); border: 1px solid #2c3442; border-radius: 10px; padding: 8px 14px; }
+
+#drift { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+    #ru-grid { position: absolute; inset: 0; opacity: 0.5;
+      background-image: linear-gradient(#141922 2px, transparent 2px), linear-gradient(90deg, #141922 2px, transparent 2px); background-size: 64px 64px; }
+    #ru-ban { position: absolute; left: 0; top: 0; width: 1920px; height: 92px; background: #f2b544; color: #0b0e13; text-align: center;
+              font-size: 36px; font-weight: 900; line-height: 92px; letter-spacing: 0.03em; }
+    #ru-ban span { font-weight: 700; letter-spacing: 0; }
+    #ru-line { position: absolute; left: 190px; top: 488px; width: 1536px; height: 4px; background: #2c3442; transform-origin: 0 50%; }
+    .sta { position: absolute; top: 420px; width: 140px; opacity: 0; text-align: center; }
+    .cir { position: relative; width: 140px; height: 140px; border-radius: 50%; background: #141922; border: 4px solid #3a4352; }
+    .cir .fill { position: absolute; inset: -4px; border-radius: 50%; border: 6px solid #ff6d5a; background: rgba(255,109,90,0.16); opacity: 0;
+                 box-shadow: 0 0 30px rgba(255,109,90,0.5); }
+    .cir b { position: absolute; inset: 0; line-height: 132px; font-size: 52px; font-weight: 900; color: #cfd6df; }
+    .sta p { margin-top: 20px; margin-left: -40px; width: 220px; font-size: 32px; font-weight: 800; line-height: 1.15; }
+    .tok { position: absolute; left: -100px; top: 300px; width: 200px; height: 56px; border-radius: 28px; background: #ff6d5a; color: #0b0e13;
+           font-size: 30px; font-weight: 900; text-align: center; line-height: 56px; opacity: 0; }
+    .tok.ghost { background: #3a4352; color: #cfd6df; }
+    .fork { position: absolute; width: 190px; height: 54px; border-radius: 14px; border: 3px solid #35d0ba; color: #eef2f6; background: #0f1a1c;
+            text-align: center; line-height: 48px; font-size: 30px; font-weight: 800; opacity: 0; }
+    #ru-note { position: absolute; left: 0; top: 770px; width: 1920px; text-align: center; font-size: 40px; font-weight: 800; color: #f2b544; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="run" data-width="1920" data-height="1080">
+    <div id="drift">
+    <div id="ru-grid"></div>
+    <div id="ru-ban">ILLUSTRATIVE WORKFLOW EXECUTION <span>· not a recorded run · no real data</span></div>
+    <div id="ru-line"></div>
+    <div id="ru-s0" class="sta" style="left:120px"><div class="cir"><div id="ru-f0" class="fill"></div><b>1</b></div><p>Discover</p></div>
+    <div id="ru-s1" class="sta" style="left:376px"><div class="cir"><div id="ru-f1" class="fill"></div><b>2</b></div><p>Collect</p></div>
+    <div id="ru-s2" class="sta" style="left:632px"><div class="cir"><div id="ru-f2" class="fill"></div><b>3</b></div><p>Remove<br/>duplicates</p></div>
+    <div id="ru-s3" class="sta" style="left:888px"><div class="cir"><div id="ru-f3" class="fill"></div><b>4</b></div><p>AI<br/>qualifies</p></div>
+    <div id="ru-s4" class="sta" style="left:1144px"><div class="cir"><div id="ru-f4" class="fill"></div><b>5</b></div><p>Find an<br/>email</p></div>
+    <div id="ru-s5" class="sta" style="left:1400px"><div class="cir"><div id="ru-f5" class="fill"></div><b>6</b></div><p>AI writes<br/>a draft</p></div>
+    <div id="ru-s6" class="sta" style="left:1656px"><div class="cir"><div id="ru-f6" class="fill"></div><b>7</b></div><p>Save to<br/>Airtable</p></div>
+    <div id="ru-fw" class="fork" style="left: 1119px; top: 228px">Website</div>
+    <div id="ru-fh" class="fork" style="left: 1119px; top: 680px">Hunter</div>
+    <div id="ru-tok" class="tok">Sample lead</div>
+    <div id="ru-dup" class="tok ghost">Duplicate</div>
+    <div id="ru-note">How the workflow works, step by step: an illustration only</div>
+  </div></div>
+  <script>
+    // shared helpers: generated into every scene by build.py compose
+    const B = /*BEATS*/{"D": 18.6667, "S": [0.467, 2.767, 8.647, 13.937], "E": [2.767, 8.467, 13.617, 18.577], "W": [[0.467, 0.667, 0.787, 0.927, 1.067, 1.287, 1.767, 1.987, 2.087], [2.767, 3.727, 3.967, 4.367, 4.597, 5.247, 5.687, 5.867, 6.227, 6.707, 6.837, 7.007, 7.747, 8.187], [8.647, 8.717, 8.977, 9.197, 9.457, 9.717, 9.817, 10.177, 10.397, 10.637, 11.137, 11.177, 11.417, 11.677, 12.077, 12.137, 12.597, 12.937, 13.117], [13.937, 14.017, 14.177, 14.397, 14.837, 15.607, 15.717, 15.837, 16.217, 16.397, 16.477, 16.677, 17.197, 17.277, 17.377, 17.477, 17.657, 17.937, 18.257]], "T": [["heres", "how", "it", "all", "fits", "together", "as", "an", "illustration"], ["companies", "are", "discovered", "and", "collected", "duplicates", "are", "filtered", "out", "and", "ai", "qualifies", "whats", "left"], ["an", "email", "is", "found", "on", "the", "website", "or", "through", "hunter", "a", "draft", "is", "written", "and", "everything", "lands", "in", "airtable"], ["this", "is", "an", "illustrative", "sequence", "not", "a", "recording", "of", "a", "real", "run", "so", "there", "are", "no", "real", "numbers", "here"]]}/*END*/;
+    const tl = gsap.timeline({ paused: true });
+    // slow push-in across the whole scene so no shot ever sits completely still
+    tl.fromTo("#drift", { scale: 1 }, { scale: 1.04, duration: B.D, ease: "none", transformOrigin: "50% 50%" }, 0);
+    const S = (i) => B.S[i];
+    const E = (i) => B.E[i];
+    // start time of the n-th occurrence of a (normalised) word in sentence i
+    function W(i, w, n = 0) {
+      const t = B.T[i] || [];
+      let c = 0;
+      for (let k = 0; k < t.length; k++) if (t[k] === w) { if (c === n) return B.W[i][k]; c++; }
+      console.error("beat word not found", i, w);
+      return B.S[i];
+    }
+    function show(sel, at, d = 0.35) { tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: "power2.out" }, at); }
+    function hide(sel, at, d = 0.3) { tl.to(sel, { opacity: 0, duration: d, ease: "power2.in" }, at); }
+    function pop(sel, at) { tl.fromTo(sel, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.42, ease: "power3.out" }, at); }
+    function rise(sel, at, dy = 24) { tl.fromTo(sel, { opacity: 0, y: dy }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, at); }
+    function camXY(cx, cy, s) {
+      return { x: Math.min(0, Math.max(1920 - 1920 * s, 960 - cx * s)), y: Math.min(0, Math.max(1080 - 1080 * s, 540 - cy * s)), scale: s };
+    }
+    function camSet(sel, cx, cy, s) { tl.set(sel, Object.assign({ transformOrigin: "0 0" }, camXY(cx, cy, s)), 0); }
+    function cam(sel, at, cx, cy, s, d = 1.2) { tl.to(sel, Object.assign({ duration: d, ease: "power2.inOut" }, camXY(cx, cy, s)), at); }
+    // move a dot through points at `speed` px/s; returns the time it arrives
+    function travel(sel, pts, at, speed = 650) {
+      tl.set(sel, { x: pts[0][0], y: pts[0][1] }, at);
+      tl.to(sel, { opacity: 1, duration: 0.15 }, at);
+      let t = at;
+      for (let i = 1; i < pts.length; i++) {
+        const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]) / speed;
+        tl.to(sel, { x: pts[i][0], y: pts[i][1], duration: d, ease: "none" }, t);
+        t += d;
+      }
+      tl.to(sel, { opacity: 0, duration: 0.2 }, t);
+      return t;
+    }
+    // draw an SVG polyline from start to end over d seconds
+    function draw(sel, at, d = 0.9) {
+      const el = document.querySelector(sel);
+      const len = el.getTotalLength();
+      tl.set(sel, { attr: { "stroke-dasharray": len, "stroke-dashoffset": len }, opacity: 1 }, at);
+      tl.to(sel, { attr: { "stroke-dashoffset": 0 }, duration: d, ease: "power2.inOut" }, at);
+    }
+    // a highlight box centred on a node (w x h), appearing at `at`
+    function mark(sel, at) { tl.fromTo(sel, { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" }, at); }
+
+    const X = [190, 446, 702, 958, 1214, 1470, 1726];
+    tl.fromTo("#ru-line", { scaleX: 0 }, { scaleX: 1, duration: 1.6, ease: "power2.inOut" }, 0.1);
+    for (let i = 0; i < 7; i++) rise("#ru-s" + i, 0.15 + i * 0.2, 20);
+    function stop(i, at) {
+      tl.to("#ru-tok", { x: X[i], y: 20, duration: 0.45, ease: "power2.inOut" }, at - 0.35);
+      tl.fromTo("#ru-f" + i, { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" }, at);
+    }
+    tl.set("#ru-tok", { x: X[0] - 260, y: 20 }, 0);
+    tl.to("#ru-tok", { opacity: 1, duration: 0.3 }, W(1, "companies") - 0.2);
+    stop(0, W(1, "discovered"));
+    stop(1, W(1, "collected"));
+    stop(2, W(1, "duplicates"));
+    // a duplicate falls away (illustration)
+    tl.set("#ru-dup", { x: X[2], y: 20 }, W(1, "duplicates") - 0.1);
+    tl.to("#ru-dup", { opacity: 1, duration: 0.2 }, W(1, "duplicates") - 0.1);
+    tl.to("#ru-dup", { y: 300, opacity: 0, duration: 0.9, ease: "power2.in" }, W(1, "filtered"));
+    stop(3, W(1, "qualifies"));
+    // find an email: website route, or the Hunter fallback
+    stop(4, W(2, "email"));
+    pop("#ru-fw", W(2, "website"));
+    pop("#ru-fh", W(2, "hunter"));
+    stop(5, W(2, "draft"));
+    stop(6, W(2, "airtable"));
+    tl.fromTo("#ru-ban", { scale: 1 }, { scale: 1.03, duration: 0.25, yoyo: true, repeat: 1, ease: "power2.inOut" }, S(3));
+    show("#ru-note", S(3) + 0.2, 0.4);
+    window.__timelines["run"] = tl;
+  </script>
+</template>
