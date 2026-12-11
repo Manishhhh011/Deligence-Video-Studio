@@ -81,7 +81,9 @@ Render: npx hyperframes render -o renders/<Name>.mp4.
 Voice: a free local Kokoro voice (e.g. am_michael at speed 1.08–1.12; vary the voice between videos if the user wants). Generate one line per script line so you get line timings. Write numbers as words when needed ("eleven forty-seven"). Spell "Deligence" as "Diligence" in voice text so it's pronounced correctly; captions show "Deligence".
 Word timing: estimate word times inside measured line times (or use a transcript if available). Check silence gaps if a line boundary looks wrong.
 Music: a light corporate bed (around 104 BPM), dimmed or low-passed during the problem and old way, opening fully at the turn, ducked under the voice, fading at the end.
-Effects: tick on each node execution, swipe on section changes, hum under AI steps, ping on results, pop on cards, type sounds on typing, whoosh on scene changes.
+Effects: one soft click on each node execution, ping on results, pop on cards, type sounds on typing, a short whoosh only on scene changes. Keep effects short (under about 1 s) and well under the voice.
+Never use riser.mp3 or whoosh-cinematic.mp3, never put a hum, drone or any long effect under the voice, and never put a whoosh on every workflow step. These made noise under the automation part in earlier videos.
+Final mix: always make the final file with scripts/mix_short.py (voice cleanup, effects low cut, limiter and ducking under the voice, optional music from assets/music/).
 Levels: about −16 LUFS integrated, peaks at or below −1 dB. Measure with ffmpeg ebur128; say you measured, not listened.
 7. Delivery note (what to tell the user)
 One sentence on what the video is, then a short beat-by-beat list of what's on screen with timings.

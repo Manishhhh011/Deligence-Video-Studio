@@ -7,7 +7,8 @@ Usage:
 What it does (CLAUDE.md §6):
 - Voice: rumble cut (80 Hz), less "mud" at 250 Hz, presence lift at 3.5 kHz and a little air at 9 kHz so words
   carry on phone speakers, de-essing, gentle compression so every word sits at the same level.
-- Effects: ducked a few dB whenever the voice speaks, so a tick or whoosh never covers a word.
+- Effects: low rumble cut, capped by a limiter, and ducked whenever the voice speaks, so a whoosh or riser never
+  covers a word.
 - Music (optional): brought to --music-lufs, looped to length, low-passed (muffled) until --turn and opening fully after it, ducked hard
   under the voice, faded in and out. If --music is a folder, one track is picked from it by --seed (deterministic,
   so the same video always gets the same track and different videos rotate).
@@ -75,7 +76,7 @@ def main() -> int:
     ap.add_argument("--seed", default="", help="picks the track from a music folder (e.g. the project name)")
     ap.add_argument("--turn", type=float, default=0.0, help="seconds: music is muffled before this, open after")
     ap.add_argument("--music-lufs", type=float, default=-28.0, help="open music level before ducking (voice ends near -16)")
-    ap.add_argument("--sfx-db", type=float, default=-2.0, help="effects trim")
+    ap.add_argument("--sfx-db", type=float, default=-4.0, help="effects trim")
     ap.add_argument("--lufs", type=float, default=-16.0)
     ap.add_argument("--peak", type=float, default=-1.0)
     a = ap.parse_args()
@@ -95,9 +96,12 @@ def main() -> int:
     idx = 2
     if a.sfx:
         inputs += ["-i", a.sfx]
-        g.append(f"[{idx}:a]aresample=48000,aformat=channel_layouts=stereo,volume={a.sfx_db}dB,"
+        # low cut removes the long rumble of cinematic whooshes/risers; the limiter stops any effect from
+        # getting near the voice; the sidechain pushes effects further down while a word is spoken
+        g.append(f"[{idx}:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=180,highpass=f=180,"
+                 f"volume={a.sfx_db}dB,alimiter=limit=0.18:attack=2:release=80:level=disabled,"
                  f"apad=whole_dur={dur:.3f}[sfxraw]")
-        g.append(f"[sfxraw][vk{k}]sidechaincompress=threshold=0.05:ratio=3:attack=10:release=200:makeup=1[sfx]")
+        g.append(f"[sfxraw][vk{k}]sidechaincompress=threshold=0.03:ratio=6:attack=5:release=250:makeup=1[sfx]")
         mix.append("[sfx]")
         k += 1
         idx += 1
