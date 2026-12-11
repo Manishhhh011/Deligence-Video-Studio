@@ -1,0 +1,91 @@
+<!--
+  Hook: a light afternoon street after a showing. The agent stands by the car outside 27 Cedar Row; the buyer's three
+  must-haves pop up as pills, one per beat. On "never" each pill gets a small amber "Not in CRM" state and a tag lands.
+  The clock card (overlay composition "clock") sits top right.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #k-stage { position: absolute; inset: 0; }
+    #k-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #k-chip { position: absolute; left: 48px; top: 312px; height: 64px; padding: 0 22px; border-radius: 14px; background: #FFFFFF;
+              display: flex; align-items: center; gap: 12px; font-size: 26px; font-weight: 800; color: #0F1B2D; white-space: nowrap;
+              box-shadow: 0 8px 20px rgba(15, 27, 45, 0.12); opacity: 0; }
+    #k-chip small { font-size: 20px; letter-spacing: 0.14em; color: #5F6B7A; font-weight: 800; }
+    .k-say { position: absolute; left: 48px; top: 446px; font-size: 26px; font-weight: 800; letter-spacing: 0.14em; color: #3B4757; opacity: 0; }
+    .k-pill { position: absolute; left: 48px; height: 92px; padding: 0 34px; border-radius: 46px; background: #FFFFFF; border: 3px solid #C9D2DC;
+              display: flex; align-items: center; gap: 18px; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 44px; color: #0F1B2D;
+              white-space: nowrap; box-shadow: 0 10px 24px rgba(15, 27, 45, 0.12); opacity: 0; }
+    .k-pill i { width: 18px; height: 18px; border-radius: 50%; background: #22D3EE; flex: none; }
+    .k-pill.miss i { background: #F5A524; }
+    #k-tag { position: absolute; left: 48px; top: 900px; height: 70px; padding: 0 28px; border-radius: 16px; background: #F5A524; color: #0F1B2D;
+             font-size: 34px; font-weight: 900; display: flex; align-items: center; gap: 14px; opacity: 0; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="k-stage">
+      <canvas id="k-cv" width="1080" height="1920"></canvas>
+    </div>
+    <div id="k-chip"><small>EXAMPLE SHOWING</small>27 Cedar Row</div>
+    <div class="k-say" id="k-say">THE BUYER SAID</div>
+    <div class="k-pill" id="k-p1" style="top: 500px"><i></i>Fenced yard</div>
+    <div class="k-pill" id="k-p2" style="top: 620px"><i></i>Under $640k</div>
+    <div class="k-pill" id="k-p3" style="top: 740px"><i></i>Move by June</div>
+    <div id="k-tag">Not in CRM</div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("k-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    const tNever = at("L2.never");
+    function street() {
+      const sky = ctx.createLinearGradient(0, 0, 0, 1300); sky.addColorStop(0, "#D7E8F5"); sky.addColorStop(1, "#F3EADB");
+      ctx.fillStyle = sky; ctx.fillRect(0, 0, 1080, 1300);
+      // house (right, behind the pills): siding, roof, door, windows
+      ctx.fillStyle = "#EFE3CF"; ctx.fillRect(560, 700, 470, 560);
+      ctx.fillStyle = "#7B5A48"; ctx.beginPath(); ctx.moveTo(530, 712); ctx.lineTo(795, 470); ctx.lineTo(1060, 712); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = "#A9C2D8"; ctx.fillRect(610, 800, 130, 110); ctx.fillRect(860, 800, 130, 110);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(672, 800, 6, 110); ctx.fillRect(922, 800, 6, 110);
+      ctx.fillStyle = "#2F4A6B"; ctx.fillRect(745, 1010, 110, 250);
+      ctx.fillStyle = "#F5D27A"; ctx.beginPath(); ctx.arc(835, 1140, 7, 0, Math.PI * 2); ctx.fill();
+      // lawn, sidewalk, road
+      ctx.fillStyle = "#9CC08A"; ctx.fillRect(0, 1250, 1080, 70);
+      ctx.fillStyle = "#D9D4CA"; ctx.fillRect(0, 1320, 1080, 90);
+      ctx.fillStyle = "#8A919B"; ctx.fillRect(0, 1410, 1080, 510);
+      ctx.fillStyle = "#C9CDD3"; for (let i = 0; i < 6; i++) ctx.fillRect(40 + i * 200, 1650, 110, 10);
+      // car (behind the agent, right)
+      ctx.fillStyle = "#3E5C8A"; ctx.beginPath(); ctx.roundRect(560, 1500, 470, 190, 40); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(640, 1410, 300, 130, 40); ctx.fill();
+      ctx.fillStyle = "#BFD3E6"; ctx.beginPath(); ctx.roundRect(668, 1432, 112, 90, 16); ctx.fill(); ctx.beginPath(); ctx.roundRect(796, 1432, 118, 90, 16); ctx.fill();
+      ctx.fillStyle = "#1F2530"; ctx.beginPath(); ctx.arc(660, 1700, 58, 0, Math.PI * 2); ctx.fill(); ctx.beginPath(); ctx.arc(930, 1700, 58, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#8A919B"; ctx.beginPath(); ctx.arc(660, 1700, 22, 0, Math.PI * 2); ctx.fill(); ctx.beginPath(); ctx.arc(930, 1700, 22, 0, Math.PI * 2); ctx.fill();
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      street();
+      const expr = t >= tNever - 0.1 ? "worried" : "neutral";
+      Toon.toon(330, 1960, 1.12, t, Object.assign({ pose: "idle", expr: expr, look: t >= tNever ? -0.4 : 0.6 }, CAST.agent));
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#k-stage", { scale: 1.06 }, { scale: 1, duration: DUR, ease: "power1.out", transformOrigin: "50% 60%" }, 0);
+    tl.fromTo("#k-chip", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, 0.15);
+    tl.fromTo("#k-say", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, at("L1.3") - 0.1);
+    const P = [["#k-p1", at("L1.3") + 0.1], ["#k-p2", at("L1.musthaves") + 0.2], ["#k-p3", at("L1.in") + 0.1]];
+    P.forEach(([id, t]) => tl.fromTo(id, { opacity: 0, x: -30, scale: 0.9 }, { opacity: 1, x: 0, scale: 1, duration: 0.4, ease: "expo.out", transformOrigin: "0% 50%" }, t));
+    // never reaches the CRM: dots turn amber, pills fade back, tag lands
+    P.forEach(([id], i) => {
+      tl.set(id, { className: "k-pill miss" }, tNever + i * 0.08);
+      tl.to(id, { opacity: 0.55, duration: 0.3, ease: "power2.inOut" }, tNever + 0.25 + i * 0.08);
+    });
+    tl.fromTo("#k-tag", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, tNever);
+    tl.fromTo("#k-tag", { scale: 1 }, { scale: 1.08, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, at("L2.texts"));
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

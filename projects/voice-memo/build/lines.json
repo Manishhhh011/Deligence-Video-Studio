@@ -1,0 +1,154 @@
+[
+ {
+  "id": "L1",
+  "beat": "hook",
+  "say": "You hear three must-haves in one showing.",
+  "cap": "You hear | 3 must-haves | in 1 showing.",
+  "start": 0.4,
+  "end": 2.4
+ },
+ {
+  "id": "L2",
+  "beat": "hook",
+  "say": "But how many never reach your C R M before the buyer texts you tonight?",
+  "cap": "But how many | never reach | your CRM | before the buyer | texts you tonight?",
+  "start": 2.64,
+  "end": 6.359
+ },
+ {
+  "id": "L3",
+  "beat": "old",
+  "say": "You scribble in the car.",
+  "cap": "You scribble | in the car.",
+  "start": 6.859,
+  "end": 8.174
+ },
+ {
+  "id": "L4",
+  "beat": "old",
+  "say": "Three more showings.",
+  "cap": "3 more showings.",
+  "start": 8.414,
+  "end": 9.428
+ },
+ {
+  "id": "L5",
+  "beat": "old",
+  "say": "By nine forty, you're typing half-remembered notes into the C R M.",
+  "cap": "By 9:40, | you're typing | half-remembered notes | into the CRM.",
+  "start": 9.668,
+  "end": 13.835
+ },
+ {
+  "id": "L6",
+  "beat": "turn",
+  "say": "Here's the same showing, with the work automated.",
+  "cap": "Here's the same showing, | with the work | automated.",
+  "start": 14.335,
+  "end": 17.008
+ },
+ {
+  "id": "L7",
+  "beat": "flow",
+  "say": "You talk into your phone for thirty seconds.",
+  "cap": "You talk | into your phone | for 30 seconds.",
+  "start": 17.508,
+  "end": 19.652
+ },
+ {
+  "id": "L8",
+  "beat": "flow",
+  "say": "The workflow catches the memo.",
+  "cap": "The workflow | catches the memo.",
+  "start": 19.892,
+  "end": 21.515
+ },
+ {
+  "id": "L9",
+  "beat": "flow",
+  "say": "It turns your voice into text.",
+  "cap": "It turns your voice | into text.",
+  "start": 21.755,
+  "end": 23.394
+ },
+ {
+  "id": "L10",
+  "beat": "flow",
+  "say": "It finds the buyer in the C R M.",
+  "cap": "It finds the buyer | in the CRM.",
+  "start": 23.634,
+  "end": 25.587
+ },
+ {
+  "id": "L11",
+  "beat": "flow",
+  "say": "It pulls out what matters. A fenced yard, under six forty, moving by June.",
+  "cap": "It pulls out | what matters. | A fenced yard, | under 640K, | moving by June.",
+  "start": 25.827,
+  "end": 30.52
+ },
+ {
+  "id": "L12",
+  "beat": "flow",
+  "say": "It updates her record and saves the showing notes.",
+  "cap": "It updates her record | and saves | the showing notes.",
+  "start": 30.76,
+  "end": 33.574
+ },
+ {
+  "id": "L13",
+  "beat": "flow",
+  "say": "It creates the follow-ups. Send the disclosures, book a second look.",
+  "cap": "It creates | the follow-ups. | Send the disclosures, | book a second look.",
+  "start": 33.814,
+  "end": 37.818
+ },
+ {
+  "id": "L14",
+  "beat": "flow",
+  "say": "And it reminds you tomorrow at nine.",
+  "cap": "And it reminds you | tomorrow at 9.",
+  "start": 38.058,
+  "end": 39.938
+ },
+ {
+  "id": "L15",
+  "beat": "pay",
+  "say": "Before your next showing starts, her file is up to date.",
+  "cap": "Before your | next showing starts, | her file | is up to date.",
+  "start": 40.438,
+  "end": 43.472
+ },
+ {
+  "id": "L16",
+  "beat": "pay",
+  "say": "Tonight, you answer her text in a minute.",
+  "cap": "Tonight, | you answer her text | in a minute.",
+  "start": 43.712,
+  "end": 45.621
+ },
+ {
+  "id": "L17",
+  "beat": "out",
+  "say": "Every showing ends with the notes saved.",
+  "cap": "Every showing ends | with the notes saved.",
+  "start": 46.121,
+  "end": 48.147
+ },
+ {
+  "id": "L18",
+  "beat": "out",
+  "say": "No detail depends on memory.",
+  "cap": "No detail | depends on memory.",
+  "start": 48.387,
+  "end": 50.225
+ },
+ {
+  "id": "L19",
+  "beat": "out",
+  "say": "Buyers hear back about what they said.",
+  "cap": "Buyers hear back | about what they said.",
+  "start": 50.465,
+  "end": 52.228
+ }
+]

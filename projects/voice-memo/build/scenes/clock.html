@@ -1,0 +1,86 @@
+<!--
+  Seam overlay. The clock card (analog face + "Thu 2:10 PM") sits top right through the hook, races to 9:40 PM in the
+  old way, and spins back to 2:10 PM at the turn. Then the problem object - the voice memo on the agent's phone - pops
+  in, a dark flood grows out of it into the workflow canvas, and the card shrinks into the first node's spot.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: Inter, sans-serif; }
+    #c-flood { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: #1F2024; opacity: 0; }
+    #c-clock { position: absolute; left: 592px; top: 300px; width: 296px; height: 104px; background: #FFFFFF; border-radius: 20px;
+               box-shadow: 0 10px 24px rgba(15, 27, 45, 0.16); opacity: 0; }
+    #c-face { position: absolute; left: 14px; top: 12px; width: 80px; height: 80px; }
+    #c-txt { position: absolute; left: 104px; top: 0; height: 104px; display: flex; flex-direction: column; justify-content: center; }
+    #c-txt small { font-size: 18px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    #c-time { font-size: 38px; font-weight: 900; color: #0F1B2D; white-space: nowrap; }
+    #c-memo { position: absolute; left: 290px; top: 520px; width: 360px; height: 360px; background: #FFFFFF; border-radius: 40px;
+              box-shadow: 0 20px 40px rgba(15, 27, 45, 0.22); opacity: 0; }
+    #c-mic { position: absolute; left: 110px; top: 58px; width: 140px; height: 140px; border-radius: 50%; background: #0F7A4E; }
+    #c-mic svg { position: absolute; left: 30px; top: 30px; width: 80px; height: 80px; fill: none; stroke: #FFFFFF; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+    .c-ml { position: absolute; left: 0; width: 360px; text-align: center; }
+    #c-ml1 { top: 222px; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 40px; color: #0F1B2D; }
+    #c-ml2 { top: 280px; font-size: 24px; font-weight: 800; letter-spacing: 0.12em; color: #5F6B7A; }
+  </style>
+  <div id="root" data-composition-id="clock" data-width="1080" data-height="1920">
+    <div id="c-flood"></div>
+    <div id="c-clock">
+      <canvas id="c-face" width="160" height="160"></canvas>
+      <div id="c-txt"><small id="c-day">THURSDAY</small><div id="c-time">2:10 PM</div></div>
+    </div>
+    <div id="c-memo">
+      <div id="c-mic"><svg viewBox="0 0 64 64"><rect x="23" y="8" width="18" height="30" rx="9"/><path d="M14 30c0 10 8 17 18 17s18-7 18-17M32 47v9M22 56h20"/></svg></div>
+      <div class="c-ml" id="c-ml1">Voice memo</div>
+      <div class="c-ml" id="c-ml2">0:30 · 27 CEDAR ROW</div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const tl = gsap.timeline({ paused: true });
+    const E = { io: gsap.parseEase("power2.inOut"), i: gsap.parseEase("power2.in") };
+    const seg = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a || 1e-6)));
+    const M0 = 14 * 60 + 10, M1 = 21 * 60 + 40;
+    const tRace0 = at("L4.3"), tRace1 = at("L5.940"), tBack0 = at("L6.same") - 0.1, tBack1 = at("L6.showing") + 0.3;
+    const elT = document.getElementById("c-time"), fc = document.getElementById("c-face").getContext("2d");
+    function minutes(t) {
+      if (t < tBack0) return M0 + (M1 - M0) * E.io(seg(t, tRace0, tRace1));
+      return M1 - (M1 - M0) * E.io(seg(t, tBack0, tBack1));
+    }
+    function face(m) {
+      fc.clearRect(0, 0, 160, 160);
+      fc.beginPath(); fc.arc(80, 80, 72, 0, Math.PI * 2); fc.fillStyle = "#EEF2F6"; fc.fill(); fc.lineWidth = 6; fc.strokeStyle = "#0F1B2D"; fc.stroke();
+      for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; fc.beginPath(); fc.moveTo(80 + Math.sin(a) * 58, 80 - Math.cos(a) * 58); fc.lineTo(80 + Math.sin(a) * 64, 80 - Math.cos(a) * 64); fc.lineWidth = 4; fc.stroke(); }
+      const ha = (m / 720) * Math.PI * 2, ma = (m % 60) / 60 * Math.PI * 2;
+      fc.lineCap = "round";
+      fc.beginPath(); fc.moveTo(80, 80); fc.lineTo(80 + Math.sin(ha) * 34, 80 - Math.cos(ha) * 34); fc.lineWidth = 8; fc.strokeStyle = "#0F1B2D"; fc.stroke();
+      fc.beginPath(); fc.moveTo(80, 80); fc.lineTo(80 + Math.sin(ma) * 52, 80 - Math.cos(ma) * 52); fc.lineWidth = 5; fc.stroke();
+      fc.beginPath(); fc.arc(80, 80, 7, 0, Math.PI * 2); fc.fillStyle = "#F5A524"; fc.fill();
+    }
+    function render(t) {
+      const m = Math.round(minutes(t)), h = Math.floor(m / 60), mi = m % 60;
+      elT.textContent = (((h + 11) % 12) + 1) + ":" + String(mi).padStart(2, "0") + (h < 12 ? " AM" : " PM");
+      face(m);
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#c-clock", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, 0.25);
+    // the race lands hard on 9:40
+    tl.fromTo("#c-clock", { scale: 1 }, { scale: 1.1, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1, transformOrigin: "100% 50%" }, tRace1);
+    // turn: clock spins back, then the voice memo appears and floods into the canvas
+    tl.fromTo("#c-face", { rotation: 0 }, { rotation: -360, duration: tBack1 - tBack0, ease: "power2.inOut", transformOrigin: "50% 50%" }, tBack0);
+    // the clock comes to the centre of the empty frame for the spin-back, then gives way to the voice memo
+    tl.to("#c-clock", { x: -270, y: 348, scale: 1.7, duration: 0.5, ease: "power2.inOut" }, at("L6.start") - 0.4);
+    tl.to("#c-clock", { opacity: 0, scale: 1.4, duration: 0.25, ease: "power2.in" }, at("L6.with") - 0.2);
+    tl.fromTo("#c-memo", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.45, ease: "expo.out" }, at("L6.with") - 0.1);
+    const tF = at("L6.automated") - 0.1;
+    tl.fromTo("#c-flood", { opacity: 1, scaleX: 0.3333, scaleY: 0.1875, transformOrigin: "43.52% 36.46%" },
+      { opacity: 1, scaleX: 1, scaleY: 1, duration: 0.55, ease: "power2.inOut", transformOrigin: "43.52% 36.46%", immediateRender: false }, tF);
+    tl.to("#c-memo", { scale: 0.58, duration: 0.5, ease: "power2.inOut" }, tF + 0.15);
+    tl.to("#c-memo", { opacity: 0, duration: 0.25, ease: "power2.in" }, tF + 0.45);
+    tl.to("#c-flood", { opacity: 0, duration: 0.3, ease: "power2.inOut" }, tF + 0.75);
+    window.__timelines["clock"] = tl;
+  </script>
+</template>

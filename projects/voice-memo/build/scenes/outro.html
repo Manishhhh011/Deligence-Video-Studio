@@ -1,0 +1,69 @@
+<!--
+  Outcome ending: a sunny weekend second look. The agent shows Priya the house's fenced back yard. Three short facts
+  land in the same spot (upper third), each replacing the last. No logo card, no URL, no call to action.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #u-all { position: absolute; inset: 0; opacity: 0; }
+    #u-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .u-f { position: absolute; left: 48px; top: 300px; width: 840px; text-align: center; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 72px;
+           line-height: 96px; color: #0F1B2D; letter-spacing: -0.02em; opacity: 0; }
+    .u-f .k { background: #22D3EE; padding: 0 16px; border-radius: 14px; }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1080" data-height="1920">
+    <div id="u-all">
+      <canvas id="u-cv" width="1080" height="1920"></canvas>
+      <div class="u-f" id="u-f1">Notes saved after<br /><span class="k">every showing</span>.</div>
+      <div class="u-f" id="u-f2">Nothing left<br />to <span class="k">memory</span>.</div>
+      <div class="u-f" id="u-f3">Follow-ups on<br /><span class="k">what buyers said</span>.</div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("u-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    function yard() {
+      const sky = ctx.createLinearGradient(0, 0, 0, 1200); sky.addColorStop(0, "#CFE4F5"); sky.addColorStop(1, "#F6EEDF");
+      ctx.fillStyle = sky; ctx.fillRect(0, 0, 1080, 1300);
+      // back of the house (left) and a tree (right)
+      ctx.fillStyle = "#EFE3CF"; ctx.fillRect(-20, 760, 470, 560);
+      ctx.fillStyle = "#7B5A48"; ctx.beginPath(); ctx.moveTo(-40, 770); ctx.lineTo(215, 560); ctx.lineTo(470, 770); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = "#A9C2D8"; ctx.fillRect(60, 880, 140, 120); ctx.fillRect(250, 880, 140, 120);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(127, 880, 6, 120); ctx.fillRect(317, 880, 6, 120);
+      ctx.fillStyle = "#6B4F3A"; ctx.fillRect(880, 900, 26, 360);
+      ctx.fillStyle = "#7FA66C"; ctx.beginPath(); ctx.arc(893, 830, 150, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#8DB07A"; ctx.beginPath(); ctx.arc(850, 790, 90, 0, Math.PI * 2); ctx.fill();
+      // lawn
+      ctx.fillStyle = "#A6C98F"; ctx.fillRect(0, 1250, 1080, 670);
+      // white picket fence across the yard
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fillRect(0, 1180, 1080, 16); ctx.fillRect(0, 1260, 1080, 16);
+      for (let x = 10; x < 1080; x += 54) { ctx.beginPath(); ctx.moveTo(x, 1320); ctx.lineTo(x, 1150); ctx.lineTo(x + 15, 1128); ctx.lineTo(x + 30, 1150); ctx.lineTo(x + 30, 1320); ctx.closePath(); ctx.fill(); }
+      ctx.fillStyle = "#DCE5D2"; ctx.fillRect(0, 1320, 1080, 10);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      yard();
+      Toon.toon(290, 1980, 1.02, t, Object.assign({ pose: "idle", expr: "happy", look: 0.8 }, CAST.agent));
+      Toon.toon(770, 1990, 1.0, t, Object.assign({ pose: t >= at("L19.said") - 0.2 ? "cheer" : "idle", p: Math.max(0, Math.min(1, (t - at("L19.said") + 0.2) / 0.4)),
+        expr: "happy", look: -0.8 }, CAST.priya));
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#u-all", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out" }, 0);
+    const F = [["#u-f1", at("L17.every")], ["#u-f2", at("L18.no")], ["#u-f3", at("L19.buyers")]];
+    F.forEach(([id, t], i) => {
+      tl.fromTo(id, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, t);
+      if (i < F.length - 1) tl.to(id, { opacity: 0, y: -18, duration: 0.3, ease: "power2.in" }, F[i + 1][1] - 0.32);
+    });
+    window.__timelines["outro"] = tl;
+  </script>
+</template>

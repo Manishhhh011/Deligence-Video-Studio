@@ -1,0 +1,28 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lead_in": 0.4,
+ "gap_line": 0.24,
+ "gap_beat": 0.5,
+ "lines": [
+  {"id": "L1",  "beat": "hook", "say": "You hear three must-haves in one showing.", "cap": "You hear | 3 must-haves | in 1 showing."},
+  {"id": "L2",  "beat": "hook", "say": "But how many never reach your C R M before the buyer texts you tonight?", "cap": "But how many | never reach | your CRM | before the buyer | texts you tonight?"},
+  {"id": "L3",  "beat": "old",  "say": "You scribble in the car.", "cap": "You scribble | in the car."},
+  {"id": "L4",  "beat": "old",  "say": "Three more showings.", "cap": "3 more showings."},
+  {"id": "L5",  "beat": "old",  "say": "By nine forty, you're typing half-remembered notes into the C R M.", "cap": "By 9:40, | you're typing | half-remembered notes | into the CRM."},
+  {"id": "L6",  "beat": "turn", "say": "Here's the same showing, with the work automated.", "cap": "Here's the same showing, | with the work | automated."},
+  {"id": "L7",  "beat": "flow", "say": "You talk into your phone for thirty seconds.", "cap": "You talk | into your phone | for 30 seconds."},
+  {"id": "L8",  "beat": "flow", "say": "The workflow catches the memo.", "cap": "The workflow | catches the memo."},
+  {"id": "L9",  "beat": "flow", "say": "It turns your voice into text.", "cap": "It turns your voice | into text."},
+  {"id": "L10", "beat": "flow", "say": "It finds the buyer in the C R M.", "cap": "It finds the buyer | in the CRM."},
+  {"id": "L11", "beat": "flow", "say": "It pulls out what matters. A fenced yard, under six forty, moving by June.", "cap": "It pulls out | what matters. | A fenced yard, | under 640K, | moving by June."},
+  {"id": "L12", "beat": "flow", "say": "It updates her record and saves the showing notes.", "cap": "It updates her record | and saves | the showing notes."},
+  {"id": "L13", "beat": "flow", "say": "It creates the follow-ups. Send the disclosures, book a second look.", "cap": "It creates | the follow-ups. | Send the disclosures, | book a second look."},
+  {"id": "L14", "beat": "flow", "say": "And it reminds you tomorrow at nine.", "cap": "And it reminds you | tomorrow at 9."},
+  {"id": "L15", "beat": "pay",  "say": "Before your next showing starts, her file is up to date.", "cap": "Before your | next showing starts, | her file | is up to date."},
+  {"id": "L16", "beat": "pay",  "say": "Tonight, you answer her text in a minute.", "cap": "Tonight, | you answer her text | in a minute."},
+  {"id": "L17", "beat": "out",  "say": "Every showing ends with the notes saved.", "cap": "Every showing ends | with the notes saved."},
+  {"id": "L18", "beat": "out",  "say": "No detail depends on memory.", "cap": "No detail | depends on memory."},
+  {"id": "L19", "beat": "out",  "say": "Buyers hear back about what they said.", "cap": "Buyers hear back | about what they said."}
+ ]
+}

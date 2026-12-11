@@ -1,0 +1,1281 @@
+{
+ "scenes": [
+  [
+   "hook",
+   0.0,
+   6.579999999999999,
+   1,
+   0
+  ],
+  [
+   "oldway",
+   6.26,
+   14.49,
+   2,
+   1
+  ],
+  [
+   "flow",
+   14.09,
+   42.35,
+   3,
+   0
+  ],
+  [
+   "pay",
+   41.9,
+   46.27,
+   4,
+   1
+  ],
+  [
+   "outro",
+   45.82,
+   53.53,
+   5,
+   0
+  ],
+  [
+   "clock",
+   0.0,
+   17.75,
+   8,
+   2
+  ]
+ ],
+ "anchors": {
+  "L1.start": 0.4,
+  "L1.end": 2.4,
+  "L2.start": 2.64,
+  "L2.end": 6.359,
+  "L3.start": 6.859,
+  "L3.end": 8.174,
+  "L4.start": 8.414,
+  "L4.end": 9.428,
+  "L5.start": 9.668,
+  "L5.end": 13.835,
+  "L6.start": 14.335,
+  "L6.end": 17.008,
+  "L7.start": 17.508,
+  "L7.end": 19.652,
+  "L8.start": 19.892,
+  "L8.end": 21.515,
+  "L9.start": 21.755,
+  "L9.end": 23.394,
+  "L10.start": 23.634,
+  "L10.end": 25.587,
+  "L11.start": 25.827,
+  "L11.end": 30.52,
+  "L12.start": 30.76,
+  "L12.end": 33.574,
+  "L13.start": 33.814,
+  "L13.end": 37.818,
+  "L14.start": 38.058,
+  "L14.end": 39.938,
+  "L15.start": 40.438,
+  "L15.end": 43.472,
+  "L16.start": 43.712,
+  "L16.end": 45.621,
+  "L17.start": 46.121,
+  "L17.end": 48.147,
+  "L18.start": 48.387,
+  "L18.end": 50.225,
+  "L19.start": 50.465,
+  "L19.end": 52.228,
+  "L1.you": 0.4,
+  "L1.hear": 0.613,
+  "L1.3": 0.868,
+  "L1.musthaves": 1.166,
+  "L1.in": 1.634,
+  "L1.1": 1.804,
+  "L1.showing": 2.017,
+  "L2.but": 2.64,
+  "L2.how": 2.867,
+  "L2.many": 3.094,
+  "L2.never": 3.366,
+  "L2.reach": 3.683,
+  "L2.your": 4.001,
+  "L2.crm": 4.273,
+  "L2.before": 4.499,
+  "L2.the": 4.862,
+  "L2.buyer": 5.089,
+  "L2.texts": 5.407,
+  "L2.you": 5.724,
+  "L2.tonight": 5.951,
+  "L3.you": 6.859,
+  "L3.scribble": 7.086,
+  "L3.in": 7.539,
+  "L3.the": 7.721,
+  "L3.car": 7.947,
+  "L4.3": 8.414,
+  "L4.more": 8.723,
+  "L4.showings": 8.987,
+  "L5.by": 9.668,
+  "L5.940": 9.903,
+  "L5.youre": 10.998,
+  "L5.typing": 11.366,
+  "L5.halfremembered": 11.786,
+  "L5.notes": 12.627,
+  "L5.into": 12.994,
+  "L5.the": 13.31,
+  "L5.crm": 13.572,
+  "L6.heres": 14.335,
+  "L6.the": 14.636,
+  "L6.same": 14.851,
+  "L6.showing": 15.108,
+  "L6.with": 15.835,
+  "L6.work": 16.296,
+  "L6.automated": 16.547,
+  "L7.you": 17.508,
+  "L7.talk": 17.714,
+  "L7.into": 17.962,
+  "L7.your": 18.209,
+  "L7.phone": 18.456,
+  "L7.for": 18.745,
+  "L7.30": 18.951,
+  "L7.seconds": 19.281,
+  "L8.the": 19.892,
+  "L8.workflow": 20.124,
+  "L8.catches": 20.588,
+  "L8.memo": 21.237,
+  "L9.it": 21.755,
+  "L9.turns": 21.937,
+  "L9.your": 22.256,
+  "L9.voice": 22.529,
+  "L9.into": 22.848,
+  "L9.text": 23.121,
+  "L10.it": 23.634,
+  "L10.finds": 23.845,
+  "L10.the": 24.215,
+  "L10.buyer": 24.479,
+  "L10.in": 24.848,
+  "L10.crm": 25.323,
+  "L11.it": 25.827,
+  "L11.pulls": 25.966,
+  "L11.out": 26.21,
+  "L11.what": 26.384,
+  "L11.matters": 26.593,
+  "L11.a": 27.047,
+  "L11.fenced": 27.247,
+  "L11.yard": 27.782,
+  "L11.under": 28.182,
+  "L11.640k": 28.65,
+  "L11.moving": 29.318,
+  "L11.by": 29.852,
+  "L11.june": 30.119,
+  "L12.it": 30.76,
+  "L12.updates": 30.951,
+  "L12.her": 31.38,
+  "L12.record": 31.619,
+  "L12.and": 32.0,
+  "L12.saves": 32.239,
+  "L12.the": 32.572,
+  "L12.showing": 32.811,
+  "L12.notes": 33.24,
+  "L13.it": 33.814,
+  "L13.creates": 33.988,
+  "L13.the": 34.379,
+  "L13.followups": 34.596,
+  "L13.send": 35.174,
+  "L13.disclosures": 35.224,
+  "L13.book": 35.684,
+  "L13.a": 36.241,
+  "L13.second": 36.519,
+  "L13.look": 37.261,
+  "L14.and": 38.058,
+  "L14.it": 38.277,
+  "L14.reminds": 38.451,
+  "L14.you": 38.845,
+  "L14.tomorrow": 39.064,
+  "L14.at": 39.501,
+  "L14.9": 39.676,
+  "L15.before": 40.438,
+  "L15.your": 40.752,
+  "L15.next": 40.987,
+  "L15.showing": 41.222,
+  "L15.starts": 41.574,
+  "L15.her": 42.198,
+  "L15.file": 42.418,
+  "L15.is": 42.681,
+  "L15.up": 42.857,
+  "L15.to": 43.033,
+  "L15.date": 43.208,
+  "L16.tonight": 43.712,
+  "L16.you": 44.172,
+  "L16.answer": 44.358,
+  "L16.her": 44.655,
+  "L16.text": 44.841,
+  "L16.in": 45.064,
+  "L16.a": 45.212,
+  "L16.minute": 45.324,
+  "L17.every": 46.121,
+  "L17.showing": 46.423,
+  "L17.ends": 46.811,
+  "L17.with": 47.069,
+  "L17.the": 47.328,
+  "L17.notes": 47.544,
+  "L17.saved": 47.845,
+  "L18.no": 48.387,
+  "L18.detail": 48.61,
+  "L18.depends": 49.055,
+  "L18.on": 49.557,
+  "L18.memory": 49.779,
+  "L19.buyers": 50.465,
+  "L19.hear": 50.778,
+  "L19.back": 51.013,
+  "L19.about": 51.249,
+  "L19.what": 51.523,
+  "L19.they": 51.758,
+  "L19.said": 51.993,
+  "cut_old": 6.56,
+  "cut_turn": 14.09,
+  "cut_pay": 41.9,
+  "cut_outro": 45.82,
+  "END": 53.53
+ },
+ "words": [
+  {
+   "line": "L1",
+   "text": "You",
+   "start": 0.4,
+   "end": 0.613,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "hear",
+   "start": 0.613,
+   "end": 0.868,
+   "brk": true
+  },
+  {
+   "line": "L1",
+   "text": "3",
+   "start": 0.868,
+   "end": 1.166,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "must-haves",
+   "start": 1.166,
+   "end": 1.634,
+   "brk": true
+  },
+  {
+   "line": "L1",
+   "text": "in",
+   "start": 1.634,
+   "end": 1.804,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "1",
+   "start": 1.804,
+   "end": 2.017,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "showing.",
+   "start": 2.017,
+   "end": 2.4,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "But",
+   "start": 2.64,
+   "end": 2.867,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "how",
+   "start": 2.867,
+   "end": 3.094,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "many",
+   "start": 3.094,
+   "end": 3.366,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "never",
+   "start": 3.366,
+   "end": 3.683,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "reach",
+   "start": 3.683,
+   "end": 4.001,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "your",
+   "start": 4.001,
+   "end": 4.273,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "CRM",
+   "start": 4.273,
+   "end": 4.499,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "before",
+   "start": 4.499,
+   "end": 4.862,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "the",
+   "start": 4.862,
+   "end": 5.089,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "buyer",
+   "start": 5.089,
+   "end": 5.407,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "texts",
+   "start": 5.407,
+   "end": 5.724,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "you",
+   "start": 5.724,
+   "end": 5.951,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "tonight?",
+   "start": 5.951,
+   "end": 6.359,
+   "brk": true
+  },
+  {
+   "line": "L3",
+   "text": "You",
+   "start": 6.859,
+   "end": 7.086,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "scribble",
+   "start": 7.086,
+   "end": 7.539,
+   "brk": true
+  },
+  {
+   "line": "L3",
+   "text": "in",
+   "start": 7.539,
+   "end": 7.721,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "the",
+   "start": 7.721,
+   "end": 7.947,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "car.",
+   "start": 7.947,
+   "end": 8.174,
+   "brk": true
+  },
+  {
+   "line": "L4",
+   "text": "3",
+   "start": 8.414,
+   "end": 8.723,
+   "brk": false
+  },
+  {
+   "line": "L4",
+   "text": "more",
+   "start": 8.723,
+   "end": 8.987,
+   "brk": false
+  },
+  {
+   "line": "L4",
+   "text": "showings.",
+   "start": 8.987,
+   "end": 9.428,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "By",
+   "start": 9.668,
+   "end": 9.903,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "9:40,",
+   "start": 9.903,
+   "end": 10.548,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "you're",
+   "start": 10.998,
+   "end": 11.366,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "typing",
+   "start": 11.366,
+   "end": 11.786,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "half-remembered",
+   "start": 11.786,
+   "end": 12.627,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "notes",
+   "start": 12.627,
+   "end": 12.994,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "into",
+   "start": 12.994,
+   "end": 13.31,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "the",
+   "start": 13.31,
+   "end": 13.572,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "CRM.",
+   "start": 13.572,
+   "end": 13.835,
+   "brk": true
+  },
+  {
+   "line": "L6",
+   "text": "Here's",
+   "start": 14.335,
+   "end": 14.636,
+   "brk": false
+  },
+  {
+   "line": "L6",
+   "text": "the",
+   "start": 14.636,
+   "end": 14.851,
+   "brk": false
+  },
+  {
+   "line": "L6",
+   "text": "same",
+   "start": 14.851,
+   "end": 15.108,
+   "brk": false
+  },
+  {
+   "line": "L6",
+   "text": "showing,",
+   "start": 15.108,
+   "end": 15.495,
+   "brk": true
+  },
+  {
+   "line": "L6",
+   "text": "with",
+   "start": 15.835,
+   "end": 16.086,
+   "brk": false
+  },
+  {
+   "line": "L6",
+   "text": "the",
+   "start": 16.086,
+   "end": 16.296,
+   "brk": false
+  },
+  {
+   "line": "L6",
+   "text": "work",
+   "start": 16.296,
+   "end": 16.547,
+   "brk": true
+  },
+  {
+   "line": "L6",
+   "text": "automated.",
+   "start": 16.547,
+   "end": 17.008,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "You",
+   "start": 17.508,
+   "end": 17.714,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "talk",
+   "start": 17.714,
+   "end": 17.962,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "into",
+   "start": 17.962,
+   "end": 18.209,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "your",
+   "start": 18.209,
+   "end": 18.456,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "phone",
+   "start": 18.456,
+   "end": 18.745,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "for",
+   "start": 18.745,
+   "end": 18.951,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "30",
+   "start": 18.951,
+   "end": 19.281,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "seconds.",
+   "start": 19.281,
+   "end": 19.652,
+   "brk": true
+  },
+  {
+   "line": "L8",
+   "text": "The",
+   "start": 19.892,
+   "end": 20.124,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "workflow",
+   "start": 20.124,
+   "end": 20.588,
+   "brk": true
+  },
+  {
+   "line": "L8",
+   "text": "catches",
+   "start": 20.588,
+   "end": 21.005,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "the",
+   "start": 21.005,
+   "end": 21.237,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "memo.",
+   "start": 21.237,
+   "end": 21.515,
+   "brk": true
+  },
+  {
+   "line": "L9",
+   "text": "It",
+   "start": 21.755,
+   "end": 21.937,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "turns",
+   "start": 21.937,
+   "end": 22.256,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "your",
+   "start": 22.256,
+   "end": 22.529,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "voice",
+   "start": 22.529,
+   "end": 22.848,
+   "brk": true
+  },
+  {
+   "line": "L9",
+   "text": "into",
+   "start": 22.848,
+   "end": 23.121,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "text.",
+   "start": 23.121,
+   "end": 23.394,
+   "brk": true
+  },
+  {
+   "line": "L10",
+   "text": "It",
+   "start": 23.634,
+   "end": 23.845,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "finds",
+   "start": 23.845,
+   "end": 24.215,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "the",
+   "start": 24.215,
+   "end": 24.479,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "buyer",
+   "start": 24.479,
+   "end": 24.848,
+   "brk": true
+  },
+  {
+   "line": "L10",
+   "text": "in",
+   "start": 24.848,
+   "end": 25.059,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "the",
+   "start": 25.059,
+   "end": 25.323,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "CRM.",
+   "start": 25.323,
+   "end": 25.587,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "It",
+   "start": 25.827,
+   "end": 25.966,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "pulls",
+   "start": 25.966,
+   "end": 26.21,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "out",
+   "start": 26.21,
+   "end": 26.384,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "what",
+   "start": 26.384,
+   "end": 26.593,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "matters.",
+   "start": 26.593,
+   "end": 26.907,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "A",
+   "start": 27.047,
+   "end": 27.247,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "fenced",
+   "start": 27.247,
+   "end": 27.782,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "yard,",
+   "start": 27.782,
+   "end": 28.182,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "under",
+   "start": 28.182,
+   "end": 28.65,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "640K,",
+   "start": 28.65,
+   "end": 29.318,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "moving",
+   "start": 29.318,
+   "end": 29.852,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "by",
+   "start": 29.852,
+   "end": 30.119,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "June.",
+   "start": 30.119,
+   "end": 30.52,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "It",
+   "start": 30.76,
+   "end": 30.951,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "updates",
+   "start": 30.951,
+   "end": 31.38,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "her",
+   "start": 31.38,
+   "end": 31.619,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "record",
+   "start": 31.619,
+   "end": 32.0,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "and",
+   "start": 32.0,
+   "end": 32.239,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "saves",
+   "start": 32.239,
+   "end": 32.572,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "the",
+   "start": 32.572,
+   "end": 32.811,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "showing",
+   "start": 32.811,
+   "end": 33.24,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "notes.",
+   "start": 33.24,
+   "end": 33.574,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "It",
+   "start": 33.814,
+   "end": 33.988,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "creates",
+   "start": 33.988,
+   "end": 34.379,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "the",
+   "start": 34.379,
+   "end": 34.596,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "follow-ups.",
+   "start": 34.596,
+   "end": 35.074,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "Send",
+   "start": 35.174,
+   "end": 35.201,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "the",
+   "start": 35.201,
+   "end": 35.224,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "disclosures,",
+   "start": 35.224,
+   "end": 35.284,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "book",
+   "start": 35.684,
+   "end": 36.241,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "a",
+   "start": 36.241,
+   "end": 36.519,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "second",
+   "start": 36.519,
+   "end": 37.261,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "look.",
+   "start": 37.261,
+   "end": 37.818,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "And",
+   "start": 38.058,
+   "end": 38.277,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "it",
+   "start": 38.277,
+   "end": 38.451,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "reminds",
+   "start": 38.451,
+   "end": 38.845,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "you",
+   "start": 38.845,
+   "end": 39.064,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "tomorrow",
+   "start": 39.064,
+   "end": 39.501,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "at",
+   "start": 39.501,
+   "end": 39.676,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "9.",
+   "start": 39.676,
+   "end": 39.938,
+   "brk": true
+  },
+  {
+   "line": "L15",
+   "text": "Before",
+   "start": 40.438,
+   "end": 40.752,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "your",
+   "start": 40.752,
+   "end": 40.987,
+   "brk": true
+  },
+  {
+   "line": "L15",
+   "text": "next",
+   "start": 40.987,
+   "end": 41.222,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "showing",
+   "start": 41.222,
+   "end": 41.574,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "starts,",
+   "start": 41.574,
+   "end": 41.888,
+   "brk": true
+  },
+  {
+   "line": "L15",
+   "text": "her",
+   "start": 42.198,
+   "end": 42.418,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "file",
+   "start": 42.418,
+   "end": 42.681,
+   "brk": true
+  },
+  {
+   "line": "L15",
+   "text": "is",
+   "start": 42.681,
+   "end": 42.857,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "up",
+   "start": 42.857,
+   "end": 43.033,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "to",
+   "start": 43.033,
+   "end": 43.208,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "date.",
+   "start": 43.208,
+   "end": 43.472,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "Tonight,",
+   "start": 43.712,
+   "end": 44.072,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "you",
+   "start": 44.172,
+   "end": 44.358,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "answer",
+   "start": 44.358,
+   "end": 44.655,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "her",
+   "start": 44.655,
+   "end": 44.841,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "text",
+   "start": 44.841,
+   "end": 45.064,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "in",
+   "start": 45.064,
+   "end": 45.212,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "a",
+   "start": 45.212,
+   "end": 45.324,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "minute.",
+   "start": 45.324,
+   "end": 45.621,
+   "brk": true
+  },
+  {
+   "line": "L17",
+   "text": "Every",
+   "start": 46.121,
+   "end": 46.423,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "showing",
+   "start": 46.423,
+   "end": 46.811,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "ends",
+   "start": 46.811,
+   "end": 47.069,
+   "brk": true
+  },
+  {
+   "line": "L17",
+   "text": "with",
+   "start": 47.069,
+   "end": 47.328,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "the",
+   "start": 47.328,
+   "end": 47.544,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "notes",
+   "start": 47.544,
+   "end": 47.845,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "saved.",
+   "start": 47.845,
+   "end": 48.147,
+   "brk": true
+  },
+  {
+   "line": "L18",
+   "text": "No",
+   "start": 48.387,
+   "end": 48.61,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "detail",
+   "start": 48.61,
+   "end": 49.055,
+   "brk": true
+  },
+  {
+   "line": "L18",
+   "text": "depends",
+   "start": 49.055,
+   "end": 49.557,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "on",
+   "start": 49.557,
+   "end": 49.779,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "memory.",
+   "start": 49.779,
+   "end": 50.225,
+   "brk": true
+  },
+  {
+   "line": "L19",
+   "text": "Buyers",
+   "start": 50.465,
+   "end": 50.778,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "hear",
+   "start": 50.778,
+   "end": 51.013,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "back",
+   "start": 51.013,
+   "end": 51.249,
+   "brk": true
+  },
+  {
+   "line": "L19",
+   "text": "about",
+   "start": 51.249,
+   "end": 51.523,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "what",
+   "start": 51.523,
+   "end": 51.758,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "they",
+   "start": 51.758,
+   "end": 51.993,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "said.",
+   "start": 51.993,
+   "end": 52.228,
+   "brk": true
+  }
+ ]
+}

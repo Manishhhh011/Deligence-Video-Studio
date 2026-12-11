@@ -1,0 +1,747 @@
+[
+{
+"text": "You",
+"start": 0.4,
+"end": 0.613
+},
+{
+"text": "hear",
+"start": 0.613,
+"end": 0.868
+},
+{
+"text": "3",
+"start": 0.868,
+"end": 1.166
+},
+{
+"text": "must-haves",
+"start": 1.166,
+"end": 1.634
+},
+{
+"text": "in",
+"start": 1.634,
+"end": 1.804
+},
+{
+"text": "1",
+"start": 1.804,
+"end": 2.017
+},
+{
+"text": "showing.",
+"start": 2.017,
+"end": 2.4
+},
+{
+"text": "But",
+"start": 2.64,
+"end": 2.867
+},
+{
+"text": "how",
+"start": 2.867,
+"end": 3.094
+},
+{
+"text": "many",
+"start": 3.094,
+"end": 3.366
+},
+{
+"text": "never",
+"start": 3.366,
+"end": 3.683
+},
+{
+"text": "reach",
+"start": 3.683,
+"end": 4.001
+},
+{
+"text": "your",
+"start": 4.001,
+"end": 4.273
+},
+{
+"text": "CRM",
+"start": 4.273,
+"end": 4.499
+},
+{
+"text": "before",
+"start": 4.499,
+"end": 4.862
+},
+{
+"text": "the",
+"start": 4.862,
+"end": 5.089
+},
+{
+"text": "buyer",
+"start": 5.089,
+"end": 5.407
+},
+{
+"text": "texts",
+"start": 5.407,
+"end": 5.724
+},
+{
+"text": "you",
+"start": 5.724,
+"end": 5.951
+},
+{
+"text": "tonight?",
+"start": 5.951,
+"end": 6.359
+},
+{
+"text": "You",
+"start": 6.859,
+"end": 7.086
+},
+{
+"text": "scribble",
+"start": 7.086,
+"end": 7.539
+},
+{
+"text": "in",
+"start": 7.539,
+"end": 7.721
+},
+{
+"text": "the",
+"start": 7.721,
+"end": 7.947
+},
+{
+"text": "car.",
+"start": 7.947,
+"end": 8.174
+},
+{
+"text": "3",
+"start": 8.414,
+"end": 8.723
+},
+{
+"text": "more",
+"start": 8.723,
+"end": 8.987
+},
+{
+"text": "showings.",
+"start": 8.987,
+"end": 9.428
+},
+{
+"text": "By",
+"start": 9.668,
+"end": 9.903
+},
+{
+"text": "9:40,",
+"start": 9.903,
+"end": 10.548
+},
+{
+"text": "you're",
+"start": 10.998,
+"end": 11.366
+},
+{
+"text": "typing",
+"start": 11.366,
+"end": 11.786
+},
+{
+"text": "half-remembered",
+"start": 11.786,
+"end": 12.627
+},
+{
+"text": "notes",
+"start": 12.627,
+"end": 12.994
+},
+{
+"text": "into",
+"start": 12.994,
+"end": 13.31
+},
+{
+"text": "the",
+"start": 13.31,
+"end": 13.572
+},
+{
+"text": "CRM.",
+"start": 13.572,
+"end": 13.835
+},
+{
+"text": "Here's",
+"start": 14.335,
+"end": 14.636
+},
+{
+"text": "the",
+"start": 14.636,
+"end": 14.851
+},
+{
+"text": "same",
+"start": 14.851,
+"end": 15.108
+},
+{
+"text": "showing,",
+"start": 15.108,
+"end": 15.495
+},
+{
+"text": "with",
+"start": 15.835,
+"end": 16.086
+},
+{
+"text": "the",
+"start": 16.086,
+"end": 16.296
+},
+{
+"text": "work",
+"start": 16.296,
+"end": 16.547
+},
+{
+"text": "automated.",
+"start": 16.547,
+"end": 17.008
+},
+{
+"text": "You",
+"start": 17.508,
+"end": 17.714
+},
+{
+"text": "talk",
+"start": 17.714,
+"end": 17.962
+},
+{
+"text": "into",
+"start": 17.962,
+"end": 18.209
+},
+{
+"text": "your",
+"start": 18.209,
+"end": 18.456
+},
+{
+"text": "phone",
+"start": 18.456,
+"end": 18.745
+},
+{
+"text": "for",
+"start": 18.745,
+"end": 18.951
+},
+{
+"text": "30",
+"start": 18.951,
+"end": 19.281
+},
+{
+"text": "seconds.",
+"start": 19.281,
+"end": 19.652
+},
+{
+"text": "The",
+"start": 19.892,
+"end": 20.124
+},
+{
+"text": "workflow",
+"start": 20.124,
+"end": 20.588
+},
+{
+"text": "catches",
+"start": 20.588,
+"end": 21.005
+},
+{
+"text": "the",
+"start": 21.005,
+"end": 21.237
+},
+{
+"text": "memo.",
+"start": 21.237,
+"end": 21.515
+},
+{
+"text": "It",
+"start": 21.755,
+"end": 21.937
+},
+{
+"text": "turns",
+"start": 21.937,
+"end": 22.256
+},
+{
+"text": "your",
+"start": 22.256,
+"end": 22.529
+},
+{
+"text": "voice",
+"start": 22.529,
+"end": 22.848
+},
+{
+"text": "into",
+"start": 22.848,
+"end": 23.121
+},
+{
+"text": "text.",
+"start": 23.121,
+"end": 23.394
+},
+{
+"text": "It",
+"start": 23.634,
+"end": 23.845
+},
+{
+"text": "finds",
+"start": 23.845,
+"end": 24.215
+},
+{
+"text": "the",
+"start": 24.215,
+"end": 24.479
+},
+{
+"text": "buyer",
+"start": 24.479,
+"end": 24.848
+},
+{
+"text": "in",
+"start": 24.848,
+"end": 25.059
+},
+{
+"text": "the",
+"start": 25.059,
+"end": 25.323
+},
+{
+"text": "CRM.",
+"start": 25.323,
+"end": 25.587
+},
+{
+"text": "It",
+"start": 25.827,
+"end": 25.966
+},
+{
+"text": "pulls",
+"start": 25.966,
+"end": 26.21
+},
+{
+"text": "out",
+"start": 26.21,
+"end": 26.384
+},
+{
+"text": "what",
+"start": 26.384,
+"end": 26.593
+},
+{
+"text": "matters.",
+"start": 26.593,
+"end": 26.907
+},
+{
+"text": "A",
+"start": 27.047,
+"end": 27.247
+},
+{
+"text": "fenced",
+"start": 27.247,
+"end": 27.782
+},
+{
+"text": "yard,",
+"start": 27.782,
+"end": 28.182
+},
+{
+"text": "under",
+"start": 28.182,
+"end": 28.65
+},
+{
+"text": "640K,",
+"start": 28.65,
+"end": 29.318
+},
+{
+"text": "moving",
+"start": 29.318,
+"end": 29.852
+},
+{
+"text": "by",
+"start": 29.852,
+"end": 30.119
+},
+{
+"text": "June.",
+"start": 30.119,
+"end": 30.52
+},
+{
+"text": "It",
+"start": 30.76,
+"end": 30.951
+},
+{
+"text": "updates",
+"start": 30.951,
+"end": 31.38
+},
+{
+"text": "her",
+"start": 31.38,
+"end": 31.619
+},
+{
+"text": "record",
+"start": 31.619,
+"end": 32.0
+},
+{
+"text": "and",
+"start": 32.0,
+"end": 32.239
+},
+{
+"text": "saves",
+"start": 32.239,
+"end": 32.572
+},
+{
+"text": "the",
+"start": 32.572,
+"end": 32.811
+},
+{
+"text": "showing",
+"start": 32.811,
+"end": 33.24
+},
+{
+"text": "notes.",
+"start": 33.24,
+"end": 33.574
+},
+{
+"text": "It",
+"start": 33.814,
+"end": 33.988
+},
+{
+"text": "creates",
+"start": 33.988,
+"end": 34.379
+},
+{
+"text": "the",
+"start": 34.379,
+"end": 34.596
+},
+{
+"text": "follow-ups.",
+"start": 34.596,
+"end": 35.074
+},
+{
+"text": "Send",
+"start": 35.174,
+"end": 35.201
+},
+{
+"text": "the",
+"start": 35.201,
+"end": 35.224
+},
+{
+"text": "disclosures,",
+"start": 35.224,
+"end": 35.284
+},
+{
+"text": "book",
+"start": 35.684,
+"end": 36.241
+},
+{
+"text": "a",
+"start": 36.241,
+"end": 36.519
+},
+{
+"text": "second",
+"start": 36.519,
+"end": 37.261
+},
+{
+"text": "look.",
+"start": 37.261,
+"end": 37.818
+},
+{
+"text": "And",
+"start": 38.058,
+"end": 38.277
+},
+{
+"text": "it",
+"start": 38.277,
+"end": 38.451
+},
+{
+"text": "reminds",
+"start": 38.451,
+"end": 38.845
+},
+{
+"text": "you",
+"start": 38.845,
+"end": 39.064
+},
+{
+"text": "tomorrow",
+"start": 39.064,
+"end": 39.501
+},
+{
+"text": "at",
+"start": 39.501,
+"end": 39.676
+},
+{
+"text": "9.",
+"start": 39.676,
+"end": 39.938
+},
+{
+"text": "Before",
+"start": 40.438,
+"end": 40.752
+},
+{
+"text": "your",
+"start": 40.752,
+"end": 40.987
+},
+{
+"text": "next",
+"start": 40.987,
+"end": 41.222
+},
+{
+"text": "showing",
+"start": 41.222,
+"end": 41.574
+},
+{
+"text": "starts,",
+"start": 41.574,
+"end": 41.888
+},
+{
+"text": "her",
+"start": 42.198,
+"end": 42.418
+},
+{
+"text": "file",
+"start": 42.418,
+"end": 42.681
+},
+{
+"text": "is",
+"start": 42.681,
+"end": 42.857
+},
+{
+"text": "up",
+"start": 42.857,
+"end": 43.033
+},
+{
+"text": "to",
+"start": 43.033,
+"end": 43.208
+},
+{
+"text": "date.",
+"start": 43.208,
+"end": 43.472
+},
+{
+"text": "Tonight,",
+"start": 43.712,
+"end": 44.072
+},
+{
+"text": "you",
+"start": 44.172,
+"end": 44.358
+},
+{
+"text": "answer",
+"start": 44.358,
+"end": 44.655
+},
+{
+"text": "her",
+"start": 44.655,
+"end": 44.841
+},
+{
+"text": "text",
+"start": 44.841,
+"end": 45.064
+},
+{
+"text": "in",
+"start": 45.064,
+"end": 45.212
+},
+{
+"text": "a",
+"start": 45.212,
+"end": 45.324
+},
+{
+"text": "minute.",
+"start": 45.324,
+"end": 45.621
+},
+{
+"text": "Every",
+"start": 46.121,
+"end": 46.423
+},
+{
+"text": "showing",
+"start": 46.423,
+"end": 46.811
+},
+{
+"text": "ends",
+"start": 46.811,
+"end": 47.069
+},
+{
+"text": "with",
+"start": 47.069,
+"end": 47.328
+},
+{
+"text": "the",
+"start": 47.328,
+"end": 47.544
+},
+{
+"text": "notes",
+"start": 47.544,
+"end": 47.845
+},
+{
+"text": "saved.",
+"start": 47.845,
+"end": 48.147
+},
+{
+"text": "No",
+"start": 48.387,
+"end": 48.61
+},
+{
+"text": "detail",
+"start": 48.61,
+"end": 49.055
+},
+{
+"text": "depends",
+"start": 49.055,
+"end": 49.557
+},
+{
+"text": "on",
+"start": 49.557,
+"end": 49.779
+},
+{
+"text": "memory.",
+"start": 49.779,
+"end": 50.225
+},
+{
+"text": "Buyers",
+"start": 50.465,
+"end": 50.778
+},
+{
+"text": "hear",
+"start": 50.778,
+"end": 51.013
+},
+{
+"text": "back",
+"start": 51.013,
+"end": 51.249
+},
+{
+"text": "about",
+"start": 51.249,
+"end": 51.523
+},
+{
+"text": "what",
+"start": 51.523,
+"end": 51.758
+},
+{
+"text": "they",
+"start": 51.758,
+"end": 51.993
+},
+{
+"text": "said.",
+"start": 51.993,
+"end": 52.228
+}
+]
