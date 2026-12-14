@@ -1,0 +1,137 @@
+<!--
+  Old way. Panel 1: a 40-page contract scrolled by hand, dates highlighted one at a time. Panel 2: sticky notes on the
+  screen. Panel 3: a calendar reminder typed by hand (~9 chars/s), stalls, never saved. The clock card (overlay) races
+  Monday 9:00 AM -> Friday 5:01 PM and the amber "Inspection deadline · passed" tag lands. Agent worried -> shock.
+-->
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #o-all { position: absolute; inset: 0; background: #E9EDF2; }
+    #o-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #o-panel { position: absolute; left: 48px; top: 440px; width: 840px; height: 560px; background: #FFFFFF; border-radius: 26px; overflow: hidden;
+               box-shadow: 0 16px 36px rgba(15, 27, 45, 0.14); border: 2px solid #CBD3DD; }
+    .o-p { position: absolute; inset: 0; opacity: 0; }
+    #o-p1 { opacity: 1; }
+    .o-bar { position: relative; z-index: 2; height: 72px; background: #0F1B2D; color: #FFFFFF; display: flex; align-items: center; padding: 0 32px; gap: 18px; }
+    .o-bar b { font-size: 28px; font-weight: 900; letter-spacing: 0.1em; }
+    .o-bar span { font-size: 24px; font-weight: 700; color: #AEB8C6; white-space: nowrap; }
+    #o-pg { position: absolute; right: 28px; top: 0; height: 72px; display: flex; align-items: center; font-size: 22px; font-weight: 800; color: #AEB8C6; }
+    #o-doc { position: absolute; left: 0; top: 72px; width: 840px; height: 1400px; }
+    .o-gl { position: absolute; left: 44px; height: 14px; border-radius: 7px; background: #DDE3EA; }
+    .o-dl { position: absolute; left: 44px; height: 50px; padding: 0 12px; margin-left: -12px; display: flex; align-items: center; font-size: 28px; font-weight: 700; color: #0F1B2D; white-space: nowrap; }
+    .o-hl { position: absolute; left: 32px; height: 50px; border-radius: 8px; background: #FCE7B8; transform-origin: 0 50%; transform: scaleX(0); }
+    #o-p2 { background: #2B3A50; }
+    .o-mon { position: absolute; left: 60px; top: 40px; width: 720px; height: 470px; border-radius: 18px; background: #F2F5F8; border: 14px solid #0F1B2D; }
+    .o-st { position: absolute; width: 230px; height: 190px; background: #FFE27A; padding: 22px 20px; font-size: 30px; font-weight: 800; font-style: italic;
+            color: #2A3550; line-height: 38px; box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); opacity: 0; }
+    .o-f { position: absolute; left: 32px; width: 776px; }
+    .o-f label { display: block; font-size: 21px; font-weight: 800; letter-spacing: 0.1em; color: #5F6B7A; }
+    .o-in { margin-top: 8px; height: 66px; border: 2px solid #CBD3DD; border-radius: 12px; padding: 0 18px; display: flex; align-items: center;
+            font-size: 30px; font-weight: 600; color: #0F1B2D; white-space: nowrap; overflow: hidden; }
+    .o-in.dim { color: #5F6B7A; }
+    .o-cur { display: inline-block; width: 3px; height: 34px; background: #0F1B2D; margin-left: 2px; vertical-align: middle; }
+    #o-ns { position: absolute; left: 32px; top: 440px; height: 64px; padding: 0 24px; border-radius: 14px; background: #F5A524; color: #0F1B2D;
+            font-size: 30px; font-weight: 800; display: flex; align-items: center; opacity: 0; white-space: nowrap; }
+    .o-ex { position: absolute; right: 30px; bottom: 22px; font-size: 20px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    #o-late { position: absolute; left: 48px; top: 1030px; width: 840px; height: 104px; border-radius: 22px; background: #F5A524; color: #0F1B2D;
+              display: flex; align-items: center; justify-content: center; gap: 16px; font-size: 38px; font-weight: 900; opacity: 0; white-space: nowrap;
+              box-shadow: 0 14px 30px rgba(15, 27, 45, 0.2); }
+  </style>
+  <div id="root" data-composition-id="oldway" data-width="1080" data-height="1920">
+    <div id="o-all">
+      <canvas id="o-cv" width="1080" height="1920"></canvas>
+      <div id="o-panel">
+        <div class="o-p" id="o-p1">
+          <div id="o-doc">
+            <div class="o-gl" style="top: 40px; width: 700px"></div><div class="o-gl" style="top: 76px; width: 640px"></div><div class="o-gl" style="top: 112px; width: 690px"></div>
+            <div class="o-hl" id="o-h1" style="top: 150px; width: 700px"></div><div class="o-dl" style="top: 150px">Inspection objection: Fri 5:00 PM</div>
+            <div class="o-gl" style="top: 222px; width: 720px"></div><div class="o-gl" style="top: 258px; width: 600px"></div><div class="o-gl" style="top: 294px; width: 680px"></div>
+            <div class="o-gl" style="top: 330px; width: 520px"></div><div class="o-gl" style="top: 366px; width: 700px"></div><div class="o-gl" style="top: 402px; width: 650px"></div>
+            <div class="o-hl" id="o-h2" style="top: 440px; width: 560px"></div><div class="o-dl" style="top: 440px">Appraisal: day 17</div>
+            <div class="o-gl" style="top: 512px; width: 690px"></div><div class="o-gl" style="top: 548px; width: 610px"></div><div class="o-gl" style="top: 584px; width: 720px"></div>
+            <div class="o-gl" style="top: 620px; width: 560px"></div><div class="o-gl" style="top: 656px; width: 700px"></div><div class="o-gl" style="top: 692px; width: 640px"></div>
+            <div class="o-hl" id="o-h3" style="top: 730px; width: 560px"></div><div class="o-dl" style="top: 730px">Loan approval: day 21</div>
+            <div class="o-gl" style="top: 802px; width: 690px"></div><div class="o-gl" style="top: 838px; width: 600px"></div><div class="o-gl" style="top: 874px; width: 700px"></div>
+            <div class="o-gl" style="top: 910px; width: 660px"></div><div class="o-gl" style="top: 946px; width: 580px"></div>
+          </div>
+          <div class="o-bar"><b>CONTRACT</b><span>8 Harbor Street</span><div id="o-pg">page 14 / 40</div></div>
+          <div class="o-ex">EXAMPLE CONTRACT</div>
+        </div>
+        <div class="o-p" id="o-p2">
+          <div class="o-mon"></div>
+          <div class="o-st" id="o-st1" style="left: 90px; top: 80px">INSPECTION FRI??</div>
+          <div class="o-st" id="o-st2" style="left: 340px; top: 120px; background: #FFC9D6">appraisal day 17</div>
+          <div class="o-st" id="o-st3" style="left: 520px; top: 270px; background: #C9F0D8">call lender re: loan</div>
+        </div>
+        <div class="o-p" id="o-p3">
+          <div class="o-bar"><b>CALENDAR</b><span>New reminder</span></div>
+          <div class="o-f" style="top: 104px"><label>TITLE</label><div class="o-in"><span id="o-ty"></span><span class="o-cur" id="o-cur"></span></div></div>
+          <div class="o-f" style="top: 222px"><label>DATE</label><div class="o-in dim">Pick a date…</div></div>
+          <div class="o-f" style="top: 340px"><label>WHO</label><div class="o-in dim">—</div></div>
+          <div id="o-ns">Reminder: not saved</div>
+        </div>
+      </div>
+      <div id="o-late">Inspection deadline · passed</div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("o-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    const tNotes = at("L7.sticky") - 0.15, tRem = at("L8.a") - 0.15, tLate = at("L8.meant");
+    // hand typing: ~9 chars/s, with a stall in the middle; never finished
+    const TXT = "Remind Nina to sign rep", ty0 = tRem + 0.25, stallAt = 14, stall = 0.6;
+    const ety = document.getElementById("o-ty");
+    function typed(t) {
+      let n = Math.max(0, Math.floor((t - ty0) * 9));
+      if (n > stallAt) { const extra = (t - ty0) - stallAt / 9; n = stallAt + Math.max(0, Math.floor((extra - stall) * 9)); }
+      ety.textContent = TXT.slice(0, Math.min(TXT.length, n));
+    }
+    function room(t) {
+      ctx.fillStyle = "#E9EDF2"; ctx.fillRect(0, 0, 1080, 1920);
+      // the week passes in the window: day -> dusk -> night -> day (four times, driven by the race)
+      const r = Math.max(0, Math.min(1, (t - at("L6.start")) / (tLate - at("L6.start"))));
+      const ph = (r * 4) % 1, dark = Math.max(0, Math.sin(ph * Math.PI));
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(700, 1250, 300, 230);
+      ctx.fillStyle = "#D6E6F3"; ctx.fillRect(714, 1264, 272, 202);
+      ctx.globalAlpha = r > 0 && r < 1 ? dark : 0; ctx.fillStyle = "#2B3D5C"; ctx.fillRect(714, 1264, 272, 202); ctx.globalAlpha = 1;
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(846, 1264, 8, 202);
+      ctx.fillStyle = "#B7C1CD"; ctx.fillRect(0, 1730, 1080, 14); ctx.fillStyle = "#CBD3DD"; ctx.fillRect(0, 1744, 1080, 176);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      room(t);
+      const shock = t >= tLate - 0.05;
+      Toon.toon(380, 1960, 1.12, t, Object.assign({ pose: shock ? "head" : "idle", expr: shock ? "shock" : "worried", look: 0.5 }, CAST.agent));
+      typed(t);
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    // push in from below (earlier videos: whip-right, push-from-below on lead routing, whip-left)
+    tl.fromTo("#o-all", { y: 1920 }, { y: 0, duration: 0.4, ease: "power3.out" }, 0);
+    tl.fromTo("#o-panel", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.45, ease: "expo.out" }, 0.25);
+    // scrolling the contract by hand: slow, uneven scroll, a highlight per date
+    tl.fromTo("#o-doc", { y: 0 }, { y: -110, duration: 0.8, ease: "power2.inOut" }, at("L6.scrolling"));
+    tl.to("#o-doc", { y: -390, duration: 0.7, ease: "power2.inOut" }, at("L6.contract"));
+    tl.to("#o-doc", { y: -660, duration: 0.6, ease: "power2.inOut" }, at("L6.dates") - 0.1);
+    [["#o-h1", at("L6.a")], ["#o-h2", at("L6.for")], ["#o-h3", at("L6.dates") + 0.45]]
+      .forEach(([id, t]) => tl.fromTo(id, { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power1.inOut" }, t));
+    // sticky notes
+    tl.set("#o-p1", { opacity: 0 }, tNotes); tl.set("#o-p2", { opacity: 1 }, tNotes);
+    [["#o-st1", at("L7.sticky"), -4], ["#o-st2", at("L7.notes"), 3], ["#o-st3", at("L7.screen"), -2]]
+      .forEach(([id, t, r]) => tl.fromTo(id, { opacity: 0, scale: 0.6, rotation: r * 3 }, { opacity: 1, scale: 1, rotation: r, duration: 0.3, ease: "back.out(2)" }, t));
+    // the reminder that never gets set
+    tl.set("#o-p2", { opacity: 0 }, tRem); tl.set("#o-p3", { opacity: 1 }, tRem);
+    tl.fromTo("#o-cur", { opacity: 1 }, { opacity: 0, duration: 0.3, ease: "none", yoyo: true, repeat: 5 }, tRem);
+    tl.fromTo("#o-ns", { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, at("L8.set"));
+    tl.fromTo("#o-late", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, tLate);
+    tl.fromTo("#o-panel", { x: 0 }, { x: 8, duration: 0.05, ease: "none", yoyo: true, repeat: 5 }, tLate);
+    window.__timelines["oldway"] = tl;
+  </script>
+</template>

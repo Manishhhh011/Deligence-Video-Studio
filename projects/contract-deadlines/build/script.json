@@ -1,0 +1,31 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lead_in": 0.4,
+ "gap_line": 0.24,
+ "gap_beat": 0.5,
+ "lines": [
+  {"id": "L1",  "beat": "hook", "say": "You have five deals under contract,", "cap": "You have | 5 deals | under contract,"},
+  {"id": "L2",  "beat": "hook", "say": "and one inspection deadline closes Friday at five.", "cap": "and 1 inspection deadline | closes Friday at 5."},
+  {"id": "L3",  "beat": "hook", "say": "Miss it, and your buyer could lose every repair.", "cap": "Miss it, | and your buyer | could lose | every repair."},
+  {"id": "L4",  "beat": "hook", "say": "So what's watching the clock?", "cap": "So what's watching | the clock?"},
+  {"id": "L5",  "beat": "old",  "say": "Right now, it's you.", "cap": "Right now, | it's you."},
+  {"id": "L6",  "beat": "old",  "say": "Scrolling a forty-page contract for dates.", "cap": "Scrolling | a 40-page contract | for dates."},
+  {"id": "L7",  "beat": "old",  "say": "Sticky notes on the screen.", "cap": "Sticky notes | on the screen."},
+  {"id": "L8",  "beat": "old",  "say": "A reminder you meant to set.", "cap": "A reminder | you meant to set."},
+  {"id": "L9",  "beat": "turn", "say": "Here's the same contract, with the work automated.", "cap": "Here's the same contract, | with the work | automated."},
+  {"id": "L10", "beat": "flow", "say": "The signed contract arrives.", "cap": "The signed contract | arrives."},
+  {"id": "L11", "beat": "flow", "say": "The workflow catches it.", "cap": "The workflow | catches it."},
+  {"id": "L12", "beat": "flow", "say": "It reads every date. Inspection, appraisal, loan, closing.", "cap": "It reads | every date. | Inspection, | appraisal, | loan, closing."},
+  {"id": "L13", "beat": "flow", "say": "It puts each deadline on the calendar, and the deal in the C R M.", "cap": "It puts each deadline | on the calendar, | and the deal | in the CRM."},
+  {"id": "L14", "beat": "flow", "say": "It checks who still has to sign,", "cap": "It checks | who still has to sign,"},
+  {"id": "L15", "beat": "flow", "say": "and sends the repair request out for signatures.", "cap": "and sends | the repair request | out for signatures."},
+  {"id": "L16", "beat": "flow", "say": "Three days out, it reminds the buyer.", "cap": "3 days out, | it reminds the buyer."},
+  {"id": "L17", "beat": "flow", "say": "Still unsigned the day before? It texts you to call.", "cap": "Still unsigned | the day before? | It texts you | to call."},
+  {"id": "L18", "beat": "pay",  "say": "On Wednesday, Nina signs the repair request.", "cap": "On Wednesday, | Nina signs | the repair request."},
+  {"id": "L19", "beat": "pay",  "say": "Two days early.", "cap": "2 days early."},
+  {"id": "L20", "beat": "out",  "say": "The contract sets the dates.", "cap": "The contract | sets the dates."},
+  {"id": "L21", "beat": "out",  "say": "The reminders send themselves.", "cap": "The reminders | send themselves."},
+  {"id": "L22", "beat": "out",  "say": "Your buyer keeps the repairs they negotiated.", "cap": "Your buyer keeps | the repairs | they negotiated."}
+ ]
+}

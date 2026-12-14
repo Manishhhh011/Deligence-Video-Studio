@@ -1,0 +1,23 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    /* vertical: band y 1150-1240, x 48-888 = inside the YouTube Shorts clear band (y 288-1248, x 48-888) */
+    .cap { position: absolute; left: 48px; top: 1150px; width: 840px; height: 90px; text-align: center; overflow: visible; }
+    .cap-in {
+      display: inline-block; font-family: Inter, sans-serif; font-weight: 900; font-size: 60px; line-height: 90px;
+      text-transform: uppercase; letter-spacing: 0.01em; color: #FFFFFF; white-space: nowrap;
+      -webkit-text-stroke: 8px #0F1B2D; paint-order: stroke fill;
+    }
+    .cap-in .k { color: #22D3EE; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    @@GROUPS@@
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    @@JS@@
+    tl.set({}, {}, @@END@@ - 0.01);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

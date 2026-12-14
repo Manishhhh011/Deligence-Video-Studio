@@ -1,0 +1,722 @@
+[
+{
+"text": "You",
+"start": 0.4,
+"end": 0.629
+},
+{
+"text": "have",
+"start": 0.629,
+"end": 0.903
+},
+{
+"text": "5",
+"start": 0.903,
+"end": 1.178
+},
+{
+"text": "deals",
+"start": 1.178,
+"end": 1.498
+},
+{
+"text": "under",
+"start": 1.498,
+"end": 1.818
+},
+{
+"text": "contract,",
+"start": 1.818,
+"end": 2.276
+},
+{
+"text": "and",
+"start": 2.516,
+"end": 2.78
+},
+{
+"text": "1",
+"start": 2.78,
+"end": 3.044
+},
+{
+"text": "inspection",
+"start": 3.044,
+"end": 3.677
+},
+{
+"text": "deadline",
+"start": 3.677,
+"end": 4.205
+},
+{
+"text": "closes",
+"start": 4.205,
+"end": 4.627
+},
+{
+"text": "Friday",
+"start": 4.627,
+"end": 5.049
+},
+{
+"text": "at",
+"start": 5.049,
+"end": 5.26
+},
+{
+"text": "5.",
+"start": 5.26,
+"end": 5.577
+},
+{
+"text": "Miss",
+"start": 5.817,
+"end": 6.045
+},
+{
+"text": "it,",
+"start": 6.045,
+"end": 6.197
+},
+{
+"text": "and",
+"start": 6.357,
+"end": 6.578
+},
+{
+"text": "your",
+"start": 6.578,
+"end": 6.842
+},
+{
+"text": "buyer",
+"start": 6.842,
+"end": 7.151
+},
+{
+"text": "could",
+"start": 7.151,
+"end": 7.46
+},
+{
+"text": "lose",
+"start": 7.46,
+"end": 7.724
+},
+{
+"text": "every",
+"start": 7.724,
+"end": 8.033
+},
+{
+"text": "repair.",
+"start": 8.033,
+"end": 8.386
+},
+{
+"text": "So",
+"start": 8.626,
+"end": 8.801
+},
+{
+"text": "what's",
+"start": 8.801,
+"end": 9.106
+},
+{
+"text": "watching",
+"start": 9.106,
+"end": 9.542
+},
+{
+"text": "the",
+"start": 9.542,
+"end": 9.761
+},
+{
+"text": "clock?",
+"start": 9.761,
+"end": 10.066
+},
+{
+"text": "Right",
+"start": 10.566,
+"end": 10.916
+},
+{
+"text": "now,",
+"start": 10.916,
+"end": 11.167
+},
+{
+"text": "it's",
+"start": 11.167,
+"end": 11.417
+},
+{
+"text": "you.",
+"start": 11.417,
+"end": 11.667
+},
+{
+"text": "Scrolling",
+"start": 11.907,
+"end": 12.49
+},
+{
+"text": "a",
+"start": 12.49,
+"end": 12.65
+},
+{
+"text": "40-page",
+"start": 12.65,
+"end": 13.233
+},
+{
+"text": "contract",
+"start": 13.233,
+"end": 13.763
+},
+{
+"text": "for",
+"start": 13.763,
+"end": 14.029
+},
+{
+"text": "dates.",
+"start": 14.029,
+"end": 14.4
+},
+{
+"text": "Sticky",
+"start": 14.64,
+"end": 14.99
+},
+{
+"text": "notes",
+"start": 14.99,
+"end": 15.297
+},
+{
+"text": "on",
+"start": 15.297,
+"end": 15.472
+},
+{
+"text": "the",
+"start": 15.472,
+"end": 15.691
+},
+{
+"text": "screen.",
+"start": 15.691,
+"end": 16.041
+},
+{
+"text": "A",
+"start": 16.281,
+"end": 16.406
+},
+{
+"text": "reminder",
+"start": 16.406,
+"end": 16.822
+},
+{
+"text": "you",
+"start": 16.822,
+"end": 17.03
+},
+{
+"text": "meant",
+"start": 17.03,
+"end": 17.321
+},
+{
+"text": "to",
+"start": 17.321,
+"end": 17.487
+},
+{
+"text": "set.",
+"start": 17.487,
+"end": 17.695
+},
+{
+"text": "Here's",
+"start": 18.195,
+"end": 18.503
+},
+{
+"text": "the",
+"start": 18.503,
+"end": 18.722
+},
+{
+"text": "same",
+"start": 18.722,
+"end": 18.986
+},
+{
+"text": "contract,",
+"start": 18.986,
+"end": 19.425
+},
+{
+"text": "with",
+"start": 19.825,
+"end": 20.086
+},
+{
+"text": "the",
+"start": 20.086,
+"end": 20.303
+},
+{
+"text": "work",
+"start": 20.303,
+"end": 20.564
+},
+{
+"text": "automated.",
+"start": 20.564,
+"end": 21.043
+},
+{
+"text": "The",
+"start": 21.543,
+"end": 21.785
+},
+{
+"text": "signed",
+"start": 21.785,
+"end": 22.171
+},
+{
+"text": "contract",
+"start": 22.171,
+"end": 22.654
+},
+{
+"text": "arrives.",
+"start": 22.654,
+"end": 23.089
+},
+{
+"text": "The",
+"start": 23.329,
+"end": 23.548
+},
+{
+"text": "workflow",
+"start": 23.548,
+"end": 23.986
+},
+{
+"text": "catches",
+"start": 23.986,
+"end": 24.38
+},
+{
+"text": "it.",
+"start": 24.38,
+"end": 24.555
+},
+{
+"text": "It",
+"start": 24.795,
+"end": 24.953
+},
+{
+"text": "reads",
+"start": 24.953,
+"end": 25.23
+},
+{
+"text": "every",
+"start": 25.23,
+"end": 25.508
+},
+{
+"text": "date.",
+"start": 25.508,
+"end": 25.745
+},
+{
+"text": "Inspection,",
+"start": 26.215,
+"end": 26.915
+},
+{
+"text": "appraisal,",
+"start": 26.915,
+"end": 27.557
+},
+{
+"text": "loan,",
+"start": 27.557,
+"end": 27.908
+},
+{
+"text": "closing.",
+"start": 27.908,
+"end": 28.433
+},
+{
+"text": "It",
+"start": 28.673,
+"end": 28.836
+},
+{
+"text": "puts",
+"start": 28.836,
+"end": 29.08
+},
+{
+"text": "each",
+"start": 29.08,
+"end": 29.324
+},
+{
+"text": "deadline",
+"start": 29.324,
+"end": 29.73
+},
+{
+"text": "on",
+"start": 29.73,
+"end": 29.893
+},
+{
+"text": "the",
+"start": 29.893,
+"end": 30.096
+},
+{
+"text": "calendar,",
+"start": 30.096,
+"end": 30.503
+},
+{
+"text": "and",
+"start": 30.923,
+"end": 31.2
+},
+{
+"text": "the",
+"start": 31.2,
+"end": 31.478
+},
+{
+"text": "deal",
+"start": 31.478,
+"end": 31.81
+},
+{
+"text": "in",
+"start": 31.81,
+"end": 32.032
+},
+{
+"text": "the",
+"start": 32.032,
+"end": 32.31
+},
+{
+"text": "CRM.",
+"start": 32.31,
+"end": 32.587
+},
+{
+"text": "It",
+"start": 32.827,
+"end": 32.987
+},
+{
+"text": "checks",
+"start": 32.987,
+"end": 33.308
+},
+{
+"text": "who",
+"start": 33.308,
+"end": 33.509
+},
+{
+"text": "still",
+"start": 33.509,
+"end": 33.789
+},
+{
+"text": "has",
+"start": 33.789,
+"end": 33.99
+},
+{
+"text": "to",
+"start": 33.99,
+"end": 34.15
+},
+{
+"text": "sign,",
+"start": 34.15,
+"end": 34.391
+},
+{
+"text": "and",
+"start": 34.631,
+"end": 34.863
+},
+{
+"text": "sends",
+"start": 34.863,
+"end": 35.188
+},
+{
+"text": "the",
+"start": 35.188,
+"end": 35.42
+},
+{
+"text": "repair",
+"start": 35.42,
+"end": 35.792
+},
+{
+"text": "request",
+"start": 35.792,
+"end": 36.21
+},
+{
+"text": "out",
+"start": 36.21,
+"end": 36.442
+},
+{
+"text": "for",
+"start": 36.442,
+"end": 36.674
+},
+{
+"text": "signatures.",
+"start": 36.674,
+"end": 37.231
+},
+{
+"text": "3",
+"start": 37.471,
+"end": 37.763
+},
+{
+"text": "days",
+"start": 37.763,
+"end": 38.013
+},
+{
+"text": "out,",
+"start": 38.013,
+"end": 38.221
+},
+{
+"text": "it",
+"start": 38.421,
+"end": 38.605
+},
+{
+"text": "reminds",
+"start": 38.605,
+"end": 39.017
+},
+{
+"text": "the",
+"start": 39.017,
+"end": 39.247
+},
+{
+"text": "buyer.",
+"start": 39.247,
+"end": 39.568
+},
+{
+"text": "Still",
+"start": 39.808,
+"end": 40.122
+},
+{
+"text": "unsigned",
+"start": 40.122,
+"end": 40.571
+},
+{
+"text": "the",
+"start": 40.571,
+"end": 40.795
+},
+{
+"text": "day",
+"start": 40.795,
+"end": 41.019
+},
+{
+"text": "before?",
+"start": 41.019,
+"end": 41.378
+},
+{
+"text": "It",
+"start": 41.768,
+"end": 41.928
+},
+{
+"text": "texts",
+"start": 41.928,
+"end": 42.209
+},
+{
+"text": "you",
+"start": 42.209,
+"end": 42.41
+},
+{
+"text": "to",
+"start": 42.41,
+"end": 42.57
+},
+{
+"text": "call.",
+"start": 42.57,
+"end": 42.811
+},
+{
+"text": "On",
+"start": 43.311,
+"end": 43.49
+},
+{
+"text": "Wednesday,",
+"start": 43.49,
+"end": 43.981
+},
+{
+"text": "Nina",
+"start": 44.251,
+"end": 44.542
+},
+{
+"text": "signs",
+"start": 44.542,
+"end": 44.882
+},
+{
+"text": "the",
+"start": 44.882,
+"end": 45.125
+},
+{
+"text": "repair",
+"start": 45.125,
+"end": 45.514
+},
+{
+"text": "request.",
+"start": 45.514,
+"end": 45.951
+},
+{
+"text": "2",
+"start": 46.191,
+"end": 46.45
+},
+{
+"text": "days",
+"start": 46.45,
+"end": 46.762
+},
+{
+"text": "early.",
+"start": 46.762,
+"end": 47.125
+},
+{
+"text": "The",
+"start": 47.625,
+"end": 47.849
+},
+{
+"text": "contract",
+"start": 47.849,
+"end": 48.298
+},
+{
+"text": "sets",
+"start": 48.298,
+"end": 48.567
+},
+{
+"text": "the",
+"start": 48.567,
+"end": 48.791
+},
+{
+"text": "dates.",
+"start": 48.791,
+"end": 49.105
+},
+{
+"text": "The",
+"start": 49.345,
+"end": 49.585
+},
+{
+"text": "reminders",
+"start": 49.585,
+"end": 50.113
+},
+{
+"text": "send",
+"start": 50.113,
+"end": 50.4
+},
+{
+"text": "themselves.",
+"start": 50.4,
+"end": 50.976
+},
+{
+"text": "Your",
+"start": 51.216,
+"end": 51.498
+},
+{
+"text": "buyer",
+"start": 51.498,
+"end": 51.827
+},
+{
+"text": "keeps",
+"start": 51.827,
+"end": 52.156
+},
+{
+"text": "the",
+"start": 52.156,
+"end": 52.391
+},
+{
+"text": "repairs",
+"start": 52.391,
+"end": 52.814
+},
+{
+"text": "they",
+"start": 52.814,
+"end": 53.096
+},
+{
+"text": "negotiated.",
+"start": 53.096,
+"end": 53.66
+}
+]

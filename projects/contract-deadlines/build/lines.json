@@ -1,0 +1,178 @@
+[
+ {
+  "id": "L1",
+  "beat": "hook",
+  "say": "You have five deals under contract,",
+  "cap": "You have | 5 deals | under contract,",
+  "start": 0.4,
+  "end": 2.276
+ },
+ {
+  "id": "L2",
+  "beat": "hook",
+  "say": "and one inspection deadline closes Friday at five.",
+  "cap": "and 1 inspection deadline | closes Friday at 5.",
+  "start": 2.516,
+  "end": 5.577
+ },
+ {
+  "id": "L3",
+  "beat": "hook",
+  "say": "Miss it, and your buyer could lose every repair.",
+  "cap": "Miss it, | and your buyer | could lose | every repair.",
+  "start": 5.817,
+  "end": 8.386
+ },
+ {
+  "id": "L4",
+  "beat": "hook",
+  "say": "So what's watching the clock?",
+  "cap": "So what's watching | the clock?",
+  "start": 8.626,
+  "end": 10.066
+ },
+ {
+  "id": "L5",
+  "beat": "old",
+  "say": "Right now, it's you.",
+  "cap": "Right now, | it's you.",
+  "start": 10.566,
+  "end": 11.667
+ },
+ {
+  "id": "L6",
+  "beat": "old",
+  "say": "Scrolling a forty-page contract for dates.",
+  "cap": "Scrolling | a 40-page contract | for dates.",
+  "start": 11.907,
+  "end": 14.4
+ },
+ {
+  "id": "L7",
+  "beat": "old",
+  "say": "Sticky notes on the screen.",
+  "cap": "Sticky notes | on the screen.",
+  "start": 14.64,
+  "end": 16.041
+ },
+ {
+  "id": "L8",
+  "beat": "old",
+  "say": "A reminder you meant to set.",
+  "cap": "A reminder | you meant to set.",
+  "start": 16.281,
+  "end": 17.695
+ },
+ {
+  "id": "L9",
+  "beat": "turn",
+  "say": "Here's the same contract, with the work automated.",
+  "cap": "Here's the same contract, | with the work | automated.",
+  "start": 18.195,
+  "end": 21.043
+ },
+ {
+  "id": "L10",
+  "beat": "flow",
+  "say": "The signed contract arrives.",
+  "cap": "The signed contract | arrives.",
+  "start": 21.543,
+  "end": 23.089
+ },
+ {
+  "id": "L11",
+  "beat": "flow",
+  "say": "The workflow catches it.",
+  "cap": "The workflow | catches it.",
+  "start": 23.329,
+  "end": 24.555
+ },
+ {
+  "id": "L12",
+  "beat": "flow",
+  "say": "It reads every date. Inspection, appraisal, loan, closing.",
+  "cap": "It reads | every date. | Inspection, | appraisal, | loan, closing.",
+  "start": 24.795,
+  "end": 28.433
+ },
+ {
+  "id": "L13",
+  "beat": "flow",
+  "say": "It puts each deadline on the calendar, and the deal in the C R M.",
+  "cap": "It puts each deadline | on the calendar, | and the deal | in the CRM.",
+  "start": 28.673,
+  "end": 32.587
+ },
+ {
+  "id": "L14",
+  "beat": "flow",
+  "say": "It checks who still has to sign,",
+  "cap": "It checks | who still has to sign,",
+  "start": 32.827,
+  "end": 34.391
+ },
+ {
+  "id": "L15",
+  "beat": "flow",
+  "say": "and sends the repair request out for signatures.",
+  "cap": "and sends | the repair request | out for signatures.",
+  "start": 34.631,
+  "end": 37.231
+ },
+ {
+  "id": "L16",
+  "beat": "flow",
+  "say": "Three days out, it reminds the buyer.",
+  "cap": "3 days out, | it reminds the buyer.",
+  "start": 37.471,
+  "end": 39.568
+ },
+ {
+  "id": "L17",
+  "beat": "flow",
+  "say": "Still unsigned the day before? It texts you to call.",
+  "cap": "Still unsigned | the day before? | It texts you | to call.",
+  "start": 39.808,
+  "end": 42.811
+ },
+ {
+  "id": "L18",
+  "beat": "pay",
+  "say": "On Wednesday, Nina signs the repair request.",
+  "cap": "On Wednesday, | Nina signs | the repair request.",
+  "start": 43.311,
+  "end": 45.951
+ },
+ {
+  "id": "L19",
+  "beat": "pay",
+  "say": "Two days early.",
+  "cap": "2 days early.",
+  "start": 46.191,
+  "end": 47.125
+ },
+ {
+  "id": "L20",
+  "beat": "out",
+  "say": "The contract sets the dates.",
+  "cap": "The contract | sets the dates.",
+  "start": 47.625,
+  "end": 49.105
+ },
+ {
+  "id": "L21",
+  "beat": "out",
+  "say": "The reminders send themselves.",
+  "cap": "The reminders | send themselves.",
+  "start": 49.345,
+  "end": 50.976
+ },
+ {
+  "id": "L22",
+  "beat": "out",
+  "say": "Your buyer keeps the repairs they negotiated.",
+  "cap": "Your buyer keeps | the repairs | they negotiated.",
+  "start": 51.216,
+  "end": 53.66
+ }
+]

@@ -1,0 +1,78 @@
+<!--
+  Payoff. Wednesday 2:14 PM at the office: the agent, happy, on the phone; the repair request card lands and gets the
+  green "Signed" chip on "signs". On "Two days early" the deadline row shows Fri 5:00 PM and a cyan "2 days early" chip.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #p-all { position: absolute; inset: 0; }
+    #p-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .p-time { position: absolute; left: 48px; top: 300px; width: 840px; text-align: center; }
+    .p-time span { display: inline-flex; align-items: center; gap: 14px; height: 76px; padding: 0 30px; border-radius: 18px; background: #FFFFFF;
+                   font-size: 40px; font-weight: 900; color: #0F1B2D; box-shadow: 0 8px 22px rgba(15, 27, 45, 0.1); }
+    .p-time small { font-size: 22px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    #p-file { position: absolute; left: 48px; top: 430px; width: 840px; height: 560px; background: #FFFFFF; border-radius: 26px; box-shadow: 0 16px 36px rgba(15, 27, 45, 0.13); opacity: 0; }
+    .p-l { position: absolute; left: 36px; top: 30px; font-size: 22px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; white-space: nowrap; }
+    .p-nm { position: absolute; left: 36px; top: 70px; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 50px; color: #0F1B2D; }
+    .p-ln { position: absolute; left: 36px; font-size: 28px; font-weight: 700; color: #3B4757; white-space: nowrap; }
+    #p-sigl { position: absolute; left: 36px; top: 210px; width: 420px; height: 90px; }
+    #p-sigl path { fill: none; stroke: #1C398E; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 600; stroke-dashoffset: 600; }
+    #p-ok { position: absolute; left: 36px; top: 320px; height: 62px; padding: 0 24px; border-radius: 14px; background: #0F7A4E; color: #FFFFFF;
+            font-size: 28px; font-weight: 800; display: flex; align-items: center; gap: 12px; opacity: 0; white-space: nowrap; }
+    #p-dl { position: absolute; left: 36px; top: 420px; width: 768px; height: 100px; border-top: 2px solid #EEF1F5; display: flex; align-items: center; gap: 22px; opacity: 0; }
+    #p-dl span { font-size: 28px; font-weight: 700; color: #3B4757; white-space: nowrap; }
+    #p-early { height: 58px; padding: 0 22px; border-radius: 14px; background: #22D3EE; color: #0F1B2D; font-size: 28px; font-weight: 900; display: flex; align-items: center; white-space: nowrap; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="pay" data-width="1080" data-height="1920">
+    <div id="p-all">
+      <canvas id="p-cv" width="1080" height="1920"></canvas>
+      <div class="p-time" id="p-t1"><span><small>WEDNESDAY</small>2:14 PM</span></div>
+      <div id="p-file">
+        <div class="p-l">EXAMPLE BUYER · REPAIR REQUEST</div>
+        <div class="p-nm">Nina Patel</div>
+        <div class="p-ln" style="top: 148px">8 Harbor Street · roof, water heater, steps</div>
+        <svg id="p-sigl" viewBox="0 0 420 90"><path d="M10 64c24-40 40-52 48-30s-10 40 8 26 30-48 46-40-8 40 14 34 40-30 60-20 28 6 54-8 40-10 60 0M10 82h390"/></svg>
+        <div id="p-ok">✓ Signed · Wed 2:14 PM</div>
+        <div id="p-dl"><span>Deadline · Fri 5:00 PM</span><div id="p-early">2 days early</div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("p-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    function office() {
+      ctx.fillStyle = "#EEF2F6"; ctx.fillRect(0, 0, 1080, 1920);
+      // afternoon window and a plant; desk
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(680, 1220, 320, 260);
+      ctx.fillStyle = "#CFE4F5"; ctx.fillRect(694, 1234, 292, 232);
+      ctx.fillStyle = "#F6E2B0"; ctx.fillRect(694, 1400, 292, 66);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(836, 1234, 8, 232);
+      ctx.fillStyle = "#B26B4A"; ctx.fillRect(880, 1600, 80, 110);
+      ctx.fillStyle = "#4F8A5B"; ctx.beginPath(); ctx.arc(920, 1560, 60, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#B7C1CD"; ctx.fillRect(0, 1730, 1080, 14); ctx.fillStyle = "#CBD3DD"; ctx.fillRect(0, 1744, 1080, 176);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      office();
+      Toon.toon(330, 1960, 1.12, t, Object.assign({ pose: "phone", expr: "happy", look: 0.5, screen: "#FFFFFF" }, CAST.agent));
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    // slide in from the right over the pulled-back canvas
+    tl.fromTo("#p-all", { x: 1080 }, { x: 0, duration: 0.4, ease: "power3.out" }, 0);
+    tl.fromTo("#p-file", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.25);
+    tl.fromTo("#p-sigl path", { strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 0.6, ease: "power2.out" }, at("L18.signs") - 0.1);
+    tl.fromTo("#p-ok", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)", transformOrigin: "0% 50%" }, at("L18.request"));
+    tl.fromTo("#p-dl", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, at("L19.start") - 0.15);
+    tl.fromTo("#p-early", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)", transformOrigin: "0% 50%" }, at("L19.early") - 0.1);
+    window.__timelines["pay"] = tl;
+  </script>
+</template>

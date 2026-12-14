@@ -1,0 +1,92 @@
+<!--
+  Hook: light office, Monday morning. Five example deals under contract land as rows; one (8 Harbor Street) gets the
+  amber "Inspection · Fri 5:00 PM" chip. On "lose every repair" the buyer's repair request greys out and strikes through.
+  The clock card (overlay composition "clock") sits top right and pulses on "the clock". Agent neutral -> worried.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #k-stage { position: absolute; inset: 0; }
+    #k-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #k-head { position: absolute; left: 48px; top: 360px; font-size: 24px; font-weight: 800; letter-spacing: 0.14em; color: #3B4757; opacity: 0; white-space: nowrap; }
+    .k-row { position: absolute; left: 48px; width: 840px; height: 74px; border-radius: 16px; background: #FFFFFF; border: 2px solid #CBD3DD;
+             display: flex; align-items: center; gap: 18px; padding: 0 24px; opacity: 0; box-shadow: 0 6px 16px rgba(15, 27, 45, 0.08); }
+    .k-row svg { width: 34px; height: 34px; flex: none; fill: none; stroke: #3B4757; stroke-width: 2.6; stroke-linejoin: round; }
+    .k-row b { font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 30px; color: #0F1B2D; white-space: nowrap; }
+    .k-row span { font-size: 22px; font-weight: 700; color: #5F6B7A; white-space: nowrap; }
+    #k-r1 { border: 3px solid #0F1B2D; }
+    #k-due { position: absolute; right: 18px; top: 13px; height: 44px; padding: 0 16px; border-radius: 11px; background: #F5A524; color: #0F1B2D;
+             font-size: 23px; font-weight: 900; display: flex; align-items: center; white-space: nowrap; opacity: 0; }
+    #k-rep { position: absolute; left: 48px; top: 866px; width: 840px; height: 270px; border-radius: 22px; background: #FFFFFF;
+             box-shadow: 0 14px 30px rgba(15, 27, 45, 0.14); opacity: 0; }
+    .k-rl { position: absolute; left: 32px; top: 24px; font-size: 21px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; white-space: nowrap; }
+    .k-ri { position: absolute; left: 32px; height: 60px; display: flex; align-items: center; gap: 16px; font-family: 'Sora', Inter, sans-serif;
+            font-weight: 800; font-size: 36px; color: #0F1B2D; white-space: nowrap; }
+    .k-ri i { width: 16px; height: 16px; border-radius: 50%; background: #22D3EE; }
+    .k-strike { position: absolute; left: 28px; height: 5px; background: #F5A524; border-radius: 3px; transform-origin: 0 50%; transform: scaleX(0); }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="k-stage"><canvas id="k-cv" width="1080" height="1920"></canvas></div>
+    <div id="k-head">EXAMPLE DEALS</div>
+    <div class="k-row" id="k-r1" style="top: 424px"><svg viewBox="0 0 34 34"><path d="M3 9h11l3 3h14v17H3z"/></svg><b>8 Harbor Street</b><span>Nina Patel</span><div id="k-due">Inspection · Fri 5:00 PM</div></div>
+    <div class="k-row" id="k-r2" style="top: 512px"><svg viewBox="0 0 34 34"><path d="M3 9h11l3 3h14v17H3z"/></svg><b>Oak Avenue</b></div>
+    <div class="k-row" id="k-r3" style="top: 600px"><svg viewBox="0 0 34 34"><path d="M3 9h11l3 3h14v17H3z"/></svg><b>Pine Court</b></div>
+    <div class="k-row" id="k-r4" style="top: 688px"><svg viewBox="0 0 34 34"><path d="M3 9h11l3 3h14v17H3z"/></svg><b>Lake Road</b></div>
+    <div class="k-row" id="k-r5" style="top: 776px"><svg viewBox="0 0 34 34"><path d="M3 9h11l3 3h14v17H3z"/></svg><b>Elm Street</b></div>
+    <div id="k-rep">
+      <div class="k-rl">REPAIR REQUEST · 8 HARBOR STREET</div>
+      <div class="k-ri" style="top: 74px"><i></i>Roof leak</div>
+      <div class="k-ri" style="top: 140px"><i></i>Water heater</div>
+      <div class="k-ri" style="top: 206px"><i></i>Back steps</div>
+      <div class="k-strike" id="k-s1" style="top: 102px; width: 250px"></div>
+      <div class="k-strike" id="k-s2" style="top: 168px; width: 300px"></div>
+      <div class="k-strike" id="k-s3" style="top: 234px; width: 270px"></div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("k-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    const tWorry = at("L2.inspection");
+    function office() {
+      ctx.fillStyle = "#E9EDF2"; ctx.fillRect(0, 0, 1080, 1920);
+      // window with morning light, a shelf of binders, desk
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(660, 1260, 340, 250);
+      ctx.fillStyle = "#D6E6F3"; ctx.fillRect(676, 1276, 308, 218);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(826, 1276, 8, 218);
+      ctx.fillStyle = "#C3CCD6"; ctx.fillRect(640, 1560, 380, 12);
+      const B = ["#1C398E", "#246033", "#D0D24B", "#731386", "#3B4757", "#1C398E"];
+      B.forEach((c, i) => { ctx.fillStyle = c; ctx.fillRect(660 + i * 52, 1480 - (i % 2) * 10, 40, 80 + (i % 2) * 10); });
+      ctx.fillStyle = "#B7C1CD"; ctx.fillRect(0, 1730, 1080, 14); ctx.fillStyle = "#CBD3DD"; ctx.fillRect(0, 1744, 1080, 176);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      office();
+      Toon.toon(330, 1960, 1.12, t, Object.assign({ pose: "idle", expr: t >= tWorry ? "worried" : "neutral", look: t >= tWorry ? 0.7 : 0.4 }, CAST.agent));
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#k-stage", { scale: 1.05 }, { scale: 1, duration: DUR, ease: "power1.out", transformOrigin: "50% 70%" }, 0);
+    tl.fromTo("#k-head", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 0.2);
+    // five deals land on "five deals"
+    ["#k-r1", "#k-r2", "#k-r3", "#k-r4", "#k-r5"].forEach((id, i) =>
+      tl.fromTo(id, { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out" }, at("L1.5") - 0.1 + i * 0.12));
+    // one inspection deadline: the other four step back, Harbor Street gets the amber chip
+    tl.to(["#k-r2", "#k-r3", "#k-r4", "#k-r5"], { opacity: 0.45, duration: 0.35, ease: "power2.inOut" }, at("L2.1"));
+    tl.fromTo("#k-due", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)", transformOrigin: "100% 50%" }, at("L2.inspection"));
+    tl.fromTo("#k-due", { scale: 1 }, { scale: 1.1, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, transformOrigin: "100% 50%" }, at("L2.friday"));
+    // the repair request, then it slips away on "lose every repair"
+    tl.fromTo("#k-rep", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, at("L3.miss") - 0.1);
+    [["#k-s1", at("L3.lose")], ["#k-s2", at("L3.every")], ["#k-s3", at("L3.repair")]]
+      .forEach(([id, t]) => tl.fromTo(id, { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power2.out" }, t));
+    tl.to(".k-ri", { opacity: 0.45, duration: 0.4, ease: "power2.inOut" }, at("L3.repair") + 0.2);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>
