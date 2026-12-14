@@ -43,3 +43,20 @@ Check this before writing any new script. Never reuse a topic, hook, story situa
 - **Seam object:** the lead card (inbox → old way with racing time → snaps back to 9:12 → dark flood into the canvas)
 - **Transitions:** push from below (old way), clock snap-back + colour flood (turn), slide from right (call), cut (outro)
 - **Voice:** Kokoro am_michael, speed 1.1 · no music (no source available) · **Files:** projects/lead-routing/renders/LeadRouting.mp4
+
+---
+
+## 4. "Inspection deadline, Friday at five" — Contract deadlines (DONE 2026-12-14)
+
+- **Date:** 2026-12-14 · **Title:** Inspection Deadline Friday 5 PM. Who's Watching? #shorts · **YouTube:** https://youtu.be/lNMoG4gQc7w
+- **Format:** vertical Short, 1080×1920, 30 fps, 55 s · toon kit characters
+- **Topic:** Offer and paperwork tracking → contract deadlines found, put on the calendar, signatures chased, reminders sent
+- **Hook:** "You have five deals under contract, and one inspection deadline closes Friday at five. Miss it, and your buyer could lose every repair. So what's watching the clock?" (72 STRONG, The Question)
+- **Story:** Agent (short silver-grey hair, coral jacket) with five example deals; 8 Harbor Street's inspection objection is due Fri 5:00 PM → scrolling a 40-page contract for dates, sticky notes on the screen, a reminder never saved → the clock races Monday → Friday 5:01 PM, "Inspection deadline · passed" (shock).
+- **Workflow steps:** Signed contract → AI read contract dates → add deadlines to calendar → update CRM deal → check signatures → send repair request for signature → remind buyer 3 days before → if still unsigned the day before, text the agent to call
+- **Payoff:** Wed 2:14 PM, Nina Patel (example buyer) signs the repair request, two days before the Fri 5:00 PM deadline.
+- **Ending:** "The contract sets the dates. The reminders send themselves. Your buyer keeps the repairs they negotiated." (agent and Nina outside 8 Harbor Street while a roofer fixes the roof)
+- **Seam objects:** clock card (Mon 9:00 AM → Fri 5:01 PM → spins back) and the signed contract (becomes the first node)
+- **Transitions:** push from below (old way), clock spin-back + iris (turn), slide from right (payoff), fade/scale (outro)
+- **Voice:** Kokoro am_michael, speed 1.1 · no music (no source available) · −16.0 LUFS, true peak −1.6 dBFS · **Files:** projects/contract-deadlines/renders/ContractDeadlines.mp4
+- **Note:** a v1 script on "new listing launch → matched buyers texted" was rejected as a duplicate of the open-house shape; that topic is still unused.
