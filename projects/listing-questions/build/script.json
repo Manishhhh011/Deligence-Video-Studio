@@ -1,0 +1,29 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lead_in": 0.4,
+ "gap_line": 0.24,
+ "gap_beat": 0.5,
+ "lines": [
+  {"id": "L1",  "beat": "hook", "say": "A buyer asks your listing if dogs are allowed.", "cap": "A buyer asks | your listing | if dogs | are allowed."},
+  {"id": "L2",  "beat": "hook", "say": "The answer is on page four.", "cap": "The answer | is on page 4."},
+  {"id": "L3",  "beat": "hook", "say": "You're in a showing until three.", "cap": "You're in a showing | until 3."},
+  {"id": "L4",  "beat": "hook", "say": "How long before you lose her?", "cap": "How long | before you | lose her?"},
+  {"id": "L5",  "beat": "old",  "say": "Later, you open the H O A rules.", "cap": "Later, | you open | the HOA rules."},
+  {"id": "L6",  "beat": "old",  "say": "The disclosure. The floor plan.", "cap": "The disclosure. | The floor plan."},
+  {"id": "L7",  "beat": "old",  "say": "You type a careful reply.", "cap": "You type | a careful reply."},
+  {"id": "L8",  "beat": "old",  "say": "She's already booked another tour.", "cap": "She's already booked | another tour."},
+  {"id": "L9",  "beat": "turn", "say": "Here's the same question, with the work automated.", "cap": "Here's the same question, | with the work | automated."},
+  {"id": "L10", "beat": "flow", "say": "She asks on the listing page.", "cap": "She asks | on the listing page."},
+  {"id": "L11", "beat": "flow", "say": "The workflow catches it.", "cap": "The workflow | catches it."},
+  {"id": "L12", "beat": "flow", "say": "It pulls up the listing's documents. H O A rules, disclosure, floor plan.", "cap": "It pulls up | the listing's documents. | HOA rules, | disclosure, | floor plan."},
+  {"id": "L13", "beat": "flow", "say": "It searches them, and writes the answer, with the page number.", "cap": "It searches them, | and writes the answer, | with the page number."},
+  {"id": "L14", "beat": "flow", "say": "Not in the documents? It doesn't guess. It texts you.", "cap": "Not in | the documents? | It doesn't guess. | It texts you."},
+  {"id": "L15", "beat": "flow", "say": "Then it logs her question in the C R M.", "cap": "Then it logs | her question | in the CRM."},
+  {"id": "L16", "beat": "pay",  "say": "Maya has her answer in seconds.", "cap": "Maya has | her answer | in seconds."},
+  {"id": "L17", "beat": "pay",  "say": "After your showing, one question waits. Can she move in by May?", "cap": "After your showing, | 1 question waits. | Can she move in | by May?"},
+  {"id": "L18", "beat": "out",  "say": "Answers come straight from the listing's documents.", "cap": "Answers come | straight from | the listing's documents."},
+  {"id": "L19", "beat": "out",  "say": "Buyers hear back while they're still interested.", "cap": "Buyers hear back | while they're | still interested."},
+  {"id": "L20", "beat": "out",  "say": "You only get the questions that need you.", "cap": "You only get | the questions | that need you."}
+ ]
+}

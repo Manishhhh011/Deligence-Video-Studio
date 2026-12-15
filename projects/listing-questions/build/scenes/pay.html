@@ -1,0 +1,96 @@
+<!--
+  Payoff. Tue 1:10 PM: Maya's chat on the listing page - her question, and the answer with its source chip
+  "HOA rules · page 4" (EXAMPLE). On "After your showing" the time chip turns to 3:00 PM, the agent (happy, phone)
+  walks out of the showing, and one text waits: "Can we move in by May?" - flagged "Not in the documents".
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #p-all { position: absolute; inset: 0; }
+    #p-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .p-time { position: absolute; left: 48px; top: 300px; width: 840px; text-align: center; }
+    .p-time span { display: inline-flex; align-items: center; gap: 14px; height: 76px; padding: 0 30px; border-radius: 18px; background: #FFFFFF;
+                   font-size: 40px; font-weight: 900; color: #0F1B2D; box-shadow: 0 8px 22px rgba(15, 27, 45, 0.1); }
+    .p-time small { font-size: 22px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    #p-t2 { opacity: 0; }
+    #p-chat { position: absolute; left: 48px; top: 420px; width: 840px; height: 440px; background: #FFFFFF; border-radius: 26px; overflow: hidden;
+              box-shadow: 0 16px 36px rgba(15, 27, 45, 0.13); border: 2px solid #CBD3DD; opacity: 0; }
+    #p-bar { height: 64px; background: #0F1B2D; display: flex; align-items: center; padding: 0 28px; gap: 14px; }
+    #p-bar b { font-size: 22px; font-weight: 900; letter-spacing: 0.12em; color: #FFFFFF; }
+    #p-bar span { font-size: 20px; font-weight: 700; color: #AEB8C6; white-space: nowrap; }
+    .p-b { position: absolute; padding: 18px 26px; font-size: 32px; font-weight: 800; line-height: 42px; white-space: nowrap; }
+    #p-q { right: 28px; top: 92px; background: #E3E9F0; color: #0F1B2D; border-radius: 26px 26px 8px 26px; }
+    #p-a { left: 28px; top: 196px; background: #0F7A4E; color: #FFFFFF; border-radius: 26px 26px 26px 8px; opacity: 0; }
+    #p-a small { display: block; font-size: 22px; font-weight: 700; color: #D7F2E6; line-height: 30px; margin-top: 6px; }
+    #p-srcc { position: absolute; left: 28px; top: 350px; height: 44px; padding: 0 16px; border-radius: 10px; background: #22D3EE; color: #0F1B2D;
+              font-size: 22px; font-weight: 900; display: flex; align-items: center; white-space: nowrap; opacity: 0; }
+    #p-ex { position: absolute; right: 28px; bottom: 22px; font-size: 19px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    #p-txt { position: absolute; left: 48px; top: 890px; width: 840px; height: 230px; background: #FFFFFF; border-radius: 24px; border: 3px solid #0F1B2D;
+             box-shadow: 0 16px 36px rgba(15, 27, 45, 0.18); opacity: 0; }
+    #p-txt small { position: absolute; left: 30px; top: 22px; font-size: 20px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; white-space: nowrap; }
+    #p-txt b { position: absolute; left: 30px; top: 62px; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 44px; color: #0F1B2D; white-space: nowrap; }
+    #p-nf { position: absolute; left: 30px; top: 150px; height: 46px; padding: 0 16px; border-radius: 11px; background: #E3E9F0; color: #3B4757;
+            font-size: 22px; font-weight: 800; display: flex; align-items: center; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="pay" data-width="1080" data-height="1920">
+    <div id="p-all">
+      <canvas id="p-cv" width="1080" height="1920"></canvas>
+      <div class="p-time" id="p-t1"><span><small>TUESDAY</small>1:10 PM</span></div>
+      <div class="p-time" id="p-t2"><span><small>AFTER THE SHOWING</small>3:00 PM</span></div>
+      <div id="p-chat">
+        <div id="p-bar"><b>LISTING PAGE</b><span>14 Willow Lane · chat</span></div>
+        <div class="p-b" id="p-q">Are dogs allowed?</div>
+        <div class="p-b" id="p-a">Yes. Dogs are allowed, up to 2 per home.<small>Answered in seconds</small></div>
+        <div id="p-srcc">Source: HOA rules · page 4</div>
+        <div id="p-ex">EXAMPLE CHAT</div>
+      </div>
+      <div id="p-txt" data-layout-allow-overlap>
+        <small>TEXT · MAYA BROOKS (EXAMPLE BUYER)</small>
+        <b>Can we move in by May?</b>
+        <div id="p-nf">Not in the documents · sent to you</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("p-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    const tOut = at("L17.after") - 0.1;
+    function porch(t) {
+      // outside the showing house: siding, front door ajar, step; sunny afternoon
+      ctx.fillStyle = "#EEF2F6"; ctx.fillRect(0, 0, 1080, 1920);
+      if (t < tOut) return;
+      ctx.fillStyle = "#DCE6EE"; ctx.fillRect(0, 1180, 1080, 560);
+      for (let y = 1200; y < 1740; y += 36) { ctx.fillStyle = "#C9D6E2"; ctx.fillRect(0, y, 1080, 4); }
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(640, 1300, 260, 440);
+      ctx.fillStyle = "#7A4A3A"; ctx.fillRect(660, 1320, 220, 420);
+      ctx.fillStyle = "#5C3528"; ctx.fillRect(660, 1320, 70, 420);
+      ctx.fillStyle = "#B7C1CD"; ctx.fillRect(0, 1730, 1080, 14); ctx.fillStyle = "#CBD3DD"; ctx.fillRect(0, 1744, 1080, 176);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      porch(t);
+      if (t >= tOut) Toon.toon(330, 1960, 1.12, t, Object.assign({ pose: "phone", expr: "happy", look: 0.5, screen: "#FFFFFF" }, CAST.agent));
+      else Toon.toon(330, 1960, 1.12, t, Object.assign({ pose: "phone", expr: "happy", look: -0.4, screen: "#FFFFFF" }, CAST.maya));
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    // slide in from the right over the pulled-back canvas
+    tl.fromTo("#p-all", { x: 1080 }, { x: 0, duration: 0.4, ease: "power3.out" }, 0);
+    tl.fromTo("#p-chat", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.2);
+    tl.fromTo("#p-a", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)", transformOrigin: "0% 100%" }, at("L16.seconds") - 0.3);
+    tl.fromTo("#p-srcc", { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, at("L16.seconds") + 0.1);
+    // after the showing: 3:00 PM, the agent steps out, one question waits
+    tl.to("#p-t1", { opacity: 0, duration: 0.2, ease: "power2.in" }, tOut);
+    tl.fromTo("#p-t2", { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, tOut + 0.15);
+    tl.fromTo("#p-txt", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, at("L17.1") - 0.05);
+    window.__timelines["pay"] = tl;
+  </script>
+</template>

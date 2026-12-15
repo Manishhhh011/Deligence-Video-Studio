@@ -1,0 +1,116 @@
+<!--
+  Hook: the agent is mid-showing in another house (lower half). Up top, the example listing page for 14 Willow Lane;
+  Maya's question bubble "Are dogs allowed?" pops in. On "page four" the HOA rules page slides in with the answer line
+  highlighted. On "until three" a chip "In a showing until 3:00 PM" lands. On "lose her" the bubble gets an amber
+  "Unanswered" tag. The clock card (overlay "clock") sits top right. Agent neutral -> worried.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #k-stage { position: absolute; inset: 0; }
+    #k-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #k-page { position: absolute; left: 48px; top: 430px; width: 560px; height: 460px; background: #FFFFFF; border-radius: 26px; overflow: hidden;
+              border: 2px solid #CBD3DD; box-shadow: 0 16px 36px rgba(15, 27, 45, 0.14); opacity: 0; }
+    #k-bar { height: 64px; background: #0F1B2D; display: flex; align-items: center; padding: 0 26px; gap: 12px; }
+    #k-bar b { font-size: 22px; font-weight: 900; letter-spacing: 0.12em; color: #FFFFFF; }
+    #k-bar span { font-size: 20px; font-weight: 700; color: #AEB8C6; white-space: nowrap; }
+    #k-img { position: absolute; left: 26px; top: 84px; width: 508px; height: 200px; border-radius: 16px; background: #CFE4F5; overflow: hidden; }
+    #k-img svg { width: 508px; height: 200px; }
+    #k-addr { position: absolute; left: 26px; top: 298px; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 40px; color: #0F1B2D; white-space: nowrap; }
+    #k-meta { position: absolute; left: 26px; top: 352px; font-size: 24px; font-weight: 700; color: #3B4757; white-space: nowrap; }
+    .k-gl { position: absolute; left: 26px; height: 14px; border-radius: 7px; background: #DDE3EA; }
+    #k-ex1 { position: absolute; left: 26px; bottom: 22px; font-size: 19px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    #k-doc { position: absolute; left: 500px; top: 470px; width: 380px; height: 470px; background: #FFFFFF; border-radius: 22px; overflow: hidden;
+             border: 2px solid #CBD3DD; box-shadow: 0 18px 36px rgba(15, 27, 45, 0.18); opacity: 0; }
+    #k-dbar { height: 58px; background: #3B4757; display: flex; align-items: center; justify-content: space-between; padding: 0 22px; }
+    #k-dbar b { font-size: 19px; font-weight: 900; letter-spacing: 0.1em; color: #FFFFFF; }
+    #k-dbar span { font-size: 19px; font-weight: 800; color: #FFFFFF; }
+    .k-dl { position: absolute; left: 24px; height: 12px; border-radius: 6px; background: #DDE3EA; }
+    #k-hl { position: absolute; left: 14px; top: 214px; width: 352px; height: 92px; border-radius: 10px; background: #FCE7B8; transform-origin: 0 50%; transform: scaleX(0); }
+    #k-ans { position: absolute; left: 24px; top: 222px; width: 330px; font-size: 27px; font-weight: 800; line-height: 38px; color: #0F1B2D; }
+    #k-ex2 { position: absolute; right: 24px; top: 412px; font-size: 18px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    #k-q { position: absolute; left: 96px; top: 850px; width: 500px; height: 176px; background: #FFFFFF; border-radius: 30px 30px 30px 8px;
+           border: 3px solid #0F1B2D; box-shadow: 0 18px 36px rgba(15, 27, 45, 0.2); opacity: 0; }
+    #k-who { position: absolute; left: 30px; top: 22px; font-size: 19px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; white-space: nowrap; }
+    #k-qt { position: absolute; left: 30px; top: 60px; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 46px; color: #0F1B2D; white-space: nowrap; }
+    #k-un { position: absolute; left: 30px; top: 124px; height: 38px; padding: 0 14px; border-radius: 10px; background: #F5A524; color: #0F1B2D;
+            font-size: 21px; font-weight: 900; display: flex; align-items: center; white-space: nowrap; opacity: 0; }
+    #k-busy { position: absolute; left: 48px; top: 1058px; height: 64px; padding: 0 24px; border-radius: 16px; background: #0F1B2D; color: #FFFFFF;
+              font-size: 28px; font-weight: 800; display: flex; align-items: center; gap: 14px; white-space: nowrap; opacity: 0; }
+    #k-busy i { width: 14px; height: 14px; border-radius: 50%; background: #F5A524; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="k-stage"><canvas id="k-cv" width="1080" height="1920"></canvas></div>
+    <div id="k-page">
+      <div id="k-bar"><b>EXAMPLE LISTING</b><span>Website</span></div>
+      <div id="k-img"><svg viewBox="0 25 508 200" preserveAspectRatio="xMidYMid slice">
+        <rect x="0" y="190" width="508" height="60" fill="#A6C98F"/>
+        <rect x="120" y="96" width="270" height="110" fill="#F2E6D3"/>
+        <path d="M100 100L255 30l155 70z" fill="#6E4E3E"/>
+        <rect x="232" y="140" width="46" height="66" fill="#1C398E"/>
+        <rect x="146" y="124" width="56" height="46" fill="#A9C2D8"/><rect x="308" y="124" width="56" height="46" fill="#A9C2D8"/>
+        <path d="M0 214h508" stroke="#FFFFFF" stroke-width="6" stroke-dasharray="4 14"/>
+      </svg></div>
+      <div id="k-addr">14 Willow Lane</div>
+      <div id="k-meta">3 bed · 2 bath · back yard</div>
+      
+    </div>
+    <div id="k-doc" data-layout-allow-overlap>
+      <div id="k-dbar"><b>HOA RULES</b><span>page 4</span></div>
+      <div class="k-dl" style="top: 90px; width: 300px"></div><div class="k-dl" style="top: 120px; width: 270px"></div>
+      <div class="k-dl" style="top: 150px; width: 310px"></div><div class="k-dl" style="top: 180px; width: 220px"></div>
+      <div id="k-hl"></div>
+      <div id="k-ans">Dogs allowed · up to 2 per home</div>
+      <div class="k-dl" style="top: 330px; width: 300px"></div><div class="k-dl" style="top: 360px; width: 260px"></div>
+      <div id="k-ex2">EXAMPLE DOCUMENT</div>
+    </div>
+    <div id="k-q" data-layout-allow-overlap>
+      <div id="k-who">EXAMPLE BUYER · MAYA BROOKS</div>
+      <div id="k-qt">Are dogs allowed?</div>
+      <div id="k-un">Unanswered</div>
+    </div>
+    <div id="k-busy"><i></i>In a showing until 3:00 PM</div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("k-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    const tWorry = at("L3.showing");
+    function showingRoom() {
+      // another home's living room (the showing): warm wall, big window, sofa, lamp
+      ctx.fillStyle = "#EFE7DA"; ctx.fillRect(0, 0, 1080, 1920);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(620, 1240, 380, 300);
+      ctx.fillStyle = "#D6E6F3"; ctx.fillRect(636, 1256, 348, 268);
+      ctx.fillStyle = "#A6C98F"; ctx.fillRect(636, 1450, 348, 74);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(806, 1256, 8, 268);
+      ctx.fillStyle = "#8C6F5A"; ctx.fillRect(600, 1640, 440, 110);
+      ctx.fillStyle = "#A6876F"; ctx.beginPath(); ctx.roundRect(580, 1580, 480, 90, 30); ctx.fill();
+      ctx.fillStyle = "#C9B79F"; ctx.fillRect(0, 1730, 1080, 14); ctx.fillStyle = "#D8CBB8"; ctx.fillRect(0, 1744, 1080, 176);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      showingRoom();
+      Toon.toon(330, 1960, 1.12, t, Object.assign({ pose: t >= tWorry ? "phone" : "idle", expr: t >= at("L4.how") ? "worried" : "neutral",
+        look: 0.5, screen: "#FFFFFF" }, CAST.agent));
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#k-stage", { scale: 1.05 }, { scale: 1, duration: DUR, ease: "power1.out", transformOrigin: "50% 70%" }, 0);
+    tl.fromTo("#k-page", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.15);
+    tl.fromTo("#k-q", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.8)", transformOrigin: "0% 100%" }, at("L1.dogs") - 0.15);
+    // the answer is right there, on page four
+    tl.fromTo("#k-doc", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, at("L2.page") - 0.2);
+    tl.fromTo("#k-hl", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power2.out" }, at("L2.4"));
+    tl.fromTo("#k-busy", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out" }, at("L3.showing"));
+    tl.fromTo("#k-busy", { scale: 1 }, { scale: 1.08, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, transformOrigin: "0% 50%" }, at("L3.3"));
+    tl.fromTo("#k-un", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)", transformOrigin: "0% 50%" }, at("L4.lose"));
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

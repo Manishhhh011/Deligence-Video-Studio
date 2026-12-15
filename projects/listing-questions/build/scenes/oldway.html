@@ -1,0 +1,145 @@
+<!--
+  Old way. After the showing, in the car with a laptop: the agent opens the HOA rules, then the disclosure, then the
+  floor plan (tabs switch on each word, pages scroll by hand). Then a reply typed slowly (~9 chars/s) with a stall.
+  The clock card (overlay) races Tue 1:10 PM -> 3:05 PM. On "booked" Maya's message lands ("we booked a tour
+  elsewhere", EXAMPLE) and the amber "Unanswered · 1 h 55 m" bar. Agent worried -> shock.
+-->
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #o-all { position: absolute; inset: 0; background: #E9EDF2; }
+    #o-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #o-panel { position: absolute; left: 48px; top: 440px; width: 840px; height: 560px; background: #FFFFFF; border-radius: 26px; overflow: hidden;
+               box-shadow: 0 16px 36px rgba(15, 27, 45, 0.14); border: 2px solid #CBD3DD; }
+    .o-p { position: absolute; inset: 0; opacity: 0; }
+    #o-p1 { opacity: 1; }
+    .o-tabs { position: relative; z-index: 2; height: 72px; background: #0F1B2D; display: flex; align-items: flex-end; padding: 0 16px; gap: 8px; }
+    .o-tab { height: 54px; padding: 0 20px; border-radius: 12px 12px 0 0; background: #2B3A50; color: #AEB8C6; font-size: 21px; font-weight: 800;
+             display: flex; align-items: center; white-space: nowrap; }
+    .o-tab.on { background: #FFFFFF; color: #0F1B2D; }
+    .o-doc { position: absolute; left: 0; top: 72px; width: 840px; height: 1400px; opacity: 0; }
+    .o-gl { position: absolute; left: 44px; height: 14px; border-radius: 7px; background: #DDE3EA; }
+    .o-hd { position: absolute; left: 44px; top: 34px; font-size: 26px; font-weight: 900; color: #0F1B2D; white-space: nowrap; }
+    .o-fp { position: absolute; left: 44px; top: 90px; width: 600px; height: 330px; border: 5px solid #3B4757; }
+    .o-fp i { position: absolute; background: #3B4757; }
+    .o-bar { position: relative; z-index: 2; height: 72px; background: #0F1B2D; color: #FFFFFF; display: flex; align-items: center; padding: 0 32px; gap: 18px; }
+    .o-bar b { font-size: 28px; font-weight: 900; letter-spacing: 0.1em; }
+    .o-bar span { font-size: 24px; font-weight: 700; color: #AEB8C6; white-space: nowrap; }
+    .o-f { position: absolute; left: 32px; width: 776px; }
+    .o-f label { display: block; font-size: 21px; font-weight: 800; letter-spacing: 0.1em; color: #5F6B7A; }
+    .o-in { margin-top: 8px; border: 2px solid #CBD3DD; border-radius: 12px; padding: 14px 18px; font-size: 30px; font-weight: 600; color: #0F1B2D; line-height: 40px; }
+    .o-in.one { height: 66px; padding: 0 18px; display: flex; align-items: center; white-space: nowrap; overflow: hidden; }
+    #o-body { height: 190px; }
+    .o-cur { display: inline-block; width: 3px; height: 34px; background: #0F1B2D; margin-left: 2px; vertical-align: middle; }
+    .o-ex { position: absolute; right: 30px; bottom: 22px; font-size: 20px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    #o-msg { position: absolute; left: 48px; top: 760px; width: 640px; height: 170px; background: #FFFFFF; border-radius: 30px 30px 30px 8px; border: 3px solid #0F1B2D;
+             box-shadow: 0 18px 36px rgba(15, 27, 45, 0.22); opacity: 0; }
+    #o-msg small { position: absolute; left: 30px; top: 22px; font-size: 19px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; white-space: nowrap; }
+    #o-msg div { position: absolute; left: 30px; top: 58px; width: 590px; font-family: Inter, sans-serif; font-size: 32px; font-weight: 800; line-height: 42px; color: #0F1B2D; }
+    #o-late { position: absolute; left: 48px; top: 1030px; width: 840px; height: 104px; border-radius: 22px; background: #F5A524; color: #0F1B2D;
+              display: flex; align-items: center; justify-content: center; gap: 16px; font-size: 38px; font-weight: 900; opacity: 0; white-space: nowrap;
+              box-shadow: 0 14px 30px rgba(15, 27, 45, 0.2); }
+  </style>
+  <div id="root" data-composition-id="oldway" data-width="1080" data-height="1920">
+    <div id="o-all">
+      <canvas id="o-cv" width="1080" height="1920"></canvas>
+      <div id="o-panel">
+        <div class="o-p" id="o-p1">
+          <div class="o-doc" id="o-d1">
+            <div class="o-hd">HOA Rules · 14 Willow Lane</div>
+            <div class="o-gl" style="top: 96px; width: 700px"></div><div class="o-gl" style="top: 132px; width: 640px"></div><div class="o-gl" style="top: 168px; width: 690px"></div>
+            <div class="o-gl" style="top: 204px; width: 520px"></div><div class="o-gl" style="top: 240px; width: 700px"></div><div class="o-gl" style="top: 276px; width: 650px"></div>
+            <div class="o-gl" style="top: 312px; width: 690px"></div><div class="o-gl" style="top: 348px; width: 610px"></div><div class="o-gl" style="top: 384px; width: 720px"></div>
+            <div class="o-gl" style="top: 420px; width: 560px"></div><div class="o-gl" style="top: 456px; width: 700px"></div><div class="o-gl" style="top: 492px; width: 640px"></div>
+            <div class="o-gl" style="top: 528px; width: 690px"></div><div class="o-gl" style="top: 564px; width: 600px"></div><div class="o-gl" style="top: 600px; width: 700px"></div>
+          </div>
+          <div class="o-doc" id="o-d2">
+            <div class="o-hd">Seller disclosure</div>
+            <div class="o-gl" style="top: 96px; width: 660px"></div><div class="o-gl" style="top: 132px; width: 700px"></div><div class="o-gl" style="top: 168px; width: 540px"></div>
+            <div class="o-gl" style="top: 204px; width: 690px"></div><div class="o-gl" style="top: 240px; width: 620px"></div><div class="o-gl" style="top: 276px; width: 700px"></div>
+            <div class="o-gl" style="top: 312px; width: 580px"></div><div class="o-gl" style="top: 348px; width: 690px"></div><div class="o-gl" style="top: 384px; width: 650px"></div>
+            <div class="o-gl" style="top: 420px; width: 700px"></div><div class="o-gl" style="top: 456px; width: 560px"></div><div class="o-gl" style="top: 492px; width: 680px"></div>
+          </div>
+          <div class="o-doc" id="o-d3">
+            <div class="o-hd">Floor plan</div>
+            <div class="o-fp"><i style="left: 240px; top: 0; width: 5px; height: 200px"></i><i style="left: 0; top: 200px; width: 420px; height: 5px"></i>
+              <i style="left: 420px; top: 120px; width: 5px; height: 210px"></i></div>
+          </div>
+          <div class="o-tabs"><div class="o-tab" id="o-t1">HOA Rules</div><div class="o-tab" id="o-t2">Disclosure</div><div class="o-tab" id="o-t3">Floor plan</div></div>
+          <div class="o-ex">EXAMPLE DOCUMENTS</div>
+        </div>
+        <div class="o-p" id="o-p2">
+          <div class="o-bar"><b>EMAIL</b><span>Reply to Maya Brooks</span></div>
+          <div class="o-f" style="top: 100px"><label>SUBJECT</label><div class="o-in one">Re: 14 Willow Lane</div></div>
+          <div class="o-f" style="top: 220px"><label>MESSAGE</label><div class="o-in" id="o-body"><span id="o-ty"></span><span class="o-cur" id="o-cur"></span></div></div>
+        </div>
+      </div>
+      <div id="o-msg" data-layout-allow-overlap><small>EXAMPLE BUYER · MAYA BROOKS</small><div>Thanks! We booked a tour somewhere else.</div></div>
+      <div id="o-late">Unanswered · 1 h 55 m</div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("o-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    const tType = at("L7.you") - 0.1, tLate = at("L8.booked");
+    // hand typing: ~9 chars/s, with a stall in the middle; never finished
+    const TXT = "Hi Maya, I checked the HOA rules and dogs are", ty0 = tType + 0.2, stallAt = 16, stall = 0.6;
+    const ety = document.getElementById("o-ty");
+    function typed(t) {
+      let n = Math.max(0, Math.floor((t - ty0) * 9));
+      if (n > stallAt) { const extra = (t - ty0) - stallAt / 9; n = stallAt + Math.max(0, Math.floor((extra - stall) * 9)); }
+      ety.textContent = TXT.slice(0, Math.min(TXT.length, n));
+    }
+    function car() {
+      // inside the car, parked: windshield with street, dashboard, steering wheel
+      ctx.fillStyle = "#E9EDF2"; ctx.fillRect(0, 0, 1080, 1920);
+      ctx.fillStyle = "#CFE4F5"; ctx.beginPath(); ctx.roundRect(40, 1200, 1000, 360, 40); ctx.fill();
+      ctx.fillStyle = "#A6C98F"; ctx.fillRect(40, 1460, 1000, 100);
+      ctx.fillStyle = "#E8DCC8"; ctx.fillRect(640, 1330, 260, 140);
+      ctx.fillStyle = "#6E4E3E"; ctx.beginPath(); ctx.moveTo(620, 1336); ctx.lineTo(770, 1260); ctx.lineTo(920, 1336); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = "#3B4757"; ctx.fillRect(0, 1540, 1080, 40);
+      ctx.fillStyle = "#2B3A50"; ctx.fillRect(0, 1760, 1080, 160);
+      ctx.strokeStyle = "#1F2A3A"; ctx.lineWidth = 26; ctx.beginPath(); ctx.arc(880, 1800, 150, Math.PI * 1.05, Math.PI * 1.95); ctx.stroke();
+    }
+    function laptop() {
+      ctx.fillStyle = "#AEB8C6"; ctx.beginPath(); ctx.moveTo(150, 1850); ctx.lineTo(610, 1850); ctx.lineTo(660, 1920); ctx.lineTo(100, 1920); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = "#C9D2DC"; ctx.beginPath(); ctx.roundRect(170, 1712, 420, 146, 12); ctx.fill();
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      car();
+      const shock = t >= tLate - 0.05;
+      Toon.toon(380, 1980, 1.06, t, Object.assign({ pose: shock ? "head" : "idle", expr: shock ? "shock" : "worried", look: 0.2 }, CAST.agent));
+      if (!shock) laptop();
+      typed(t);
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    // whip in from the right (contract deadlines pushed from below)
+    tl.fromTo("#o-all", { x: 1080 }, { x: 0, duration: 0.4, ease: "power3.out" }, 0);
+    tl.fromTo("#o-panel", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.45, ease: "expo.out" }, 0.25);
+    // three documents, one tab each, scrolled by hand
+    const D = [["#o-d1", "#o-t1", at("L5.you") - 0.1], ["#o-d2", "#o-t2", at("L6.disclosure") - 0.1], ["#o-d3", "#o-t3", at("L6.floor") - 0.1]];
+    D.forEach(([d, tab, t], i) => {
+      tl.set(d, { opacity: 1 }, t); tl.set(tab, { backgroundColor: "#FFFFFF", color: "#0F1B2D" }, t);
+      if (i > 0) { tl.set(D[i - 1][0], { opacity: 0 }, t); tl.set(D[i - 1][1], { backgroundColor: "#2B3A50", color: "#AEB8C6" }, t); }
+    });
+    tl.fromTo("#o-d1", { y: 0 }, { y: -160, duration: 0.9, ease: "power2.inOut" }, at("L5.hoa") + 0.3);
+    tl.fromTo("#o-d2", { y: 0 }, { y: -120, duration: 0.6, ease: "power2.inOut" }, at("L6.disclosure") + 0.1);
+    // the reply, typed by hand
+    tl.set("#o-p1", { opacity: 0 }, tType); tl.set("#o-p2", { opacity: 1 }, tType);
+    tl.fromTo("#o-cur", { opacity: 1 }, { opacity: 0, duration: 0.3, ease: "none", yoyo: true, repeat: 5 }, tType);
+    // too late
+    tl.fromTo("#o-msg", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)", transformOrigin: "0% 100%" }, tLate - 0.1);
+    tl.fromTo("#o-late", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, tLate + 0.15);
+    tl.fromTo("#o-panel", { x: 0 }, { x: 8, duration: 0.05, ease: "none", yoyo: true, repeat: 5 }, tLate);
+    window.__timelines["oldway"] = tl;
+  </script>
+</template>

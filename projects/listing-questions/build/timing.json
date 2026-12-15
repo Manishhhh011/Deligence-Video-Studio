@@ -1,0 +1,1258 @@
+{
+ "scenes": [
+  [
+   "hook",
+   0.0,
+   8.549999999999999,
+   1,
+   0
+  ],
+  [
+   "oldway",
+   8.229999999999999,
+   17.189999999999998,
+   2,
+   1
+  ],
+  [
+   "flow",
+   16.79,
+   39.56,
+   3,
+   0
+  ],
+  [
+   "pay",
+   39.11,
+   44.550000000000004,
+   4,
+   1
+  ],
+  [
+   "outro",
+   44.1,
+   52.84,
+   5,
+   0
+  ],
+  [
+   "clock",
+   0.0,
+   20.54,
+   8,
+   2
+  ]
+ ],
+ "anchors": {
+  "L1.start": 0.4,
+  "L1.end": 2.987,
+  "L2.start": 3.227,
+  "L2.end": 4.832,
+  "L3.start": 5.072,
+  "L3.end": 6.574,
+  "L4.start": 6.814,
+  "L4.end": 8.328,
+  "L5.start": 8.828,
+  "L5.end": 10.85,
+  "L6.start": 11.09,
+  "L6.end": 12.894,
+  "L7.start": 13.134,
+  "L7.end": 14.697,
+  "L8.start": 14.937,
+  "L8.end": 16.535,
+  "L9.start": 17.035,
+  "L9.end": 19.832,
+  "L10.start": 20.332,
+  "L10.end": 21.96,
+  "L11.start": 22.2,
+  "L11.end": 23.426,
+  "L12.start": 23.666,
+  "L12.end": 28.433,
+  "L13.start": 28.673,
+  "L13.end": 31.839,
+  "L14.start": 32.079,
+  "L14.end": 34.994,
+  "L15.start": 35.234,
+  "L15.end": 37.621,
+  "L16.start": 38.121,
+  "L16.end": 39.882,
+  "L17.start": 40.122,
+  "L17.end": 43.897,
+  "L18.start": 44.397,
+  "L18.end": 46.878,
+  "L19.start": 47.118,
+  "L19.end": 49.274,
+  "L20.start": 49.514,
+  "L20.end": 51.538,
+  "L1.a": 0.4,
+  "L1.buyer": 0.541,
+  "L1.asks": 0.87,
+  "L1.your": 1.153,
+  "L1.listing": 1.435,
+  "L1.if": 1.858,
+  "L1.dogs": 2.046,
+  "L1.are": 2.328,
+  "L1.allowed": 2.564,
+  "L2.the": 3.227,
+  "L2.answer": 3.47,
+  "L2.is": 3.859,
+  "L2.on": 4.054,
+  "L2.page": 4.248,
+  "L2.4": 4.54,
+  "L3.youre": 5.072,
+  "L3.in": 5.356,
+  "L3.a": 5.519,
+  "L3.showing": 5.64,
+  "L3.until": 6.006,
+  "L3.3": 6.29,
+  "L4.how": 6.814,
+  "L4.long": 7.03,
+  "L4.before": 7.29,
+  "L4.you": 7.636,
+  "L4.lose": 7.852,
+  "L4.her": 8.112,
+  "L5.later": 8.828,
+  "L5.you": 9.53,
+  "L5.open": 9.766,
+  "L5.the": 10.049,
+  "L5.hoa": 10.284,
+  "L5.rules": 10.52,
+  "L6.the": 11.09,
+  "L6.disclosure": 11.322,
+  "L6.floor": 12.27,
+  "L6.plan": 12.606,
+  "L7.you": 13.134,
+  "L7.type": 13.395,
+  "L7.a": 13.707,
+  "L7.careful": 13.863,
+  "L7.reply": 14.332,
+  "L8.shes": 14.937,
+  "L8.already": 15.189,
+  "L8.booked": 15.568,
+  "L8.another": 15.904,
+  "L8.tour": 16.283,
+  "L9.heres": 17.035,
+  "L9.the": 17.34,
+  "L9.same": 17.558,
+  "L9.question": 17.819,
+  "L9.with": 18.585,
+  "L9.work": 19.075,
+  "L9.automated": 19.342,
+  "L10.she": 20.332,
+  "L10.asks": 20.565,
+  "L10.on": 20.844,
+  "L10.the": 21.03,
+  "L10.listing": 21.262,
+  "L10.page": 21.681,
+  "L11.the": 22.2,
+  "L11.workflow": 22.419,
+  "L11.catches": 22.857,
+  "L11.it": 23.251,
+  "L12.it": 23.666,
+  "L12.pulls": 23.806,
+  "L12.up": 24.052,
+  "L12.the": 24.193,
+  "L12.listings": 24.368,
+  "L12.documents": 24.72,
+  "L12.hoa": 25.246,
+  "L12.rules": 25.677,
+  "L12.disclosure": 26.28,
+  "L12.floor": 27.313,
+  "L12.plan": 27.916,
+  "L13.it": 28.673,
+  "L13.searches": 28.832,
+  "L13.them": 29.23,
+  "L13.and": 29.469,
+  "L13.writes": 29.668,
+  "L13.the": 29.986,
+  "L13.answer": 30.185,
+  "L13.with": 30.863,
+  "L13.page": 31.292,
+  "L13.number": 31.527,
+  "L14.not": 32.079,
+  "L14.in": 32.301,
+  "L14.the": 32.479,
+  "L14.documents": 32.701,
+  "L14.it": 33.449,
+  "L14.doesnt": 33.601,
+  "L14.guess": 33.904,
+  "L14.texts": 34.443,
+  "L14.you": 34.764,
+  "L15.then": 35.234,
+  "L15.it": 35.552,
+  "L15.logs": 35.764,
+  "L15.her": 36.083,
+  "L15.question": 36.348,
+  "L15.in": 36.878,
+  "L15.the": 37.091,
+  "L15.crm": 37.356,
+  "L16.maya": 38.121,
+  "L16.has": 38.407,
+  "L16.her": 38.645,
+  "L16.answer": 38.883,
+  "L16.in": 39.263,
+  "L16.seconds": 39.454,
+  "L17.after": 40.122,
+  "L17.your": 40.461,
+  "L17.showing": 40.751,
+  "L17.1": 41.186,
+  "L17.question": 41.428,
+  "L17.waits": 41.911,
+  "L17.can": 42.62,
+  "L17.she": 42.84,
+  "L17.move": 43.06,
+  "L17.in": 43.325,
+  "L17.by": 43.501,
+  "L17.may": 43.677,
+  "L18.answers": 44.397,
+  "L18.come": 44.789,
+  "L18.straight": 45.05,
+  "L18.from": 45.485,
+  "L18.the": 45.746,
+  "L18.listings": 45.964,
+  "L18.documents": 46.399,
+  "L19.buyers": 47.118,
+  "L19.hear": 47.437,
+  "L19.back": 47.677,
+  "L19.while": 47.917,
+  "L19.theyre": 48.196,
+  "L19.still": 48.515,
+  "L19.interested": 48.795,
+  "L20.you": 49.514,
+  "L20.only": 49.721,
+  "L20.get": 49.968,
+  "L20.the": 50.175,
+  "L20.questions": 50.381,
+  "L20.that": 50.836,
+  "L20.need": 51.084,
+  "cut_old": 8.53,
+  "cut_turn": 16.79,
+  "cut_pay": 39.11,
+  "cut_outro": 44.1,
+  "END": 52.84
+ },
+ "words": [
+  {
+   "line": "L1",
+   "text": "A",
+   "start": 0.4,
+   "end": 0.541,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "buyer",
+   "start": 0.541,
+   "end": 0.87,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "asks",
+   "start": 0.87,
+   "end": 1.153,
+   "brk": true
+  },
+  {
+   "line": "L1",
+   "text": "your",
+   "start": 1.153,
+   "end": 1.435,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "listing",
+   "start": 1.435,
+   "end": 1.858,
+   "brk": true
+  },
+  {
+   "line": "L1",
+   "text": "if",
+   "start": 1.858,
+   "end": 2.046,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "dogs",
+   "start": 2.046,
+   "end": 2.328,
+   "brk": true
+  },
+  {
+   "line": "L1",
+   "text": "are",
+   "start": 2.328,
+   "end": 2.564,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "allowed.",
+   "start": 2.564,
+   "end": 2.987,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "The",
+   "start": 3.227,
+   "end": 3.47,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "answer",
+   "start": 3.47,
+   "end": 3.859,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "is",
+   "start": 3.859,
+   "end": 4.054,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "on",
+   "start": 4.054,
+   "end": 4.248,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "page",
+   "start": 4.248,
+   "end": 4.54,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "4.",
+   "start": 4.54,
+   "end": 4.832,
+   "brk": true
+  },
+  {
+   "line": "L3",
+   "text": "You're",
+   "start": 5.072,
+   "end": 5.356,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "in",
+   "start": 5.356,
+   "end": 5.519,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "a",
+   "start": 5.519,
+   "end": 5.64,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "showing",
+   "start": 5.64,
+   "end": 6.006,
+   "brk": true
+  },
+  {
+   "line": "L3",
+   "text": "until",
+   "start": 6.006,
+   "end": 6.29,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "3.",
+   "start": 6.29,
+   "end": 6.574,
+   "brk": true
+  },
+  {
+   "line": "L4",
+   "text": "How",
+   "start": 6.814,
+   "end": 7.03,
+   "brk": false
+  },
+  {
+   "line": "L4",
+   "text": "long",
+   "start": 7.03,
+   "end": 7.29,
+   "brk": true
+  },
+  {
+   "line": "L4",
+   "text": "before",
+   "start": 7.29,
+   "end": 7.636,
+   "brk": false
+  },
+  {
+   "line": "L4",
+   "text": "you",
+   "start": 7.636,
+   "end": 7.852,
+   "brk": true
+  },
+  {
+   "line": "L4",
+   "text": "lose",
+   "start": 7.852,
+   "end": 8.112,
+   "brk": false
+  },
+  {
+   "line": "L4",
+   "text": "her?",
+   "start": 8.112,
+   "end": 8.328,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "Later,",
+   "start": 8.828,
+   "end": 9.48,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "you",
+   "start": 9.53,
+   "end": 9.766,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "open",
+   "start": 9.766,
+   "end": 10.049,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "the",
+   "start": 10.049,
+   "end": 10.284,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "HOA",
+   "start": 10.284,
+   "end": 10.52,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "rules.",
+   "start": 10.52,
+   "end": 10.85,
+   "brk": true
+  },
+  {
+   "line": "L6",
+   "text": "The",
+   "start": 11.09,
+   "end": 11.322,
+   "brk": false
+  },
+  {
+   "line": "L6",
+   "text": "disclosure.",
+   "start": 11.322,
+   "end": 11.88,
+   "brk": true
+  },
+  {
+   "line": "L6",
+   "text": "The",
+   "start": 12.03,
+   "end": 12.27,
+   "brk": false
+  },
+  {
+   "line": "L6",
+   "text": "floor",
+   "start": 12.27,
+   "end": 12.606,
+   "brk": false
+  },
+  {
+   "line": "L6",
+   "text": "plan.",
+   "start": 12.606,
+   "end": 12.894,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "You",
+   "start": 13.134,
+   "end": 13.395,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "type",
+   "start": 13.395,
+   "end": 13.707,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "a",
+   "start": 13.707,
+   "end": 13.863,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "careful",
+   "start": 13.863,
+   "end": 14.332,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "reply.",
+   "start": 14.332,
+   "end": 14.697,
+   "brk": true
+  },
+  {
+   "line": "L8",
+   "text": "She's",
+   "start": 14.937,
+   "end": 15.189,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "already",
+   "start": 15.189,
+   "end": 15.568,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "booked",
+   "start": 15.568,
+   "end": 15.904,
+   "brk": true
+  },
+  {
+   "line": "L8",
+   "text": "another",
+   "start": 15.904,
+   "end": 16.283,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "tour.",
+   "start": 16.283,
+   "end": 16.535,
+   "brk": true
+  },
+  {
+   "line": "L9",
+   "text": "Here's",
+   "start": 17.035,
+   "end": 17.34,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "the",
+   "start": 17.34,
+   "end": 17.558,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "same",
+   "start": 17.558,
+   "end": 17.819,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "question,",
+   "start": 17.819,
+   "end": 18.255,
+   "brk": true
+  },
+  {
+   "line": "L9",
+   "text": "with",
+   "start": 18.585,
+   "end": 18.852,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "the",
+   "start": 18.852,
+   "end": 19.075,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "work",
+   "start": 19.075,
+   "end": 19.342,
+   "brk": true
+  },
+  {
+   "line": "L9",
+   "text": "automated.",
+   "start": 19.342,
+   "end": 19.832,
+   "brk": true
+  },
+  {
+   "line": "L10",
+   "text": "She",
+   "start": 20.332,
+   "end": 20.565,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "asks",
+   "start": 20.565,
+   "end": 20.844,
+   "brk": true
+  },
+  {
+   "line": "L10",
+   "text": "on",
+   "start": 20.844,
+   "end": 21.03,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "the",
+   "start": 21.03,
+   "end": 21.262,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "listing",
+   "start": 21.262,
+   "end": 21.681,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "page.",
+   "start": 21.681,
+   "end": 21.96,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "The",
+   "start": 22.2,
+   "end": 22.419,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "workflow",
+   "start": 22.419,
+   "end": 22.857,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "catches",
+   "start": 22.857,
+   "end": 23.251,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "it.",
+   "start": 23.251,
+   "end": 23.426,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "It",
+   "start": 23.666,
+   "end": 23.806,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "pulls",
+   "start": 23.806,
+   "end": 24.052,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "up",
+   "start": 24.052,
+   "end": 24.193,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "the",
+   "start": 24.193,
+   "end": 24.368,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "listing's",
+   "start": 24.368,
+   "end": 24.72,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "documents.",
+   "start": 24.72,
+   "end": 25.106,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "HOA",
+   "start": 25.246,
+   "end": 25.677,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "rules,",
+   "start": 25.677,
+   "end": 26.28,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "disclosure,",
+   "start": 26.28,
+   "end": 27.313,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "floor",
+   "start": 27.313,
+   "end": 27.916,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "plan.",
+   "start": 27.916,
+   "end": 28.433,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "It",
+   "start": 28.673,
+   "end": 28.832,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "searches",
+   "start": 28.832,
+   "end": 29.23,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "them,",
+   "start": 29.23,
+   "end": 29.469,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "and",
+   "start": 29.469,
+   "end": 29.668,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "writes",
+   "start": 29.668,
+   "end": 29.986,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "the",
+   "start": 29.986,
+   "end": 30.185,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "answer,",
+   "start": 30.185,
+   "end": 30.503,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "with",
+   "start": 30.863,
+   "end": 31.097,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "the",
+   "start": 31.097,
+   "end": 31.292,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "page",
+   "start": 31.292,
+   "end": 31.527,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "number.",
+   "start": 31.527,
+   "end": 31.839,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "Not",
+   "start": 32.079,
+   "end": 32.301,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "in",
+   "start": 32.301,
+   "end": 32.479,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "the",
+   "start": 32.479,
+   "end": 32.701,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "documents?",
+   "start": 32.701,
+   "end": 33.189,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "It",
+   "start": 33.449,
+   "end": 33.601,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "doesn't",
+   "start": 33.601,
+   "end": 33.904,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "guess.",
+   "start": 33.904,
+   "end": 34.169,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "It",
+   "start": 34.259,
+   "end": 34.443,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "texts",
+   "start": 34.443,
+   "end": 34.764,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "you.",
+   "start": 34.764,
+   "end": 34.994,
+   "brk": true
+  },
+  {
+   "line": "L15",
+   "text": "Then",
+   "start": 35.234,
+   "end": 35.552,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "it",
+   "start": 35.552,
+   "end": 35.764,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "logs",
+   "start": 35.764,
+   "end": 36.083,
+   "brk": true
+  },
+  {
+   "line": "L15",
+   "text": "her",
+   "start": 36.083,
+   "end": 36.348,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "question",
+   "start": 36.348,
+   "end": 36.878,
+   "brk": true
+  },
+  {
+   "line": "L15",
+   "text": "in",
+   "start": 36.878,
+   "end": 37.091,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "the",
+   "start": 37.091,
+   "end": 37.356,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "CRM.",
+   "start": 37.356,
+   "end": 37.621,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "Maya",
+   "start": 38.121,
+   "end": 38.407,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "has",
+   "start": 38.407,
+   "end": 38.645,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "her",
+   "start": 38.645,
+   "end": 38.883,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "answer",
+   "start": 38.883,
+   "end": 39.263,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "in",
+   "start": 39.263,
+   "end": 39.454,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "seconds.",
+   "start": 39.454,
+   "end": 39.882,
+   "brk": true
+  },
+  {
+   "line": "L17",
+   "text": "After",
+   "start": 40.122,
+   "end": 40.461,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "your",
+   "start": 40.461,
+   "end": 40.751,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "showing,",
+   "start": 40.751,
+   "end": 41.186,
+   "brk": true
+  },
+  {
+   "line": "L17",
+   "text": "1",
+   "start": 41.186,
+   "end": 41.428,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "question",
+   "start": 41.428,
+   "end": 41.911,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "waits.",
+   "start": 41.911,
+   "end": 42.25,
+   "brk": true
+  },
+  {
+   "line": "L17",
+   "text": "Can",
+   "start": 42.62,
+   "end": 42.84,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "she",
+   "start": 42.84,
+   "end": 43.06,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "move",
+   "start": 43.06,
+   "end": 43.325,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "in",
+   "start": 43.325,
+   "end": 43.501,
+   "brk": true
+  },
+  {
+   "line": "L17",
+   "text": "by",
+   "start": 43.501,
+   "end": 43.677,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "May?",
+   "start": 43.677,
+   "end": 43.897,
+   "brk": true
+  },
+  {
+   "line": "L18",
+   "text": "Answers",
+   "start": 44.397,
+   "end": 44.789,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "come",
+   "start": 44.789,
+   "end": 45.05,
+   "brk": true
+  },
+  {
+   "line": "L18",
+   "text": "straight",
+   "start": 45.05,
+   "end": 45.485,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "from",
+   "start": 45.485,
+   "end": 45.746,
+   "brk": true
+  },
+  {
+   "line": "L18",
+   "text": "the",
+   "start": 45.746,
+   "end": 45.964,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "listing's",
+   "start": 45.964,
+   "end": 46.399,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "documents.",
+   "start": 46.399,
+   "end": 46.878,
+   "brk": true
+  },
+  {
+   "line": "L19",
+   "text": "Buyers",
+   "start": 47.118,
+   "end": 47.437,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "hear",
+   "start": 47.437,
+   "end": 47.677,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "back",
+   "start": 47.677,
+   "end": 47.917,
+   "brk": true
+  },
+  {
+   "line": "L19",
+   "text": "while",
+   "start": 47.917,
+   "end": 48.196,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "they're",
+   "start": 48.196,
+   "end": 48.515,
+   "brk": true
+  },
+  {
+   "line": "L19",
+   "text": "still",
+   "start": 48.515,
+   "end": 48.795,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "interested.",
+   "start": 48.795,
+   "end": 49.274,
+   "brk": true
+  },
+  {
+   "line": "L20",
+   "text": "You",
+   "start": 49.514,
+   "end": 49.721,
+   "brk": false
+  },
+  {
+   "line": "L20",
+   "text": "only",
+   "start": 49.721,
+   "end": 49.968,
+   "brk": false
+  },
+  {
+   "line": "L20",
+   "text": "get",
+   "start": 49.968,
+   "end": 50.175,
+   "brk": true
+  },
+  {
+   "line": "L20",
+   "text": "the",
+   "start": 50.175,
+   "end": 50.381,
+   "brk": false
+  },
+  {
+   "line": "L20",
+   "text": "questions",
+   "start": 50.381,
+   "end": 50.836,
+   "brk": true
+  },
+  {
+   "line": "L20",
+   "text": "that",
+   "start": 50.836,
+   "end": 51.084,
+   "brk": false
+  },
+  {
+   "line": "L20",
+   "text": "need",
+   "start": 51.084,
+   "end": 51.331,
+   "brk": false
+  },
+  {
+   "line": "L20",
+   "text": "you.",
+   "start": 51.331,
+   "end": 51.538,
+   "brk": true
+  }
+ ]
+}
