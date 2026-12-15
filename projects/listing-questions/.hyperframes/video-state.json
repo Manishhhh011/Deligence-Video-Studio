@@ -1052,5 +1052,16 @@
       ]
     },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "829cb5a3-e31f-4b5a-ae69-e512f9b5c88b",
+      "completedAt": 1797311400103,
+      "output": "/home/user/Deligence-Video-Studio/projects/listing-questions/renders/ListingQuestionsRaw.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
 }
