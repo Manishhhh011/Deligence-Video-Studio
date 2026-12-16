@@ -1,0 +1,93 @@
+<!--
+  Hook: early-morning kitchen. The property manager (coffee mug, lower third) and three tenant texts stacking up top:
+  Unit 1A closet door (squeaky), Unit 2C hallway bulb, Unit 3B water under the kitchen sink (photo). On "costs you a
+  floor" the leak card gets an amber "Leak · unread" tag. The clock card (overlay "clock") sits top right.
+  Manager neutral -> worried.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #k-stage { position: absolute; inset: 0; }
+    #k-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #k-head { position: absolute; left: 48px; top: 318px; height: 68px; padding: 0 24px; border-radius: 16px; background: #0F1B2D; color: #FFFFFF;
+              display: flex; align-items: center; gap: 14px; font-size: 24px; font-weight: 900; letter-spacing: 0.12em; white-space: nowrap; opacity: 0; }
+    #k-head span { height: 38px; min-width: 38px; padding: 0 10px; border-radius: 19px; background: #22D3EE; color: #0F1B2D; display: flex; align-items: center;
+                   justify-content: center; font-size: 22px; letter-spacing: 0; }
+    .k-m { position: absolute; left: 48px; width: 840px; height: 170px; background: #FFFFFF; border-radius: 24px; border: 2px solid #CBD3DD;
+           box-shadow: 0 14px 30px rgba(15, 27, 45, 0.13); opacity: 0; }
+    .k-who { position: absolute; left: 30px; top: 24px; font-size: 19px; font-weight: 800; letter-spacing: 0.12em; color: #5F6B7A; white-space: nowrap; }
+    .k-tm { position: absolute; right: 30px; top: 24px; font-size: 21px; font-weight: 800; color: #3B4757; white-space: nowrap; }
+    .k-tx { position: absolute; left: 30px; top: 66px; font-size: 36px; font-weight: 800; color: #0F1B2D; white-space: nowrap; }
+    #k-m3 { border: 3px solid #0F1B2D; }
+    #k-ph { position: absolute; right: 26px; top: 58px; width: 150px; height: 96px; border-radius: 12px; overflow: hidden; background: #DCE3EA; }
+    #k-ph svg { width: 150px; height: 96px; }
+    #k-m3 .k-tm { right: 196px; }
+    #k-un { position: absolute; left: 30px; top: 118px; height: 38px; padding: 0 14px; border-radius: 10px; background: #F5A524; color: #0F1B2D;
+            font-size: 21px; font-weight: 900; display: flex; align-items: center; white-space: nowrap; opacity: 0; }
+    #k-m3 .k-tx { top: 58px; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="k-stage"><canvas id="k-cv" width="1080" height="1920"></canvas></div>
+    <div id="k-head">TENANT TEXTS <span>3</span></div>
+    <div class="k-m" id="k-m1" style="top: 440px">
+      <div class="k-who">UNIT 1A · EXAMPLE TENANT</div><div class="k-tm">6:48 AM</div>
+      <div class="k-tx">The closet door squeaks again.</div>
+    </div>
+    <div class="k-m" id="k-m2" style="top: 630px">
+      <div class="k-who">UNIT 2C · EXAMPLE TENANT</div><div class="k-tm">7:01 AM</div>
+      <div class="k-tx">The hallway bulb is out.</div>
+    </div>
+    <div class="k-m" id="k-m3" style="top: 820px">
+      <div class="k-who">UNIT 3B · EXAMPLE TENANT</div><div class="k-tm">7:02 AM</div>
+      <div class="k-tx">Water under the sink!</div>
+      <div id="k-ph"><svg viewBox="0 0 150 96">
+        <rect x="0" y="0" width="150" height="96" fill="#E7DCCB"/>
+        <rect x="14" y="10" width="122" height="62" rx="4" fill="#FFFFFF" stroke="#8C99A8" stroke-width="3"/>
+        <path d="M75 10v62" stroke="#8C99A8" stroke-width="3"/>
+        <path d="M52 22v20h-14M98 22v20h14" stroke="#7A8794" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="75" cy="84" rx="64" ry="11" fill="#5AA6E0"/>
+        <ellipse cx="60" cy="58" rx="5" ry="8" fill="#5AA6E0"/>
+      </svg></div>
+      <div id="k-un">Leak · unread</div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("k-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    function kitchen() {
+      // early-morning kitchen at home: pale wall, window with sunrise, upper cabinet, counter line
+      ctx.fillStyle = "#F4EEE4"; ctx.fillRect(0, 0, 1080, 1920);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(610, 1250, 400, 330);
+      const sky = ctx.createLinearGradient(0, 1266, 0, 1564); sky.addColorStop(0, "#BFD8EE"); sky.addColorStop(1, "#F7D9B0");
+      ctx.fillStyle = sky; ctx.fillRect(626, 1266, 368, 298);
+      ctx.fillStyle = "#F2B66B"; ctx.beginPath(); ctx.arc(900, 1530, 46, Math.PI, 0); ctx.fill();
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(806, 1266, 8, 298);
+      ctx.fillStyle = "#D7C7B0"; ctx.fillRect(0, 1700, 1080, 30);
+      ctx.fillStyle = "#E6DACA"; ctx.fillRect(0, 1730, 1080, 190);
+      ctx.fillStyle = "#C9B79F"; for (let x = 0; x < 1080; x += 270) ctx.fillRect(x, 1730, 4, 190);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      kitchen();
+      Toon.toon(330, 1960, 1.12, t, Object.assign({ pose: "mug", expr: t >= at("L3.which") ? "worried" : "neutral", look: 0.6 }, CAST.manager));
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    tl.fromTo("#k-stage", { scale: 1.05 }, { scale: 1, duration: DUR, ease: "power1.out", transformOrigin: "50% 70%" }, 0);
+    tl.fromTo("#k-head", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, at("L1.texts") - 0.2);
+    const M = [["#k-m1", at("L2.squeaky") - 0.15], ["#k-m2", at("L2.dead") - 0.15], ["#k-m3", at("L2.leak") - 0.15]];
+    M.forEach(([id, t]) => tl.fromTo(id, { opacity: 0, y: 30, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "expo.out" }, t));
+    // the leak is at the bottom of the pile
+    tl.fromTo("#k-un", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)", transformOrigin: "0% 50%" }, at("L3.floor"));
+    tl.fromTo("#k-m3", { x: 0 }, { x: 8, duration: 0.05, ease: "none", yoyo: true, repeat: 5, immediateRender: false }, at("L3.floor"));
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

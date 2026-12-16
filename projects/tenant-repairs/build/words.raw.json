@@ -1,0 +1,742 @@
+[
+{
+"text": "You",
+"start": 0.4,
+"end": 0.631
+},
+{
+"text": "get",
+"start": 0.631,
+"end": 0.861
+},
+{
+"text": "3",
+"start": 0.861,
+"end": 1.184
+},
+{
+"text": "tenant",
+"start": 1.184,
+"end": 1.553
+},
+{
+"text": "texts",
+"start": 1.553,
+"end": 1.876
+},
+{
+"text": "before",
+"start": 1.876,
+"end": 2.245
+},
+{
+"text": "8",
+"start": 2.245,
+"end": 2.568
+},
+{
+"text": "AM.",
+"start": 2.568,
+"end": 2.752
+},
+{
+"text": "A",
+"start": 2.992,
+"end": 3.134
+},
+{
+"text": "squeaky",
+"start": 3.134,
+"end": 3.559
+},
+{
+"text": "door,",
+"start": 3.559,
+"end": 3.842
+},
+{
+"text": "a",
+"start": 3.942,
+"end": 4.08
+},
+{
+"text": "dead",
+"start": 4.08,
+"end": 4.356
+},
+{
+"text": "bulb,",
+"start": 4.356,
+"end": 4.632
+},
+{
+"text": "and",
+"start": 4.882,
+"end": 5.067
+},
+{
+"text": "a",
+"start": 5.067,
+"end": 5.179
+},
+{
+"text": "leak",
+"start": 5.179,
+"end": 5.401
+},
+{
+"text": "under",
+"start": 5.401,
+"end": 5.661
+},
+{
+"text": "the",
+"start": 5.661,
+"end": 5.846
+},
+{
+"text": "sink.",
+"start": 5.846,
+"end": 6.069
+},
+{
+"text": "Which",
+"start": 6.309,
+"end": 6.591
+},
+{
+"text": "one",
+"start": 6.591,
+"end": 6.792
+},
+{
+"text": "costs",
+"start": 6.792,
+"end": 7.074
+},
+{
+"text": "you",
+"start": 7.074,
+"end": 7.275
+},
+{
+"text": "a",
+"start": 7.275,
+"end": 7.396
+},
+{
+"text": "floor",
+"start": 7.396,
+"end": 7.678
+},
+{
+"text": "before",
+"start": 7.678,
+"end": 8.0
+},
+{
+"text": "you",
+"start": 8.0,
+"end": 8.202
+},
+{
+"text": "see",
+"start": 8.202,
+"end": 8.403
+},
+{
+"text": "it?",
+"start": 8.403,
+"end": 8.564
+},
+{
+"text": "Today,",
+"start": 9.064,
+"end": 9.373
+},
+{
+"text": "they",
+"start": 9.373,
+"end": 9.638
+},
+{
+"text": "sit",
+"start": 9.638,
+"end": 9.859
+},
+{
+"text": "in",
+"start": 9.859,
+"end": 10.036
+},
+{
+"text": "one",
+"start": 10.036,
+"end": 10.257
+},
+{
+"text": "thread.",
+"start": 10.257,
+"end": 10.61
+},
+{
+"text": "At",
+"start": 10.85,
+"end": 11.003
+},
+{
+"text": "noon",
+"start": 11.003,
+"end": 11.232
+},
+{
+"text": "you",
+"start": 11.232,
+"end": 11.423
+},
+{
+"text": "reach",
+"start": 11.423,
+"end": 11.69
+},
+{
+"text": "the",
+"start": 11.69,
+"end": 11.881
+},
+{
+"text": "leak,",
+"start": 11.881,
+"end": 12.11
+},
+{
+"text": "and",
+"start": 12.51,
+"end": 12.73
+},
+{
+"text": "start",
+"start": 12.73,
+"end": 13.039
+},
+{
+"text": "calling",
+"start": 13.039,
+"end": 13.436
+},
+{
+"text": "plumbers.",
+"start": 13.436,
+"end": 13.877
+},
+{
+"text": "Voicemail.",
+"start": 14.117,
+"end": 14.73
+},
+{
+"text": "Voicemail.",
+"start": 14.73,
+"end": 15.343
+},
+{
+"text": "Here's",
+"start": 15.843,
+"end": 16.126
+},
+{
+"text": "the",
+"start": 16.126,
+"end": 16.327
+},
+{
+"text": "same",
+"start": 16.327,
+"end": 16.57
+},
+{
+"text": "morning,",
+"start": 16.57,
+"end": 16.933
+},
+{
+"text": "with",
+"start": 17.273,
+"end": 17.54
+},
+{
+"text": "the",
+"start": 17.54,
+"end": 17.763
+},
+{
+"text": "work",
+"start": 17.763,
+"end": 18.03
+},
+{
+"text": "automated.",
+"start": 18.03,
+"end": 18.52
+},
+{
+"text": "A",
+"start": 19.02,
+"end": 19.183
+},
+{
+"text": "tenant",
+"start": 19.183,
+"end": 19.618
+},
+{
+"text": "texts.",
+"start": 19.618,
+"end": 19.998
+},
+{
+"text": "The",
+"start": 20.238,
+"end": 20.457
+},
+{
+"text": "workflow",
+"start": 20.457,
+"end": 20.895
+},
+{
+"text": "catches",
+"start": 20.895,
+"end": 21.289
+},
+{
+"text": "it.",
+"start": 21.289,
+"end": 21.464
+},
+{
+"text": "It",
+"start": 21.704,
+"end": 21.924
+},
+{
+"text": "finds",
+"start": 21.924,
+"end": 22.309
+},
+{
+"text": "the",
+"start": 22.309,
+"end": 22.584
+},
+{
+"text": "unit",
+"start": 22.584,
+"end": 22.915
+},
+{
+"text": "in",
+"start": 22.915,
+"end": 23.135
+},
+{
+"text": "the",
+"start": 23.135,
+"end": 23.41
+},
+{
+"text": "CRM.",
+"start": 23.41,
+"end": 23.685
+},
+{
+"text": "It",
+"start": 23.925,
+"end": 24.083
+},
+{
+"text": "reads",
+"start": 24.083,
+"end": 24.359
+},
+{
+"text": "the",
+"start": 24.359,
+"end": 24.557
+},
+{
+"text": "text",
+"start": 24.557,
+"end": 24.794
+},
+{
+"text": "and",
+"start": 24.794,
+"end": 24.991
+},
+{
+"text": "the",
+"start": 24.991,
+"end": 25.189
+},
+{
+"text": "photo.",
+"start": 25.189,
+"end": 25.465
+},
+{
+"text": "Urgent,",
+"start": 25.885,
+"end": 26.325
+},
+{
+"text": "plumbing.",
+"start": 26.425,
+"end": 26.909
+},
+{
+"text": "It",
+"start": 27.149,
+"end": 27.313
+},
+{
+"text": "sends",
+"start": 27.313,
+"end": 27.601
+},
+{
+"text": "the",
+"start": 27.601,
+"end": 27.806
+},
+{
+"text": "tenant",
+"start": 27.806,
+"end": 28.135
+},
+{
+"text": "your",
+"start": 28.135,
+"end": 28.381
+},
+{
+"text": "shut-off",
+"start": 28.381,
+"end": 28.751
+},
+{
+"text": "steps",
+"start": 28.751,
+"end": 29.039
+},
+{
+"text": "for",
+"start": 29.039,
+"end": 29.244
+},
+{
+"text": "that",
+"start": 29.244,
+"end": 29.491
+},
+{
+"text": "sink.",
+"start": 29.491,
+"end": 29.737
+},
+{
+"text": "It",
+"start": 29.977,
+"end": 30.172
+},
+{
+"text": "books",
+"start": 30.172,
+"end": 30.512
+},
+{
+"text": "the",
+"start": 30.512,
+"end": 30.756
+},
+{
+"text": "on-call",
+"start": 30.756,
+"end": 31.145
+},
+{
+"text": "plumber's",
+"start": 31.145,
+"end": 31.632
+},
+{
+"text": "first",
+"start": 31.632,
+"end": 31.973
+},
+{
+"text": "open",
+"start": 31.973,
+"end": 32.265
+},
+{
+"text": "slot,",
+"start": 32.265,
+"end": 32.557
+},
+{
+"text": "and",
+"start": 32.997,
+"end": 33.209
+},
+{
+"text": "texts",
+"start": 33.209,
+"end": 33.505
+},
+{
+"text": "the",
+"start": 33.505,
+"end": 33.716
+},
+{
+"text": "tenant",
+"start": 33.716,
+"end": 34.055
+},
+{
+"text": "the",
+"start": 34.055,
+"end": 34.266
+},
+{
+"text": "time.",
+"start": 34.266,
+"end": 34.52
+},
+{
+"text": "The",
+"start": 34.76,
+"end": 34.949
+},
+{
+"text": "door",
+"start": 34.949,
+"end": 35.176
+},
+{
+"text": "and",
+"start": 35.176,
+"end": 35.364
+},
+{
+"text": "the",
+"start": 35.364,
+"end": 35.553
+},
+{
+"text": "bulb?",
+"start": 35.553,
+"end": 35.78
+},
+{
+"text": "Scheduled",
+"start": 36.17,
+"end": 36.753
+},
+{
+"text": "for",
+"start": 36.753,
+"end": 37.018
+},
+{
+"text": "Thursday.",
+"start": 37.018,
+"end": 37.548
+},
+{
+"text": "And",
+"start": 37.788,
+"end": 38.002
+},
+{
+"text": "all",
+"start": 38.002,
+"end": 38.217
+},
+{
+"text": "3",
+"start": 38.217,
+"end": 38.517
+},
+{
+"text": "are",
+"start": 38.517,
+"end": 38.732
+},
+{
+"text": "logged.",
+"start": 38.732,
+"end": 39.075
+},
+{
+"text": "By",
+"start": 39.575,
+"end": 40.003
+},
+{
+"text": "7:20,",
+"start": 40.003,
+"end": 41.395
+},
+{
+"text": "the",
+"start": 41.515,
+"end": 41.525
+},
+{
+"text": "water",
+"start": 41.525,
+"end": 41.538
+},
+{
+"text": "is",
+"start": 41.538,
+"end": 41.545
+},
+{
+"text": "off,",
+"start": 41.545,
+"end": 41.555
+},
+{
+"text": "and",
+"start": 41.895,
+"end": 42.085
+},
+{
+"text": "a",
+"start": 42.085,
+"end": 42.2
+},
+{
+"text": "plumber",
+"start": 42.2,
+"end": 42.542
+},
+{
+"text": "is",
+"start": 42.542,
+"end": 42.695
+},
+{
+"text": "on",
+"start": 42.695,
+"end": 42.847
+},
+{
+"text": "the",
+"start": 42.847,
+"end": 43.038
+},
+{
+"text": "way.",
+"start": 43.038,
+"end": 43.228
+},
+{
+"text": "Urgent",
+"start": 43.728,
+"end": 44.112
+},
+{
+"text": "repairs",
+"start": 44.112,
+"end": 44.544
+},
+{
+"text": "jump",
+"start": 44.544,
+"end": 44.832
+},
+{
+"text": "the",
+"start": 44.832,
+"end": 45.072
+},
+{
+"text": "line.",
+"start": 45.072,
+"end": 45.36
+},
+{
+"text": "Small",
+"start": 45.6,
+"end": 45.942
+},
+{
+"text": "ones",
+"start": 45.942,
+"end": 46.235
+},
+{
+"text": "get",
+"start": 46.235,
+"end": 46.479
+},
+{
+"text": "a",
+"start": 46.479,
+"end": 46.626
+},
+{
+"text": "time",
+"start": 46.626,
+"end": 46.919
+},
+{
+"text": "slot.",
+"start": 46.919,
+"end": 47.212
+},
+{
+"text": "And",
+"start": 47.452,
+"end": 47.694
+},
+{
+"text": "no",
+"start": 47.694,
+"end": 47.888
+},
+{
+"text": "request",
+"start": 47.888,
+"end": 48.325
+},
+{
+"text": "gets",
+"start": 48.325,
+"end": 48.616
+},
+{
+"text": "lost",
+"start": 48.616,
+"end": 48.907
+},
+{
+"text": "in",
+"start": 48.907,
+"end": 49.101
+},
+{
+"text": "a",
+"start": 49.101,
+"end": 49.246
+},
+{
+"text": "thread.",
+"start": 49.246,
+"end": 49.634
+}
+]

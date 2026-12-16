@@ -1,0 +1,154 @@
+[
+ {
+  "id": "L1",
+  "beat": "hook",
+  "say": "You get three tenant texts before eight A M.",
+  "cap": "You get | 3 tenant texts | before 8 AM.",
+  "start": 0.4,
+  "end": 2.752
+ },
+ {
+  "id": "L2",
+  "beat": "hook",
+  "say": "A squeaky door, a dead bulb, and a leak under the sink.",
+  "cap": "A squeaky door, | a dead bulb, | and a leak | under the sink.",
+  "start": 2.992,
+  "end": 6.069
+ },
+ {
+  "id": "L3",
+  "beat": "hook",
+  "say": "Which one costs you a floor before you see it?",
+  "cap": "Which one | costs you | a floor | before you see it?",
+  "start": 6.309,
+  "end": 8.564
+ },
+ {
+  "id": "L4",
+  "beat": "old",
+  "say": "Today, they sit in one thread.",
+  "cap": "Today, | they sit | in one thread.",
+  "start": 9.064,
+  "end": 10.61
+ },
+ {
+  "id": "L5",
+  "beat": "old",
+  "say": "At noon you reach the leak, and start calling plumbers.",
+  "cap": "At noon | you reach | the leak, | and start | calling plumbers.",
+  "start": 10.85,
+  "end": 13.877
+ },
+ {
+  "id": "L6",
+  "beat": "old",
+  "say": "Voicemail. Voicemail.",
+  "cap": "Voicemail. | Voicemail.",
+  "start": 14.117,
+  "end": 15.343
+ },
+ {
+  "id": "L7",
+  "beat": "turn",
+  "say": "Here's the same morning, with the work automated.",
+  "cap": "Here's | the same morning, | with the work | automated.",
+  "start": 15.843,
+  "end": 18.52
+ },
+ {
+  "id": "L8",
+  "beat": "flow",
+  "say": "A tenant texts.",
+  "cap": "A tenant texts.",
+  "start": 19.02,
+  "end": 19.998
+ },
+ {
+  "id": "L9",
+  "beat": "flow",
+  "say": "The workflow catches it.",
+  "cap": "The workflow | catches it.",
+  "start": 20.238,
+  "end": 21.464
+ },
+ {
+  "id": "L10",
+  "beat": "flow",
+  "say": "It finds the unit in the C R M.",
+  "cap": "It finds | the unit | in the CRM.",
+  "start": 21.704,
+  "end": 23.685
+ },
+ {
+  "id": "L11",
+  "beat": "flow",
+  "say": "It reads the text and the photo. Urgent, plumbing.",
+  "cap": "It reads | the text | and the photo. | Urgent, | plumbing.",
+  "start": 23.925,
+  "end": 26.909
+ },
+ {
+  "id": "L12",
+  "beat": "flow",
+  "say": "It sends the tenant your shut-off steps for that sink.",
+  "cap": "It sends | the tenant | your shut-off steps | for that sink.",
+  "start": 27.149,
+  "end": 29.737
+ },
+ {
+  "id": "L13",
+  "beat": "flow",
+  "say": "It books the on-call plumber's first open slot, and texts the tenant the time.",
+  "cap": "It books | the on-call plumber's | first open slot, | and texts | the tenant | the time.",
+  "start": 29.977,
+  "end": 34.52
+ },
+ {
+  "id": "L14",
+  "beat": "flow",
+  "say": "The door and the bulb? Scheduled for Thursday.",
+  "cap": "The door | and the bulb? | Scheduled | for Thursday.",
+  "start": 34.76,
+  "end": 37.548
+ },
+ {
+  "id": "L15",
+  "beat": "flow",
+  "say": "And all three are logged.",
+  "cap": "And all 3 | are logged.",
+  "start": 37.788,
+  "end": 39.075
+ },
+ {
+  "id": "L16",
+  "beat": "pay",
+  "say": "By seven twenty, the water is off, and a plumber is on the way.",
+  "cap": "By 7:20, | the water | is off, | and a plumber | is on the way.",
+  "start": 39.575,
+  "end": 43.228
+ },
+ {
+  "id": "L17",
+  "beat": "out",
+  "say": "Urgent repairs jump the line.",
+  "cap": "Urgent repairs | jump the line.",
+  "start": 43.728,
+  "end": 45.36
+ },
+ {
+  "id": "L18",
+  "beat": "out",
+  "say": "Small ones get a time slot.",
+  "cap": "Small ones | get a time slot.",
+  "start": 45.6,
+  "end": 47.212
+ },
+ {
+  "id": "L19",
+  "beat": "out",
+  "say": "And no request gets lost in a thread.",
+  "cap": "And no request | gets lost | in a thread.",
+  "start": 47.452,
+  "end": 49.634
+ }
+]

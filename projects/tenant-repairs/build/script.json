@@ -1,0 +1,28 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lead_in": 0.4,
+ "gap_line": 0.24,
+ "gap_beat": 0.5,
+ "lines": [
+  {"id": "L1",  "beat": "hook", "say": "You get three tenant texts before eight A M.", "cap": "You get | 3 tenant texts | before 8 AM."},
+  {"id": "L2",  "beat": "hook", "say": "A squeaky door, a dead bulb, and a leak under the sink.", "cap": "A squeaky door, | a dead bulb, | and a leak | under the sink."},
+  {"id": "L3",  "beat": "hook", "say": "Which one costs you a floor before you see it?", "cap": "Which one | costs you | a floor | before you see it?"},
+  {"id": "L4",  "beat": "old",  "say": "Today, they sit in one thread.", "cap": "Today, | they sit | in one thread."},
+  {"id": "L5",  "beat": "old",  "say": "At noon you reach the leak, and start calling plumbers.", "cap": "At noon | you reach | the leak, | and start | calling plumbers."},
+  {"id": "L6",  "beat": "old",  "say": "Voicemail. Voicemail.", "cap": "Voicemail. | Voicemail."},
+  {"id": "L7",  "beat": "turn", "say": "Here's the same morning, with the work automated.", "cap": "Here's | the same morning, | with the work | automated."},
+  {"id": "L8",  "beat": "flow", "say": "A tenant texts.", "cap": "A tenant texts."},
+  {"id": "L9",  "beat": "flow", "say": "The workflow catches it.", "cap": "The workflow | catches it."},
+  {"id": "L10", "beat": "flow", "say": "It finds the unit in the C R M.", "cap": "It finds | the unit | in the CRM."},
+  {"id": "L11", "beat": "flow", "say": "It reads the text and the photo. Urgent, plumbing.", "cap": "It reads | the text | and the photo. | Urgent, | plumbing."},
+  {"id": "L12", "beat": "flow", "say": "It sends the tenant your shut-off steps for that sink.", "cap": "It sends | the tenant | your shut-off steps | for that sink."},
+  {"id": "L13", "beat": "flow", "say": "It books the on-call plumber's first open slot, and texts the tenant the time.", "cap": "It books | the on-call plumber's | first open slot, | and texts | the tenant | the time."},
+  {"id": "L14", "beat": "flow", "say": "The door and the bulb? Scheduled for Thursday.", "cap": "The door | and the bulb? | Scheduled | for Thursday."},
+  {"id": "L15", "beat": "flow", "say": "And all three are logged.", "cap": "And all 3 | are logged."},
+  {"id": "L16", "beat": "pay",  "say": "By seven twenty, the water is off, and a plumber is on the way.", "cap": "By 7:20, | the water | is off, | and a plumber | is on the way."},
+  {"id": "L17", "beat": "out",  "say": "Urgent repairs jump the line.", "cap": "Urgent repairs | jump the line."},
+  {"id": "L18", "beat": "out",  "say": "Small ones get a time slot.", "cap": "Small ones | get a time slot."},
+  {"id": "L19", "beat": "out",  "say": "And no request gets lost in a thread.", "cap": "And no request | gets lost | in a thread."}
+ ]
+}

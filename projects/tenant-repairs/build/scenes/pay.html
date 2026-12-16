@@ -1,0 +1,78 @@
+<!--
+  Payoff. Wed 7:20 AM, back in the kitchen: the text thread with Grace (EXAMPLE TENANT) - her leak text, the shut-off
+  steps the workflow sent, then on "the water is off" her reply "Done. Water is off.", and on "plumber is on the way" the
+  confirmation "On-call plumber arriving 8:15 AM". The manager is still on the first coffee, happy.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #p-all { position: absolute; inset: 0; }
+    #p-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .p-time { position: absolute; left: 48px; top: 300px; width: 840px; text-align: center; }
+    .p-time span { display: inline-flex; align-items: center; gap: 14px; height: 76px; padding: 0 30px; border-radius: 18px; background: #FFFFFF;
+                   font-size: 40px; font-weight: 900; color: #0F1B2D; box-shadow: 0 8px 22px rgba(15, 27, 45, 0.1); }
+    .p-time small { font-size: 22px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    #p-chat { position: absolute; left: 48px; top: 420px; width: 840px; height: 520px; background: #FFFFFF; border-radius: 26px; overflow: hidden;
+              box-shadow: 0 16px 36px rgba(15, 27, 45, 0.13); border: 2px solid #CBD3DD; opacity: 0; }
+    #p-bar { height: 64px; background: #0F1B2D; display: flex; align-items: center; padding: 0 28px; gap: 14px; }
+    #p-bar b { font-size: 22px; font-weight: 900; letter-spacing: 0.12em; color: #FFFFFF; }
+    #p-bar span { font-size: 20px; font-weight: 700; color: #AEB8C6; white-space: nowrap; }
+    .p-b { position: absolute; padding: 14px 24px; font-size: 29px; font-weight: 800; line-height: 38px; white-space: nowrap; }
+    .p-in { left: 28px; background: #E3E9F0; color: #0F1B2D; border-radius: 24px 24px 24px 8px; }
+    .p-out { right: 28px; background: #0F7A4E; color: #FFFFFF; border-radius: 24px 24px 8px 24px; }
+    .p-b small { display: block; font-size: 19px; font-weight: 700; line-height: 26px; color: #3B4757; }
+    .p-out small { color: #D7F2E6; }
+    #p-q2, #p-a2 { opacity: 0; }
+    #p-ex { position: absolute; left: 28px; bottom: 18px; font-size: 18px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+  </style>
+  <div id="root" data-composition-id="pay" data-width="1080" data-height="1920">
+    <div id="p-all">
+      <canvas id="p-cv" width="1080" height="1920"></canvas>
+      <div class="p-time"><span><small>WEDNESDAY</small>7:20 AM</span></div>
+      <div id="p-chat">
+        <div id="p-bar"><b>TEXT</b><span>Grace Okafor · Unit 3B</span></div>
+        <div class="p-b p-in" style="top: 88px">Water under the sink!<small>7:02 AM</small></div>
+        <div class="p-b p-out" style="top: 194px">Here's how to shut off the water.<small>Your saved steps · 7:03 AM</small></div>
+        <div class="p-b p-in" id="p-q2" style="top: 300px">Done. Water is off.<small>7:09 AM</small></div>
+        <div class="p-b p-out" id="p-a2" style="top: 406px; left: auto">On-call plumber arriving 8:15 AM</div>
+        <div id="p-ex">EXAMPLE CHAT</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("p-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    function kitchen() {
+      ctx.fillStyle = "#F4EEE4"; ctx.fillRect(0, 0, 1080, 1920);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(610, 1250, 400, 330);
+      const sky = ctx.createLinearGradient(0, 1266, 0, 1564); sky.addColorStop(0, "#A9CDEB"); sky.addColorStop(1, "#E9EEF2");
+      ctx.fillStyle = sky; ctx.fillRect(626, 1266, 368, 298);
+      ctx.fillStyle = "#F2C46B"; ctx.beginPath(); ctx.arc(930, 1330, 40, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(806, 1266, 8, 298);
+      ctx.fillStyle = "#D7C7B0"; ctx.fillRect(0, 1700, 1080, 30);
+      ctx.fillStyle = "#E6DACA"; ctx.fillRect(0, 1730, 1080, 190);
+      ctx.fillStyle = "#C9B79F"; for (let x = 0; x < 1080; x += 270) ctx.fillRect(x, 1730, 4, 190);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      kitchen();
+      Toon.toon(330, 1960, 1.12, t, Object.assign({ pose: "mug", expr: "happy", look: 0.6 }, CAST.manager));
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    // slide in from the right over the pulled-back canvas
+    tl.fromTo("#p-all", { x: 1080 }, { x: 0, duration: 0.4, ease: "power3.out" }, 0);
+    tl.fromTo("#p-chat", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.15);
+    tl.fromTo("#p-q2", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)", transformOrigin: "0% 100%" }, at("L16.water") - 0.05);
+    tl.fromTo("#p-a2", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)", transformOrigin: "100% 100%" }, at("L16.and") - 0.05);
+    window.__timelines["pay"] = tl;
+  </script>
+</template>

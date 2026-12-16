@@ -1,0 +1,83 @@
+<!--
+  Outcome ending: outside Unit 3B at 412 Linden Ave (EXAMPLE). The on-call plumber has arrived at the door with a
+  toolbox; the property manager is there, and cheers on the last line. Three short facts land in the same spot
+  (upper third), each replacing the last. No logo card, no URL, no call to action.
+-->
+<template>
+  <style>
+    @@SORA@@
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #u-all { position: absolute; inset: 0; opacity: 0; }
+    #u-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .u-f { position: absolute; left: 48px; top: 300px; width: 840px; text-align: center; font-family: 'Sora', Inter, sans-serif; font-weight: 800; font-size: 72px;
+           line-height: 96px; color: #0F1B2D; letter-spacing: -0.02em; opacity: 0; }
+    .u-f .k { background: #22D3EE; padding: 0 16px; border-radius: 14px; }
+    #u-ex { position: absolute; left: 48px; top: 1060px; height: 44px; padding: 0 16px; border-radius: 10px; background: #FFFFFF; font-size: 20px; font-weight: 800;
+            letter-spacing: 0.14em; color: #3B4757; display: flex; align-items: center; white-space: nowrap; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1080" data-height="1920">
+    <div id="u-all">
+      <canvas id="u-cv" width="1080" height="1920"></canvas>
+      <div class="u-f" id="u-f1">Urgent repairs<br /><span class="k">first</span>.</div>
+      <div class="u-f" id="u-f2">Small ones<br /><span class="k">scheduled</span>.</div>
+      <div class="u-f" id="u-f3">Nothing lost<br />in a <span class="k">thread</span>.</div>
+      <div id="u-ex">EXAMPLE · UNIT 3B, 412 LINDEN AVE</div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("u-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    function building() {
+      const sky = ctx.createLinearGradient(0, 0, 0, 760); sky.addColorStop(0, "#CFE4F5"); sky.addColorStop(1, "#F6EEDF");
+      ctx.fillStyle = sky; ctx.fillRect(0, 0, 1080, 760);
+      // small apartment building, brick facade with windows; the 3B door below the caption band
+      ctx.fillStyle = "#C98B6B"; ctx.fillRect(0, 640, 1080, 1100);
+      ctx.fillStyle = "#B77A5B"; for (let y = 660; y < 1740; y += 40) ctx.fillRect(0, y, 1080, 3);
+      ctx.fillStyle = "#8F5A42"; ctx.fillRect(0, 620, 1080, 28);
+      ctx.fillStyle = "#FFFFFF";
+      for (const x of [70, 360, 650, 900]) { ctx.fillRect(x - 6, 714, 132, 172); }
+      ctx.fillStyle = "#A9C2D8";
+      for (const x of [70, 360, 650, 900]) { ctx.fillRect(x, 720, 120, 160); }
+      ctx.fillStyle = "#FFFFFF"; for (const x of [70, 360, 650, 900]) ctx.fillRect(x + 57, 720, 6, 160);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(436, 1286, 208, 454);
+      ctx.fillStyle = "#2F6B4A"; ctx.fillRect(452, 1300, 176, 440);
+      ctx.fillStyle = "#245437"; ctx.fillRect(470, 1330, 140, 160); ctx.fillRect(470, 1520, 140, 180);
+      ctx.fillStyle = "#E2B33C"; ctx.beginPath(); ctx.arc(600, 1520, 10, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#FFFFFF"; ctx.beginPath(); ctx.roundRect(500, 1258, 80, 22, 6); ctx.fill();
+      ctx.fillStyle = "#0F1B2D"; ctx.font = "800 18px Inter, sans-serif"; ctx.textAlign = "center"; ctx.fillText("3B", 540, 1276);
+      ctx.fillStyle = "#B7C1CD"; ctx.fillRect(0, 1740, 1080, 18); ctx.fillStyle = "#CBD3DD"; ctx.fillRect(0, 1758, 1080, 162);
+    }
+    function toolbox() {
+      ctx.fillStyle = "#D2452F"; ctx.beginPath(); ctx.roundRect(800, 1815, 200, 105, 12); ctx.fill();
+      ctx.fillStyle = "#A8321F"; ctx.fillRect(800, 1851, 200, 10);
+      ctx.strokeStyle = "#3B4757"; ctx.lineWidth = 12; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(860, 1815); ctx.lineTo(860, 1790); ctx.lineTo(940, 1790); ctx.lineTo(940, 1815); ctx.stroke();
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      building();
+      const tc = at("L19.thread");
+      Toon.toon(230, 2000, 1.0, t, Object.assign({ pose: t >= tc - 0.2 ? "cheer" : "idle", p: Math.max(0, Math.min(1, (t - tc + 0.2) / 0.4)),
+        expr: "happy", look: 0.8 }, CAST.manager));
+      Toon.toon(860, 2000, 1.0, t, Object.assign({ pose: "idle", expr: "happy", look: -0.8 }, CAST.plumber));
+      toolbox();
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    // colour flood: the light scene opens from the centre
+    tl.fromTo("#u-all", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out" }, 0);
+    tl.fromTo("#u-ex", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.4);
+    const F = [["#u-f1", at("L17.urgent")], ["#u-f2", at("L18.small")], ["#u-f3", at("L19.and")]];
+    F.forEach(([id, t], i) => {
+      tl.fromTo(id, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, t);
+      if (i < F.length - 1) tl.to(id, { opacity: 0, y: -18, duration: 0.3, ease: "power2.in" }, F[i + 1][1] - 0.32);
+    });
+    window.__timelines["outro"] = tl;
+  </script>
+</template>

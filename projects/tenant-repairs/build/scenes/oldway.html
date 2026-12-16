@@ -1,0 +1,138 @@
+<!--
+  Old way. At the desk, one long tenant thread read top to bottom in arrival order (a reading bar moves down by hand);
+  the clock card (overlay) races Wed 7:02 AM -> 12:10 PM, and only at noon the bar reaches the Unit 3B leak.
+  Then a work order typed slowly (~9 chars/s, with a stall) and two plumbers called: "Voicemail", "Voicemail".
+  Amber "Leak · waiting 5 h 8 m". Manager worried -> phone -> shock.
+-->
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+    #o-all { position: absolute; inset: 0; background: #E9EDF2; }
+    #o-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #o-panel { position: absolute; left: 48px; top: 440px; width: 840px; height: 560px; background: #FFFFFF; border-radius: 26px; overflow: hidden;
+               box-shadow: 0 16px 36px rgba(15, 27, 45, 0.14); border: 2px solid #CBD3DD; }
+    .o-p { position: absolute; inset: 0; opacity: 0; }
+    #o-p1 { opacity: 1; }
+    .o-bar { position: relative; z-index: 2; height: 72px; background: #0F1B2D; color: #FFFFFF; display: flex; align-items: center; padding: 0 32px; gap: 18px; }
+    .o-bar b { font-size: 26px; font-weight: 900; letter-spacing: 0.1em; }
+    .o-bar span { font-size: 22px; font-weight: 700; color: #AEB8C6; white-space: nowrap; }
+    #o-list { position: absolute; left: 0; top: 72px; width: 840px; }
+    .o-row { position: relative; height: 84px; border-bottom: 2px solid #EEF1F5; display: flex; align-items: center; padding: 0 32px; gap: 20px; }
+    .o-row b { width: 64px; font-size: 21px; font-weight: 900; color: #3B4757; }
+    .o-row span { flex: 1; font-size: 27px; font-weight: 700; color: #0F1B2D; white-space: nowrap; }
+    .o-row i { font-style: normal; font-size: 20px; font-weight: 700; color: #5F6B7A; }
+    .o-row.leak span { font-weight: 900; }
+    #o-read { position: absolute; left: 0; top: 72px; width: 840px; height: 84px; background: rgba(34, 211, 238, 0.18); border-left: 8px solid #22D3EE; }
+    .o-ex { position: absolute; right: 30px; bottom: 18px; font-size: 18px; font-weight: 800; letter-spacing: 0.14em; color: #5F6B7A; }
+    .o-f { position: absolute; left: 32px; width: 776px; }
+    .o-f label { display: block; font-size: 20px; font-weight: 800; letter-spacing: 0.1em; color: #5F6B7A; }
+    .o-in { margin-top: 8px; height: 66px; border: 2px solid #CBD3DD; border-radius: 12px; padding: 0 18px; font-size: 28px; font-weight: 600; color: #0F1B2D;
+            display: flex; align-items: center; white-space: nowrap; overflow: hidden; }
+    .o-cur { display: inline-block; width: 3px; height: 34px; background: #0F1B2D; margin-left: 2px; }
+    .o-call { position: absolute; left: 32px; width: 776px; height: 96px; border-radius: 16px; background: #EEF1F5; display: flex; align-items: center; padding: 0 24px; gap: 18px; opacity: 0; }
+    .o-call svg { width: 44px; height: 44px; fill: none; stroke: #3B4757; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    .o-call b { flex: 1; font-size: 28px; font-weight: 800; color: #0F1B2D; white-space: nowrap; }
+    .o-call .o-st { position: relative; width: 210px; height: 50px; }
+    .o-st em, .o-st strong { position: absolute; right: 0; top: 0; height: 50px; padding: 0 16px; border-radius: 12px; display: flex; align-items: center;
+                             font-style: normal; font-size: 23px; font-weight: 900; white-space: nowrap; }
+    .o-st em { background: #DDE3EA; color: #3B4757; }
+    .o-st strong { background: #F5A524; color: #0F1B2D; opacity: 0; }
+    #o-late { position: absolute; left: 48px; top: 1030px; width: 840px; height: 104px; border-radius: 22px; background: #F5A524; color: #0F1B2D;
+              display: flex; align-items: center; justify-content: center; gap: 16px; font-size: 38px; font-weight: 900; opacity: 0; white-space: nowrap;
+              box-shadow: 0 14px 30px rgba(15, 27, 45, 0.2); }
+  </style>
+  <div id="root" data-composition-id="oldway" data-width="1080" data-height="1920">
+    <div id="o-all">
+      <canvas id="o-cv" width="1080" height="1920"></canvas>
+      <div id="o-panel">
+        <div class="o-p" id="o-p1">
+          <div id="o-list">
+            <div class="o-row"><b>4A</b><span>Can I pay rent on the 3rd?</span><i>6:12</i></div>
+            <div class="o-row"><b>1A</b><span>The closet door squeaks again.</span><i>6:48</i></div>
+            <div class="o-row"><b>5D</b><span>Is the gym open today?</span><i>6:55</i></div>
+            <div class="o-row"><b>2C</b><span>The hallway bulb is out.</span><i>7:01</i></div>
+            <div class="o-row leak"><b>3B</b><span>Water under the sink!</span><i>7:02</i></div>
+          </div>
+          <div id="o-read"></div>
+          <div class="o-bar" style="position: absolute; left: 0; top: 0; width: 840px"><b>TENANT TEXTS</b><span>one thread · oldest first</span></div>
+          <div class="o-ex">EXAMPLE THREAD</div>
+        </div>
+        <div class="o-p" id="o-p2">
+          <div class="o-bar"><b>CRM</b><span>Work order · Unit 3B</span></div>
+          <div class="o-f" style="top: 96px"><label>ISSUE</label><div class="o-in"><span id="o-ty"></span><span class="o-cur" id="o-cur"></span></div></div>
+          <div class="o-call" id="o-c1" style="top: 236px">
+            <svg viewBox="0 0 48 48"><path d="M14 6l7 9-4 5c2 5 6 9 11 11l5-4 9 7-4 7C22 41 7 26 7 10z"/></svg><b>Plumber 1</b>
+            <div class="o-st"><em id="o-e1">Calling…</em><strong id="o-v1">Voicemail</strong></div>
+          </div>
+          <div class="o-call" id="o-c2" style="top: 350px">
+            <svg viewBox="0 0 48 48"><path d="M14 6l7 9-4 5c2 5 6 9 11 11l5-4 9 7-4 7C22 41 7 26 7 10z"/></svg><b>Plumber 2</b>
+            <div class="o-st"><em id="o-e2">Calling…</em><strong id="o-v2">Voicemail</strong></div>
+          </div>
+          <div class="o-ex">EXAMPLE</div>
+        </div>
+      </div>
+      <div id="o-late">Leak · waiting 5 h 8 m</div>
+    </div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const S0 = @@S0@@, DUR = @@DUR@@, T = @@T@@;
+    const at = (k) => T[k] - S0;
+    const CAST = @@CAST@@;
+    @@TOON@@
+    const tl = gsap.timeline({ paused: true });
+    const cv = document.getElementById("o-cv"), ctx = cv.getContext("2d");
+    Toon.setCtx(ctx);
+    const tCall = at("L5.calling") - 0.25, tV1 = at("L6.voicemail#1"), tV2 = at("L6.voicemail#2");
+    // hand typing: ~9 chars/s, with a stall; never finished
+    const TXT = "Leak under kitchen sink, call plum", ty0 = at("L5.and") - 0.05, stallAt = 12, stall = 0.6;
+    const ety = document.getElementById("o-ty");
+    function typed(t) {
+      let n = Math.max(0, Math.floor((t - ty0) * 9));
+      if (n > stallAt) { const extra = (t - ty0) - stallAt / 9; n = stallAt + Math.max(0, Math.floor((extra - stall) * 9)); }
+      ety.textContent = TXT.slice(0, Math.min(TXT.length, n));
+    }
+    function office() {
+      // small office: wall, window with a city view, shelf, desk edge
+      ctx.fillStyle = "#E9EDF2"; ctx.fillRect(0, 0, 1080, 1920);
+      ctx.fillStyle = "#FFFFFF"; ctx.fillRect(620, 1240, 380, 300);
+      ctx.fillStyle = "#CFE4F5"; ctx.fillRect(636, 1256, 348, 268);
+      ctx.fillStyle = "#AEBFD0"; ctx.fillRect(660, 1380, 70, 144); ctx.fillRect(750, 1330, 90, 194); ctx.fillRect(860, 1410, 100, 114);
+      ctx.fillStyle = "#C9D2DC"; ctx.fillRect(0, 1560, 560, 16);
+      ctx.fillStyle = "#9AA8B8"; ctx.fillRect(40, 1500, 40, 60); ctx.fillRect(90, 1490, 30, 70); ctx.fillStyle = "#6E9ACB"; ctx.fillRect(126, 1510, 36, 50);
+      ctx.fillStyle = "#8C6F5A"; ctx.fillRect(0, 1790, 1080, 26); ctx.fillStyle = "#A6876F"; ctx.fillRect(0, 1816, 1080, 104);
+    }
+    function render(t) {
+      ctx.clearRect(0, 0, 1080, 1920);
+      office();
+      const shock = t >= tV2 - 0.05;
+      Toon.toon(380, 1980, 1.06, t, Object.assign({ pose: shock ? "head" : t >= tCall ? "phone" : "idle", expr: shock ? "shock" : "worried",
+        look: 0.3, screen: "#FFFFFF" }, CAST.manager));
+      typed(t);
+    }
+    const drive = { _t: 0, get t() { return this._t; }, set t(v) { this._t = v; render(v); } };
+    tl.fromTo(drive, { t: 0 }, { t: DUR, duration: DUR, ease: "none" }, 0);
+
+    // push up from below
+    tl.fromTo("#o-all", { y: 1920 }, { y: 0, duration: 0.4, ease: "power3.out" }, 0);
+    tl.fromTo("#o-panel", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.45, ease: "expo.out" }, 0.25);
+    // reading the thread in order, one message at a time, until the leak at noon
+    const rows = 4, tR0 = at("L4.thread"), tR1 = at("L5.leak");
+    for (let i = 1; i <= rows; i++) {
+      tl.to("#o-read", { y: 84 * i, duration: 0.3, ease: "power2.inOut" }, tR0 + (tR1 - tR0) * (i - 1) / rows + 0.1);
+    }
+    tl.to("#o-read", { backgroundColor: "rgba(245, 165, 36, 0.28)", borderLeftColor: "#F5A524", duration: 0.2 }, tR1);
+    // the work order, typed by hand, then the calls
+    tl.set("#o-p1", { opacity: 0 }, ty0 - 0.1); tl.set("#o-p2", { opacity: 1 }, ty0 - 0.1);
+    tl.fromTo("#o-cur", { opacity: 1 }, { opacity: 0, duration: 0.3, ease: "none", yoyo: true, repeat: 7 }, ty0);
+    tl.fromTo("#o-c1", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, tCall);
+    tl.fromTo("#o-c2", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, tV1 + 0.15);
+    [["#o-e1", "#o-v1", tV1], ["#o-e2", "#o-v2", tV2]].forEach(([e, v, t]) => {
+      tl.to(e, { opacity: 0, duration: 0.12, ease: "power2.in" }, t - 0.05);
+      tl.fromTo(v, { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", transformOrigin: "100% 50%" }, t);
+    });
+    tl.fromTo("#o-late", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, tV1 + 0.3);
+    tl.fromTo("#o-panel", { x: 0 }, { x: 8, duration: 0.05, ease: "none", yoyo: true, repeat: 5 }, tV2);
+    window.__timelines["oldway"] = tl;
+  </script>
+</template>

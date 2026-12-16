@@ -1,0 +1,1412 @@
+{
+ "scenes": [
+  [
+   "hook",
+   0.0,
+   8.78,
+   1,
+   0
+  ],
+  [
+   "oldway",
+   8.459999999999999,
+   15.99,
+   2,
+   1
+  ],
+  [
+   "flow",
+   15.59,
+   41.830000000000005,
+   3,
+   0
+  ],
+  [
+   "pay",
+   41.38,
+   43.88,
+   4,
+   1
+  ],
+  [
+   "outro",
+   43.43,
+   50.93,
+   5,
+   0
+  ],
+  [
+   "clock",
+   0.0,
+   19.23,
+   8,
+   2
+  ]
+ ],
+ "anchors": {
+  "L1.start": 0.4,
+  "L1.end": 2.752,
+  "L2.start": 2.992,
+  "L2.end": 6.069,
+  "L3.start": 6.309,
+  "L3.end": 8.564,
+  "L4.start": 9.064,
+  "L4.end": 10.61,
+  "L5.start": 10.85,
+  "L5.end": 13.877,
+  "L6.start": 14.117,
+  "L6.end": 15.343,
+  "L7.start": 15.843,
+  "L7.end": 18.52,
+  "L8.start": 19.02,
+  "L8.end": 19.998,
+  "L9.start": 20.238,
+  "L9.end": 21.464,
+  "L10.start": 21.704,
+  "L10.end": 23.685,
+  "L11.start": 23.925,
+  "L11.end": 26.909,
+  "L12.start": 27.149,
+  "L12.end": 29.737,
+  "L13.start": 29.977,
+  "L13.end": 34.52,
+  "L14.start": 34.76,
+  "L14.end": 37.548,
+  "L15.start": 37.788,
+  "L15.end": 39.075,
+  "L16.start": 39.575,
+  "L16.end": 43.228,
+  "L17.start": 43.728,
+  "L17.end": 45.36,
+  "L18.start": 45.6,
+  "L18.end": 47.212,
+  "L19.start": 47.452,
+  "L19.end": 49.634,
+  "L1.you": 0.4,
+  "L1.get": 0.631,
+  "L1.3": 0.861,
+  "L1.tenant": 1.184,
+  "L1.texts": 1.553,
+  "L1.before": 1.876,
+  "L1.8": 2.245,
+  "L1.am": 2.568,
+  "L2.a": 2.992,
+  "L2.squeaky": 3.134,
+  "L2.door": 3.559,
+  "L2.dead": 4.08,
+  "L2.bulb": 4.356,
+  "L2.and": 4.882,
+  "L2.leak": 5.179,
+  "L2.under": 5.401,
+  "L2.the": 5.661,
+  "L2.sink": 5.846,
+  "L3.which": 6.309,
+  "L3.one": 6.591,
+  "L3.costs": 6.792,
+  "L3.you": 7.074,
+  "L3.a": 7.275,
+  "L3.floor": 7.396,
+  "L3.before": 7.678,
+  "L3.see": 8.202,
+  "L3.it": 8.403,
+  "L4.today": 9.064,
+  "L4.they": 9.373,
+  "L4.sit": 9.638,
+  "L4.in": 9.859,
+  "L4.one": 10.036,
+  "L4.thread": 10.257,
+  "L5.at": 10.85,
+  "L5.noon": 11.003,
+  "L5.you": 11.232,
+  "L5.reach": 11.423,
+  "L5.the": 11.69,
+  "L5.leak": 11.881,
+  "L5.and": 12.51,
+  "L5.calling": 13.039,
+  "L5.plumbers": 13.436,
+  "L6.voicemail": 14.117,
+  "L7.heres": 15.843,
+  "L7.the": 16.126,
+  "L7.same": 16.327,
+  "L7.morning": 16.57,
+  "L7.with": 17.273,
+  "L7.work": 17.763,
+  "L7.automated": 18.03,
+  "L8.a": 19.02,
+  "L8.tenant": 19.183,
+  "L8.texts": 19.618,
+  "L9.the": 20.238,
+  "L9.workflow": 20.457,
+  "L9.catches": 20.895,
+  "L9.it": 21.289,
+  "L10.it": 21.704,
+  "L10.finds": 21.924,
+  "L10.the": 22.309,
+  "L10.unit": 22.584,
+  "L10.in": 22.915,
+  "L10.crm": 23.41,
+  "L11.it": 23.925,
+  "L11.reads": 24.083,
+  "L11.the": 24.359,
+  "L11.text": 24.557,
+  "L11.and": 24.794,
+  "L11.photo": 25.189,
+  "L11.urgent": 25.885,
+  "L11.plumbing": 26.425,
+  "L12.it": 27.149,
+  "L12.sends": 27.313,
+  "L12.the": 27.601,
+  "L12.tenant": 27.806,
+  "L12.your": 28.135,
+  "L12.shutoff": 28.381,
+  "L12.steps": 28.751,
+  "L12.for": 29.039,
+  "L12.that": 29.244,
+  "L12.sink": 29.491,
+  "L13.it": 29.977,
+  "L13.books": 30.172,
+  "L13.the": 30.512,
+  "L13.oncall": 30.756,
+  "L13.plumbers": 31.145,
+  "L13.first": 31.632,
+  "L13.open": 31.973,
+  "L13.slot": 32.265,
+  "L13.and": 32.997,
+  "L13.texts": 33.209,
+  "L13.tenant": 33.716,
+  "L13.time": 34.266,
+  "L14.the": 34.76,
+  "L14.door": 34.949,
+  "L14.and": 35.176,
+  "L14.bulb": 35.553,
+  "L14.scheduled": 36.17,
+  "L14.for": 36.753,
+  "L14.thursday": 37.018,
+  "L15.and": 37.788,
+  "L15.all": 38.002,
+  "L15.3": 38.217,
+  "L15.are": 38.517,
+  "L15.logged": 38.732,
+  "L16.by": 39.575,
+  "L16.720": 40.003,
+  "L16.the": 41.515,
+  "L16.water": 41.525,
+  "L16.is": 41.538,
+  "L16.off": 41.545,
+  "L16.and": 41.895,
+  "L16.a": 42.085,
+  "L16.plumber": 42.2,
+  "L16.on": 42.695,
+  "L16.way": 43.038,
+  "L17.urgent": 43.728,
+  "L17.repairs": 44.112,
+  "L17.jump": 44.544,
+  "L17.the": 44.832,
+  "L17.line": 45.072,
+  "L18.small": 45.6,
+  "L18.ones": 45.942,
+  "L18.get": 46.235,
+  "L18.a": 46.479,
+  "L18.time": 46.626,
+  "L18.slot": 46.919,
+  "L19.and": 47.452,
+  "L19.no": 47.694,
+  "L19.request": 47.888,
+  "L19.gets": 48.325,
+  "L19.lost": 48.616,
+  "L19.in": 48.907,
+  "L19.a": 49.101,
+  "L19.thread": 49.246,
+  "L1.you#1": 0.4,
+  "L1.get#1": 0.631,
+  "L1.3#1": 0.861,
+  "L1.tenant#1": 1.184,
+  "L1.texts#1": 1.553,
+  "L1.before#1": 1.876,
+  "L1.8#1": 2.245,
+  "L1.am#1": 2.568,
+  "L2.a#1": 2.992,
+  "L2.squeaky#1": 3.134,
+  "L2.door#1": 3.559,
+  "L2.a#2": 3.942,
+  "L2.dead#1": 4.08,
+  "L2.bulb#1": 4.356,
+  "L2.and#1": 4.882,
+  "L2.a#3": 5.067,
+  "L2.leak#1": 5.179,
+  "L2.under#1": 5.401,
+  "L2.the#1": 5.661,
+  "L2.sink#1": 5.846,
+  "L3.which#1": 6.309,
+  "L3.one#1": 6.591,
+  "L3.costs#1": 6.792,
+  "L3.you#1": 7.074,
+  "L3.a#1": 7.275,
+  "L3.floor#1": 7.396,
+  "L3.before#1": 7.678,
+  "L3.you#2": 8.0,
+  "L3.see#1": 8.202,
+  "L3.it#1": 8.403,
+  "L4.today#1": 9.064,
+  "L4.they#1": 9.373,
+  "L4.sit#1": 9.638,
+  "L4.in#1": 9.859,
+  "L4.one#1": 10.036,
+  "L4.thread#1": 10.257,
+  "L5.at#1": 10.85,
+  "L5.noon#1": 11.003,
+  "L5.you#1": 11.232,
+  "L5.reach#1": 11.423,
+  "L5.the#1": 11.69,
+  "L5.leak#1": 11.881,
+  "L5.and#1": 12.51,
+  "L5.start#1": 12.73,
+  "L5.calling#1": 13.039,
+  "L5.plumbers#1": 13.436,
+  "L6.voicemail#1": 14.117,
+  "L6.voicemail#2": 14.73,
+  "L7.heres#1": 15.843,
+  "L7.the#1": 16.126,
+  "L7.same#1": 16.327,
+  "L7.morning#1": 16.57,
+  "L7.with#1": 17.273,
+  "L7.the#2": 17.54,
+  "L7.work#1": 17.763,
+  "L7.automated#1": 18.03,
+  "L8.a#1": 19.02,
+  "L8.tenant#1": 19.183,
+  "L8.texts#1": 19.618,
+  "L9.the#1": 20.238,
+  "L9.workflow#1": 20.457,
+  "L9.catches#1": 20.895,
+  "L9.it#1": 21.289,
+  "L10.it#1": 21.704,
+  "L10.finds#1": 21.924,
+  "L10.the#1": 22.309,
+  "L10.unit#1": 22.584,
+  "L10.in#1": 22.915,
+  "L10.the#2": 23.135,
+  "L10.crm#1": 23.41,
+  "L11.it#1": 23.925,
+  "L11.reads#1": 24.083,
+  "L11.the#1": 24.359,
+  "L11.text#1": 24.557,
+  "L11.and#1": 24.794,
+  "L11.the#2": 24.991,
+  "L11.photo#1": 25.189,
+  "L11.urgent#1": 25.885,
+  "L11.plumbing#1": 26.425,
+  "L12.it#1": 27.149,
+  "L12.sends#1": 27.313,
+  "L12.the#1": 27.601,
+  "L12.tenant#1": 27.806,
+  "L12.your#1": 28.135,
+  "L12.shutoff#1": 28.381,
+  "L12.steps#1": 28.751,
+  "L12.for#1": 29.039,
+  "L12.that#1": 29.244,
+  "L12.sink#1": 29.491,
+  "L13.it#1": 29.977,
+  "L13.books#1": 30.172,
+  "L13.the#1": 30.512,
+  "L13.oncall#1": 30.756,
+  "L13.plumbers#1": 31.145,
+  "L13.first#1": 31.632,
+  "L13.open#1": 31.973,
+  "L13.slot#1": 32.265,
+  "L13.and#1": 32.997,
+  "L13.texts#1": 33.209,
+  "L13.the#2": 33.505,
+  "L13.tenant#1": 33.716,
+  "L13.the#3": 34.055,
+  "L13.time#1": 34.266,
+  "L14.the#1": 34.76,
+  "L14.door#1": 34.949,
+  "L14.and#1": 35.176,
+  "L14.the#2": 35.364,
+  "L14.bulb#1": 35.553,
+  "L14.scheduled#1": 36.17,
+  "L14.for#1": 36.753,
+  "L14.thursday#1": 37.018,
+  "L15.and#1": 37.788,
+  "L15.all#1": 38.002,
+  "L15.3#1": 38.217,
+  "L15.are#1": 38.517,
+  "L15.logged#1": 38.732,
+  "L16.by#1": 39.575,
+  "L16.720#1": 40.003,
+  "L16.the#1": 41.515,
+  "L16.water#1": 41.525,
+  "L16.is#1": 41.538,
+  "L16.off#1": 41.545,
+  "L16.and#1": 41.895,
+  "L16.a#1": 42.085,
+  "L16.plumber#1": 42.2,
+  "L16.is#2": 42.542,
+  "L16.on#1": 42.695,
+  "L16.the#2": 42.847,
+  "L16.way#1": 43.038,
+  "L17.urgent#1": 43.728,
+  "L17.repairs#1": 44.112,
+  "L17.jump#1": 44.544,
+  "L17.the#1": 44.832,
+  "L17.line#1": 45.072,
+  "L18.small#1": 45.6,
+  "L18.ones#1": 45.942,
+  "L18.get#1": 46.235,
+  "L18.a#1": 46.479,
+  "L18.time#1": 46.626,
+  "L18.slot#1": 46.919,
+  "L19.and#1": 47.452,
+  "L19.no#1": 47.694,
+  "L19.request#1": 47.888,
+  "L19.gets#1": 48.325,
+  "L19.lost#1": 48.616,
+  "L19.in#1": 48.907,
+  "L19.a#1": 49.101,
+  "L19.thread#1": 49.246,
+  "cut_old": 8.76,
+  "cut_turn": 15.59,
+  "cut_pay": 41.38,
+  "cut_outro": 43.43,
+  "END": 50.93
+ },
+ "words": [
+  {
+   "line": "L1",
+   "text": "You",
+   "start": 0.4,
+   "end": 0.631,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "get",
+   "start": 0.631,
+   "end": 0.861,
+   "brk": true
+  },
+  {
+   "line": "L1",
+   "text": "3",
+   "start": 0.861,
+   "end": 1.184,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "tenant",
+   "start": 1.184,
+   "end": 1.553,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "texts",
+   "start": 1.553,
+   "end": 1.876,
+   "brk": true
+  },
+  {
+   "line": "L1",
+   "text": "before",
+   "start": 1.876,
+   "end": 2.245,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "8",
+   "start": 2.245,
+   "end": 2.568,
+   "brk": false
+  },
+  {
+   "line": "L1",
+   "text": "AM.",
+   "start": 2.568,
+   "end": 2.752,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "A",
+   "start": 2.992,
+   "end": 3.134,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "squeaky",
+   "start": 3.134,
+   "end": 3.559,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "door,",
+   "start": 3.559,
+   "end": 3.842,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "a",
+   "start": 3.942,
+   "end": 4.08,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "dead",
+   "start": 4.08,
+   "end": 4.356,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "bulb,",
+   "start": 4.356,
+   "end": 4.632,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "and",
+   "start": 4.882,
+   "end": 5.067,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "a",
+   "start": 5.067,
+   "end": 5.179,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "leak",
+   "start": 5.179,
+   "end": 5.401,
+   "brk": true
+  },
+  {
+   "line": "L2",
+   "text": "under",
+   "start": 5.401,
+   "end": 5.661,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "the",
+   "start": 5.661,
+   "end": 5.846,
+   "brk": false
+  },
+  {
+   "line": "L2",
+   "text": "sink.",
+   "start": 5.846,
+   "end": 6.069,
+   "brk": true
+  },
+  {
+   "line": "L3",
+   "text": "Which",
+   "start": 6.309,
+   "end": 6.591,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "one",
+   "start": 6.591,
+   "end": 6.792,
+   "brk": true
+  },
+  {
+   "line": "L3",
+   "text": "costs",
+   "start": 6.792,
+   "end": 7.074,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "you",
+   "start": 7.074,
+   "end": 7.275,
+   "brk": true
+  },
+  {
+   "line": "L3",
+   "text": "a",
+   "start": 7.275,
+   "end": 7.396,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "floor",
+   "start": 7.396,
+   "end": 7.678,
+   "brk": true
+  },
+  {
+   "line": "L3",
+   "text": "before",
+   "start": 7.678,
+   "end": 8.0,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "you",
+   "start": 8.0,
+   "end": 8.202,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "see",
+   "start": 8.202,
+   "end": 8.403,
+   "brk": false
+  },
+  {
+   "line": "L3",
+   "text": "it?",
+   "start": 8.403,
+   "end": 8.564,
+   "brk": true
+  },
+  {
+   "line": "L4",
+   "text": "Today,",
+   "start": 9.064,
+   "end": 9.373,
+   "brk": true
+  },
+  {
+   "line": "L4",
+   "text": "they",
+   "start": 9.373,
+   "end": 9.638,
+   "brk": false
+  },
+  {
+   "line": "L4",
+   "text": "sit",
+   "start": 9.638,
+   "end": 9.859,
+   "brk": true
+  },
+  {
+   "line": "L4",
+   "text": "in",
+   "start": 9.859,
+   "end": 10.036,
+   "brk": false
+  },
+  {
+   "line": "L4",
+   "text": "one",
+   "start": 10.036,
+   "end": 10.257,
+   "brk": false
+  },
+  {
+   "line": "L4",
+   "text": "thread.",
+   "start": 10.257,
+   "end": 10.61,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "At",
+   "start": 10.85,
+   "end": 11.003,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "noon",
+   "start": 11.003,
+   "end": 11.232,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "you",
+   "start": 11.232,
+   "end": 11.423,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "reach",
+   "start": 11.423,
+   "end": 11.69,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "the",
+   "start": 11.69,
+   "end": 11.881,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "leak,",
+   "start": 11.881,
+   "end": 12.11,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "and",
+   "start": 12.51,
+   "end": 12.73,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "start",
+   "start": 12.73,
+   "end": 13.039,
+   "brk": true
+  },
+  {
+   "line": "L5",
+   "text": "calling",
+   "start": 13.039,
+   "end": 13.436,
+   "brk": false
+  },
+  {
+   "line": "L5",
+   "text": "plumbers.",
+   "start": 13.436,
+   "end": 13.877,
+   "brk": true
+  },
+  {
+   "line": "L6",
+   "text": "Voicemail.",
+   "start": 14.117,
+   "end": 14.73,
+   "brk": true
+  },
+  {
+   "line": "L6",
+   "text": "Voicemail.",
+   "start": 14.73,
+   "end": 15.343,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "Here's",
+   "start": 15.843,
+   "end": 16.126,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "the",
+   "start": 16.126,
+   "end": 16.327,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "same",
+   "start": 16.327,
+   "end": 16.57,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "morning,",
+   "start": 16.57,
+   "end": 16.933,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "with",
+   "start": 17.273,
+   "end": 17.54,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "the",
+   "start": 17.54,
+   "end": 17.763,
+   "brk": false
+  },
+  {
+   "line": "L7",
+   "text": "work",
+   "start": 17.763,
+   "end": 18.03,
+   "brk": true
+  },
+  {
+   "line": "L7",
+   "text": "automated.",
+   "start": 18.03,
+   "end": 18.52,
+   "brk": true
+  },
+  {
+   "line": "L8",
+   "text": "A",
+   "start": 19.02,
+   "end": 19.183,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "tenant",
+   "start": 19.183,
+   "end": 19.618,
+   "brk": false
+  },
+  {
+   "line": "L8",
+   "text": "texts.",
+   "start": 19.618,
+   "end": 19.998,
+   "brk": true
+  },
+  {
+   "line": "L9",
+   "text": "The",
+   "start": 20.238,
+   "end": 20.457,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "workflow",
+   "start": 20.457,
+   "end": 20.895,
+   "brk": true
+  },
+  {
+   "line": "L9",
+   "text": "catches",
+   "start": 20.895,
+   "end": 21.289,
+   "brk": false
+  },
+  {
+   "line": "L9",
+   "text": "it.",
+   "start": 21.289,
+   "end": 21.464,
+   "brk": true
+  },
+  {
+   "line": "L10",
+   "text": "It",
+   "start": 21.704,
+   "end": 21.924,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "finds",
+   "start": 21.924,
+   "end": 22.309,
+   "brk": true
+  },
+  {
+   "line": "L10",
+   "text": "the",
+   "start": 22.309,
+   "end": 22.584,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "unit",
+   "start": 22.584,
+   "end": 22.915,
+   "brk": true
+  },
+  {
+   "line": "L10",
+   "text": "in",
+   "start": 22.915,
+   "end": 23.135,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "the",
+   "start": 23.135,
+   "end": 23.41,
+   "brk": false
+  },
+  {
+   "line": "L10",
+   "text": "CRM.",
+   "start": 23.41,
+   "end": 23.685,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "It",
+   "start": 23.925,
+   "end": 24.083,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "reads",
+   "start": 24.083,
+   "end": 24.359,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "the",
+   "start": 24.359,
+   "end": 24.557,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "text",
+   "start": 24.557,
+   "end": 24.794,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "and",
+   "start": 24.794,
+   "end": 24.991,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "the",
+   "start": 24.991,
+   "end": 25.189,
+   "brk": false
+  },
+  {
+   "line": "L11",
+   "text": "photo.",
+   "start": 25.189,
+   "end": 25.465,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "Urgent,",
+   "start": 25.885,
+   "end": 26.325,
+   "brk": true
+  },
+  {
+   "line": "L11",
+   "text": "plumbing.",
+   "start": 26.425,
+   "end": 26.909,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "It",
+   "start": 27.149,
+   "end": 27.313,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "sends",
+   "start": 27.313,
+   "end": 27.601,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "the",
+   "start": 27.601,
+   "end": 27.806,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "tenant",
+   "start": 27.806,
+   "end": 28.135,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "your",
+   "start": 28.135,
+   "end": 28.381,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "shut-off",
+   "start": 28.381,
+   "end": 28.751,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "steps",
+   "start": 28.751,
+   "end": 29.039,
+   "brk": true
+  },
+  {
+   "line": "L12",
+   "text": "for",
+   "start": 29.039,
+   "end": 29.244,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "that",
+   "start": 29.244,
+   "end": 29.491,
+   "brk": false
+  },
+  {
+   "line": "L12",
+   "text": "sink.",
+   "start": 29.491,
+   "end": 29.737,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "It",
+   "start": 29.977,
+   "end": 30.172,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "books",
+   "start": 30.172,
+   "end": 30.512,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "the",
+   "start": 30.512,
+   "end": 30.756,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "on-call",
+   "start": 30.756,
+   "end": 31.145,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "plumber's",
+   "start": 31.145,
+   "end": 31.632,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "first",
+   "start": 31.632,
+   "end": 31.973,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "open",
+   "start": 31.973,
+   "end": 32.265,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "slot,",
+   "start": 32.265,
+   "end": 32.557,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "and",
+   "start": 32.997,
+   "end": 33.209,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "texts",
+   "start": 33.209,
+   "end": 33.505,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "the",
+   "start": 33.505,
+   "end": 33.716,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "tenant",
+   "start": 33.716,
+   "end": 34.055,
+   "brk": true
+  },
+  {
+   "line": "L13",
+   "text": "the",
+   "start": 34.055,
+   "end": 34.266,
+   "brk": false
+  },
+  {
+   "line": "L13",
+   "text": "time.",
+   "start": 34.266,
+   "end": 34.52,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "The",
+   "start": 34.76,
+   "end": 34.949,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "door",
+   "start": 34.949,
+   "end": 35.176,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "and",
+   "start": 35.176,
+   "end": 35.364,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "the",
+   "start": 35.364,
+   "end": 35.553,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "bulb?",
+   "start": 35.553,
+   "end": 35.78,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "Scheduled",
+   "start": 36.17,
+   "end": 36.753,
+   "brk": true
+  },
+  {
+   "line": "L14",
+   "text": "for",
+   "start": 36.753,
+   "end": 37.018,
+   "brk": false
+  },
+  {
+   "line": "L14",
+   "text": "Thursday.",
+   "start": 37.018,
+   "end": 37.548,
+   "brk": true
+  },
+  {
+   "line": "L15",
+   "text": "And",
+   "start": 37.788,
+   "end": 38.002,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "all",
+   "start": 38.002,
+   "end": 38.217,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "3",
+   "start": 38.217,
+   "end": 38.517,
+   "brk": true
+  },
+  {
+   "line": "L15",
+   "text": "are",
+   "start": 38.517,
+   "end": 38.732,
+   "brk": false
+  },
+  {
+   "line": "L15",
+   "text": "logged.",
+   "start": 38.732,
+   "end": 39.075,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "By",
+   "start": 39.575,
+   "end": 40.003,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "7:20,",
+   "start": 40.003,
+   "end": 41.395,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "the",
+   "start": 41.515,
+   "end": 41.525,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "water",
+   "start": 41.525,
+   "end": 41.538,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "is",
+   "start": 41.538,
+   "end": 41.545,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "off,",
+   "start": 41.545,
+   "end": 41.555,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "and",
+   "start": 41.895,
+   "end": 42.085,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "a",
+   "start": 42.085,
+   "end": 42.2,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "plumber",
+   "start": 42.2,
+   "end": 42.542,
+   "brk": true
+  },
+  {
+   "line": "L16",
+   "text": "is",
+   "start": 42.542,
+   "end": 42.695,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "on",
+   "start": 42.695,
+   "end": 42.847,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "the",
+   "start": 42.847,
+   "end": 43.038,
+   "brk": false
+  },
+  {
+   "line": "L16",
+   "text": "way.",
+   "start": 43.038,
+   "end": 43.228,
+   "brk": true
+  },
+  {
+   "line": "L17",
+   "text": "Urgent",
+   "start": 43.728,
+   "end": 44.112,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "repairs",
+   "start": 44.112,
+   "end": 44.544,
+   "brk": true
+  },
+  {
+   "line": "L17",
+   "text": "jump",
+   "start": 44.544,
+   "end": 44.832,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "the",
+   "start": 44.832,
+   "end": 45.072,
+   "brk": false
+  },
+  {
+   "line": "L17",
+   "text": "line.",
+   "start": 45.072,
+   "end": 45.36,
+   "brk": true
+  },
+  {
+   "line": "L18",
+   "text": "Small",
+   "start": 45.6,
+   "end": 45.942,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "ones",
+   "start": 45.942,
+   "end": 46.235,
+   "brk": true
+  },
+  {
+   "line": "L18",
+   "text": "get",
+   "start": 46.235,
+   "end": 46.479,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "a",
+   "start": 46.479,
+   "end": 46.626,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "time",
+   "start": 46.626,
+   "end": 46.919,
+   "brk": false
+  },
+  {
+   "line": "L18",
+   "text": "slot.",
+   "start": 46.919,
+   "end": 47.212,
+   "brk": true
+  },
+  {
+   "line": "L19",
+   "text": "And",
+   "start": 47.452,
+   "end": 47.694,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "no",
+   "start": 47.694,
+   "end": 47.888,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "request",
+   "start": 47.888,
+   "end": 48.325,
+   "brk": true
+  },
+  {
+   "line": "L19",
+   "text": "gets",
+   "start": 48.325,
+   "end": 48.616,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "lost",
+   "start": 48.616,
+   "end": 48.907,
+   "brk": true
+  },
+  {
+   "line": "L19",
+   "text": "in",
+   "start": 48.907,
+   "end": 49.101,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "a",
+   "start": 49.101,
+   "end": 49.246,
+   "brk": false
+  },
+  {
+   "line": "L19",
+   "text": "thread.",
+   "start": 49.246,
+   "end": 49.634,
+   "brk": true
+  }
+ ]
+}
